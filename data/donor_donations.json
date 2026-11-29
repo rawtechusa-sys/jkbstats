@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795137666,
+  "updated_ts": 1795912105,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -536,7 +536,8 @@
     "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034",
     "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
-    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811"
+    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5887,6 +5888,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "QeGBNwoNbXE",
+      "source_platform": "youtube"
+    },
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657": {
+      "title": "LET'S MAKE A LASAGNA! | Cooking With JKB",
+      "start_ts": 1795897017,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OTQ4OZI7wQk",
       "source_platform": "youtube"
     }
   },
@@ -11580,6 +11591,46 @@
       }
     ],
     "oni5498": [
+      {
+        "ts": 1795908503,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30d0\u30c3\u30c8\u30bb\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30af\u30b9(fart) \u30d0\u30c3\u30c8\u30bb\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30af\u30b9",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795906810,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905940,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: For Dino - :banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::ice_cream::hole:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905761,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: :banana::banana::banana::banana::banana::banana::banana::banana::banana::clinking_beer_mugs::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::strawberry::banana::banana::banana::banana::banana::banana::banana::pile_of_poo::pile_of_poo::pile_of_poo::pile_of_poo::pile_of_poo::banana::banana::banana::hole:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905598,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30d7\u30c3\u30bb\u30a3\u3000\u30c7\u30a3\u30c3\u30af\u3001\u30d7\u30c3\u30bb\u30a3\u3000\u30c7\u30a3\u30c3\u30af\u3001\u30a2\u30c3\u30b9\u3000\u30a2\u30c3\u30b9\u3001\u30d7\u30c3\u30bb\u30a3\u3000\u30c7\u30a3\u30c3\u30af \u30ef\u30f3\u30af",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1794610961,
         "type": "superchat",
@@ -17328,6 +17379,22 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1795898460,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Closer I need that fucking money",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898263,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Allegedly he hasn\u2019t done it or thought about it",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795135150,
         "type": "superchat",
@@ -45543,6 +45610,22 @@
     ],
     "DougSavona": [
       {
+        "ts": 1795901643,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "so have you heard how G T A 6 is bricking ps5's",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900314,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "so do you have any dates for February yet",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795062326,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -48897,6 +48980,14 @@
     ],
     "PortableHamSandwich": [
       {
+        "ts": 1795900193,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Will you be adding semen for added flavor?",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795054035,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -51996,6 +52087,14 @@
       }
     ],
     "Jayhooft": [
+      {
+        "ts": 1795907444,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1793844480,
         "type": "giftmembership",
@@ -64190,6 +64289,14 @@
       }
     ],
     "towerdragon4487": [
+      {
+        "ts": 1795911420,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh: :banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::snowflake:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795043525,
         "type": "membership",
@@ -78064,6 +78171,22 @@
       }
     ],
     "SpooksterVibes": [
+      {
+        "ts": 1795898098,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "asmr: Lasagna Cream Pies (i_see_you)",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897820,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "pooh: Oh CHRISTOPHER make me some Lasagna and put it in ALL my HOLES. Then put me in the oven and roast me like a DELICIOUS bear FEAST. EeEeEeEeEeEe.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795063003,
         "type": "superchat",
@@ -99441,6 +99564,14 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1795900753,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 30 months",
+        "message": "Member for 30 months apparently. How do you like that. Like to thank jay for putting on a good show and being a cool guy",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795063215,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -104890,6 +105021,38 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1795911712,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "ok the roommate is fired dsp:don't be poor in chat",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905462,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "vega: jay the lack of veggies is disturbing",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900564,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "listen the third anniversary is jays birtheday feb. 17 i already checked i've put in for the week off & gotta figure out getting to canada.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898384,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "listen i'm here you can start the stream now",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795129406,
         "type": "superchat",
@@ -112882,6 +113045,14 @@
       }
     ],
     "Generic_White_Male": [
+      {
+        "ts": 1795904430,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 32 months",
+        "message": "Italian senses tingling. I love lasagna (fart)",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1794696778,
         "type": "superchat",
@@ -129038,6 +129209,62 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1795911516,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pooh: oo woo woo! scooby dooby doo oo woo! :banana::banana::banana:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795910914,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "bob: 4 inches? Well. 2 is all yur getting from me",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795909858,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Its ok J. I'd eat that lasagna. If I had no taste",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795907619,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 17 months",
+        "message": "(plug_in) (plug_out) Glados: the robots R phucking. Phuck in (plug_in) phuck out (plug_out) now phuck in again (plug_in) phuck out (plug_out) good job",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795907295,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Werthers Original. Classic Diabetic candy. Sugar J",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900918,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "My undies smel like Semen. I call them cumder wear",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900677,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dont forget the secret ingredient. My cawk & balls",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795136689,
         "type": "superchat",
@@ -173573,6 +173800,22 @@
     ],
     "Mailmansson": [
       {
+        "ts": 1795900055,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "add some of your creme fraiche",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897984,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "banged the main last night n didnt pull out cream",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795132310,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -175062,6 +175305,14 @@
       }
     ],
     "rtusburritoeattingbrother": [
+      {
+        "ts": 1795903384,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I would sub the ricotta for some hot cum. Uggggggh",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795071817,
         "type": "superchat",
@@ -176920,6 +177171,22 @@
       }
     ],
     "Ryft7": [
+      {
+        "ts": 1795901492,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Is this the marathon stream",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900971,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Make it extra meaty and cheesy",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795134641,
         "type": "superchat",
@@ -195017,6 +195284,46 @@
     ],
     "Ones2Cents": [
       {
+        "ts": 1795911962,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Alpha and Omega",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795911533,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pooh: Well:chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795910906,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Looks like an Italian Threw up.. bet its Delicious",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795909825,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Pooh: I wouldnt even feed that Disgusting lasagna to Terrances Rats... JK Looks delicious",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898526,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Yawn",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1794703804,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -198058,6 +198365,62 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1795908584,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Do you REALLY want ME to send you a game?",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795907893,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "We have donated for almost 3 years I dont think Zelda will ever get new legs. It's time to put her down RIP Zelda you were a good cat with eye boogers",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905727,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": ":beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug::beer_mug:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905683,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": ":egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2::egg2:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905652,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": ":banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898188,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay puts his cream pie in the lasagna, that's his secret sauce in it.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897706,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Found out my dog can scale up a 6 foot fence",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795133715,
         "type": "superchat",
@@ -216691,6 +217054,14 @@
     ],
     "SmokingSocks220": [
       {
+        "ts": 1795907976,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 28 months",
+        "message": "What\u2019s up Jay happy holidays fockeR! ITALIAN STYLE",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1791085783,
         "type": "membership",
         "amount_usd": 1.99,
@@ -226627,6 +226998,14 @@
     ],
     "Dino_Spumonii": [
       {
+        "ts": 1795910171,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 18 months",
+        "message": "Let it cool. Fvck the lasagna. American Pie style",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795052289,
         "type": "membership",
         "amount_usd": 1.99,
@@ -228827,6 +229206,22 @@
     ],
     "andrewsorgi268": [
       {
+        "ts": 1795904055,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 10 months",
+        "message": "ill give you some Italian sausage :winking_face:",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795903489,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "You are.a beautiful man. It looks amazing. You are amazing. Happy Thanksgiving everyone from Philly!",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1789857675,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -229696,6 +230091,14 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1795902403,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 19 months",
+        "message": "Remember when you buried Vapist under the stairs? Don\u2019t forget to add a dash of Coke for true authentic Italian",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795137328,
         "type": "superchat",
@@ -238846,6 +239249,22 @@
       }
     ],
     "MikeMcc85": [
+      {
+        "ts": 1795900510,
+        "type": "superchat",
+        "amount_usd": 6.75,
+        "amount_raw": "\u00a35.00",
+        "message": "start with olive oil, fry garlic, add gud toms. a bunch of basil tied salt and sugar, the rind of Parm, take the basil out at the end with the rind.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900060,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "bas il",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1793994366,
         "type": "membership",
@@ -248172,6 +248591,46 @@
       }
     ],
     "jasonjenkins5067": [
+      {
+        "ts": 1795910757,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "It'll make a turd.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795910475,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Is K nub legaly allowed 2 say finger licking good",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795903573,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "U know theres a reason I don't stream on YouTube 3 & a half times a month 2 my community. Look like K Nubbs made it with his 1 good finger up his ass",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795902882,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Closing my shop, movin 2 Canada & b a gay youtuber",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795902464,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Are you cooking in a camo jacket? Canadians are weird. Like that little bit of liquid that comes out the mustard bottle when you first squeeze it.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795042258,
         "type": "superchat",
@@ -275381,6 +275840,14 @@
     ],
     "Vito_Scaletta-h6d": [
       {
+        "ts": 1795900234,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Listen play gta 6 on ps5 only 2 overheat hour late",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795135525,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -279110,6 +279577,62 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1795907444,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795907188,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Call it Grand Theft Tuesday",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795906800,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897827,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "You could have dressed as Mario and Vapist could have dressed as Luigi",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897440,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Where is Martha\u2019s side kick Snoop Vapist?",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897336,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I can wait to see Jay become Martha Stewart",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897091,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "The man from India wants a curry lasagna",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795063266,
         "type": "superchat",
@@ -283482,6 +284005,22 @@
       }
     ],
     "jdmahle": [
+      {
+        "ts": 1795908983,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795908903,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1787266289,
         "type": "giftmembership",
@@ -292861,6 +293400,14 @@
     ],
     "Gamermeetsworld": [
       {
+        "ts": 1795897102,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "First super chat",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795125322,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -294230,6 +294777,62 @@
       }
     ],
     "imnotmechanical0": [
+      {
+        "ts": 1795908399,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I won one of your food things requested thi as a prize you came through with it that's all. also, you should kiss everyone you meet on the forehead",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795908211,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Thanks 4 sharing your grams recipe and banning Vap",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795904003,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob:Jay forgot to mention that for every layer of lasagna he makes. He'll personally donate 69 cents to the micro pein foundation and spoon feed them",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795902280,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "make some shorts out of the extra lasagna noodles",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900597,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "every time you add an ingredient to the sauce you should say yeah phuck yeah like Randy from South park maintaining eye contact with vapist and chat",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898682,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "bob:Jay cover me in 7 layers of lasagna, stuff me with eggs like a turkey, pour marinara all over finish me and eat me like a dessert with a spoon",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898619,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1791592183,
         "type": "giftmembership",
@@ -296340,6 +296943,30 @@
       }
     ],
     "dan_evilrobot": [
+      {
+        "ts": 1795898919,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "I know you're making Lasagna? But once in a while, I like hearing stories on the internet, that Domino's and Pizza Hut are less popular in Italy.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795898059,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "I'm back, my stupid phone has to updated including YouTube App. It's annoying.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897119,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795042694,
         "type": "superchat",
@@ -298866,6 +299493,22 @@
       }
     ],
     "pixelboy83": [
+      {
+        "ts": 1795901600,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "how many you making? feeding homeless shelters?",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795901457,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "ur more of a beautiful man from this new angle",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1794446339,
         "type": "superchat",
@@ -305893,6 +306536,14 @@
     ],
     "raymarkable96": [
       {
+        "ts": 1795911474,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1710706410,
         "type": "membership",
         "amount_usd": 1.99,
@@ -309271,6 +309922,14 @@
     ],
     "jeffersontorres7102": [
       {
+        "ts": 1795902262,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Treat",
+        "message": "sent Treat",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1739584931,
         "type": "membership",
         "amount_usd": 1.99,
@@ -311334,6 +311993,14 @@
       }
     ],
     "freshhotline696": [
+      {
+        "ts": 1795906115,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "Listen I just showed up, can you take the lasagna out disassemble it then remake it so I can see it on stream",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1792721162,
         "type": "membership",
@@ -316081,6 +316748,70 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1795911854,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Everything always tastes better when you leave it in the fridge for 24 hours. Except pussy",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795911541,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "24 hour dollar rave for JKB 3 year anniversary?",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795909406,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "If you truly love lasagna This stream for for no 1",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795909116,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Not even 1 piss soaked gift from jooochy boochy",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905553,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Everyone Thank me for this lasagna by supporting J",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795905304,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "It\u2019s not K Nubbs layer until u rub my smegma on it",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795902487,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Disaster stream. No gifted. Lasagna ruined. Fuck!",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795900483,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "bob: restart the lasagna.slice up my micro. Get zelda high. Lick a switch cart. throw up for sauce. Garnish armpit hair that you shave cause ur ghey",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795134273,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -319164,6 +319895,14 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1795910038,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Make sure to serve it with a side of mixed veggies in honor of Night Breaker.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
       {
         "ts": 1795127107,
         "type": "superchat",
@@ -342001,6 +342740,30 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1795900197,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I want to stick my pahsta into your sauce.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795899333,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
+        "ts": 1795897435,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Y r u not cooking in bisexual lighting? Travesty.",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      },
+      {
         "ts": 1795135335,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -342215,6 +342978,36 @@
         "amount_raw": "Vice City heart",
         "message": "sent Vice City heart",
         "stream_id": "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940"
+      }
+    ],
+    "southwestjeffofficial": [
+      {
+        "ts": 1795898236,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Gold coin",
+        "message": "sent Gold coin",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      }
+    ],
+    "evanpietrone": [
+      {
+        "ts": 1795900185,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "Eeeeessd",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      }
+    ],
+    "JayRam85": [
+      {
+        "ts": 1795906418,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
       }
     ]
   }
