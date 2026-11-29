@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795137681,
+  "updated_ts": 1795912125,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -193,6 +193,12 @@
       "count": 62300,
       "source": "snapshot",
       "stream_id": "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811"
+    },
+    {
+      "ts": 1795911984,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
     }
   ]
 }
