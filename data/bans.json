@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795137673,
+  "updated_ts": 1795912115,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -536,7 +536,8 @@
     "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034",
     "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
-    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811"
+    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5888,6 +5889,16 @@
       "segments": null,
       "source_vod_id": "QeGBNwoNbXE",
       "source_platform": "youtube"
+    },
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657": {
+      "title": "LET'S MAKE A LASAGNA! | Cooking With JKB",
+      "start_ts": 1795897017,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OTQ4OZI7wQk",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -6225,14 +6236,35 @@
       "platforms": {
         "youtube": {
           "status": "active",
-          "since": 1795054537.097839,
+          "since": 1795911854.141412,
           "expires_ts": null,
-          "bans": 4,
+          "bans": 5,
           "timeouts": 0,
           "user_id": "UCIMf0YmeZHcsaMoL4stBQ6w"
         }
       },
       "events": [
+        {
+          "ts": 1795911854,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+          "inferred": true
+        },
+        {
+          "ts": 1795911760,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+        },
         {
           "ts": 1795054537,
           "platform": "youtube",
@@ -6824,8 +6856,8 @@
     "Manwithagoldengun": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1795128265,
+          "status": "active",
+          "since": 1795904942.357305,
           "expires_ts": null,
           "bans": 1,
           "timeouts": 0,
@@ -6833,6 +6865,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1795904942,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+          "inferred": true
+        },
         {
           "ts": 1795128265,
           "platform": "youtube",
@@ -6866,6 +6909,89 @@
           "moderator": null,
           "reason": null,
           "stream_id": "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811"
+        }
+      ]
+    },
+    "ShroomDukemsSSICheck": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1795904486,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCCY3taAD8tKbK-SWS9DsogQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1795904486,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+        }
+      ]
+    },
+    "bridesantiago": {
+      "platforms": {
+        "youtube": {
+          "status": "active",
+          "since": 1795908186.107063,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCv5JGzePnq-1rZstsHSd7rQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1795908186,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+          "inferred": true
+        },
+        {
+          "ts": 1795907977,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+        }
+      ]
+    },
+    "CarlFosterActor": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1795911740,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCWBrw37BEoNaReOI61MMXtg"
+        }
+      },
+      "events": [
+        {
+          "ts": 1795911740,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
         }
       ]
     }
