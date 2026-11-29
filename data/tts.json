@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1795137662,
+  "updated_ts": 1795912101,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -536,7 +536,8 @@
     "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034",
     "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
-    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811"
+    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
   ],
   "commands": {
     "xijinping": 233,
@@ -545,7 +546,7 @@
     "spooky": 73,
     "trickster": 103,
     "kratos": 25,
-    "asmr": 182,
+    "asmr": 183,
     "obama": 70,
     "confirmed": 2,
     "warmy": 619,
@@ -562,14 +563,14 @@
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 411,
-    "bob": 1385,
+    "bob": 1387,
     "jkb": 114,
-    "glados": 190,
+    "glados": 191,
     "king": 1,
     "pirate": 117,
     "jay": 16,
     "weeknd": 10,
-    "zerotwo": 172,
+    "zerotwo": 176,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -583,7 +584,7 @@
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 147,
+    "pooh": 152,
     "legends": 1,
     "dramatic": 23,
     "wings": 1,
@@ -654,7 +655,7 @@
     "terrifyingbob": 1,
     "chloe": 1,
     "katie": 1,
-    "vega": 14,
+    "vega": 15,
     "narator": 1,
     "optimus_prime": 7,
     "request": 1,
@@ -894,7 +895,7 @@
     "times": 1
   },
   "sounds": {
-    "fart": 1163,
+    "fart": 1165,
     "burp": 65,
     "laughter": 2,
     "boowomp": 41,
@@ -905,7 +906,7 @@
     "gta_mission_pass": 13,
     "peeing": 83,
     "evil_laugh": 28,
-    "i_see_you": 34,
+    "i_see_you": 35,
     "goofy_yell": 36,
     "heartbeat": 6,
     "fn_shield_drink": 9,
@@ -994,8 +995,8 @@
     "cod_mission_fail": 2,
     "phone_nokia": 2,
     "pluh": 1,
-    "plug_in": 3,
-    "plug_out": 2,
+    "plug_in": 6,
+    "plug_out": 5,
     "nope": 6,
     "glass_breaking": 1,
     "minecraft_explosion": 2,
@@ -6357,9 +6358,191 @@
       "segments": null,
       "source_vod_id": "QeGBNwoNbXE",
       "source_platform": "youtube"
+    },
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657": {
+      "title": "LET'S MAKE A LASAGNA! | Cooking With JKB",
+      "start_ts": 1795897017,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OTQ4OZI7wQk",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1795911533,
+      "username": "@Ones2Cents",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "Pooh: Well:chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo::chicken::pile_of_poo:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795911516,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "Pooh: oo woo woo! scooby dooby doo oo woo! :banana::banana::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795911420,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "pooh: :banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::snowflake:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795910914,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "bob: 4 inches? Well. 2 is all yur getting from me",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795909825,
+      "username": "@Ones2Cents",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "Pooh: I wouldnt even feed that Disgusting lasagna to Terrances Rats... JK Looks delicious",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795908503,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "zerotwo: \u30d0\u30c3\u30c8\u30bb\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30af\u30b9(fart) \u30d0\u30c3\u30c8\u30bb\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30af\u30b9",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1795907619,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "(plug_in) (plug_out) Glados: the robots R phucking. Phuck in (plug_in) phuck out (plug_out) now phuck in again (plug_in) phuck out (plug_out) good job",
+      "commands": [
+        "glados"
+      ],
+      "sounds": [
+        "plug_in",
+        "plug_out"
+      ]
+    },
+    {
+      "ts": 1795905940,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "zerotwo: For Dino - :banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::banana::hole::ice_cream::hole:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795905761,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "zerotwo: :banana::banana::banana::banana::banana::banana::banana::banana::banana::clinking_beer_mugs::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::strawberry::banana::banana::banana::banana::banana::banana::banana::pile_of_poo::pile_of_poo::pile_of_poo::pile_of_poo::pile_of_poo::banana::banana::banana::hole:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795905598,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "zerotwo: \u30d7\u30c3\u30bb\u30a3\u3000\u30c7\u30a3\u30c3\u30af\u3001\u30d7\u30c3\u30bb\u30a3\u3000\u30c7\u30a3\u30c3\u30af\u3001\u30a2\u30c3\u30b9\u3000\u30a2\u30c3\u30b9\u3001\u30d7\u30c3\u30bb\u30a3\u3000\u30c7\u30a3\u30c3\u30af \u30ef\u30f3\u30af",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795905462,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "vega: jay the lack of veggies is disturbing",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795904430,
+      "username": "@Generic_White_Male",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "Italian senses tingling. I love lasagna (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1795900483,
+      "username": "@KayNubbs",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "bob: restart the lasagna.slice up my micro. Get zelda high. Lick a switch cart. throw up for sauce. Garnish armpit hair that you shave cause ur ghey",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795898098,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "asmr: Lasagna Cream Pies (i_see_you)",
+      "commands": [
+        "asmr"
+      ],
+      "sounds": [
+        "i_see_you"
+      ]
+    },
+    {
+      "ts": 1795897820,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+      "message": "pooh: Oh CHRISTOPHER make me some Lasagna and put it in ALL my HOLES. Then put me in the oven and roast me like a DELICIOUS bear FEAST. EeEeEeEeEeEe.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1795135525,
       "username": "@Vito_Scaletta-h6d",
