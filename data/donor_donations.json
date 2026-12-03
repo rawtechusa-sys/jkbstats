@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795912105,
+  "updated_ts": 1796258721,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -537,7 +537,8 @@
     "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
-    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5899,6 +5900,16 @@
       "segments": null,
       "source_vod_id": "OTQ4OZI7wQk",
       "source_platform": "youtube"
+    },
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937": {
+      "title": "IS NINTENDO BACKTRACKING ON PHYSICAL GAMES?! \ud83d\udea8\ud83d\udea8 | JKB Streams",
+      "start_ts": 1796246977,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OPOsj64hRPM",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -9006,6 +9017,22 @@
     ],
     "GlamerousFrog": [
       {
+        "ts": 1796249108,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Hal9000: Dave took a shit in the airlock. It stank",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248296,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "I've been a menace in GTA6. Accidentally booted the shop owners cat and then bounced a basketball of a pensioners head. Going straight to hyeeelllllu",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1794607948,
         "type": "superchat",
         "amount_usd": 2.69,
@@ -11591,6 +11618,30 @@
       }
     ],
     "oni5498": [
+      {
+        "ts": 1796250532,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30a2\u30a4\u3000\u30cb\u30fc\u30c9\u3000\u30c8\u30a5\u3000\u30d5\u30a1\u30c3\u30af\u3000\u30e6\u30fc\uff01\u3000\u30b8\u30a7\u30a4\u30b6\u30c3\u30b9\u3000\u30b5\u30f3\u30bf\u3000\u30d3\u30fc\u30a2\u30eb\u30c9(fart)",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248882,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30d0\u30c3\u30c8\u30db\u30fc\u30eb\u3000\u30d0\u30c3\u30c8\u30c3\u30af\u30b9\u3000\u30d0\u30c3\u30c8\u30af\u30e9\u30c3\u30af\u3000\u30d0\u30c3\u30c8\u3000\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9:banana:\u30a2\u30c3\u30b9:banana:\u30a2\u30c3\u30b9",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248527,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: :banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9:banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9:banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9:banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9:banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795908503,
         "type": "superchat",
@@ -17379,6 +17430,62 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1796256337,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I watch your stream to raise my cock",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253912,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "annalynn or Thalia",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253805,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "annabelle Loomis",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253366,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "pooh: if god is watching, the devil is getting fucked by boochiiiiiiiiiii ehhheeeeeeeeeee",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253143,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Lorelei",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253029,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Kayla Madalyn",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252811,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pooh: Sent you a game. name her Clare!",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795898460,
         "type": "superchat",
@@ -41056,6 +41163,14 @@
     ],
     "DarthOmegas": [
       {
+        "ts": 1796249192,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "my virtual graduation is Saturday, my work knew this they let everyone off so I have to work during it, im calling in with Lasgana poisoning",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795047671,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -64289,6 +64404,14 @@
       }
     ],
     "towerdragon4487": [
+      {
+        "ts": 1796257068,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::monkey::banana::horse::monkey::banana::horse::banana::horse::banana::horse::banana::monkey:",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795911420,
         "type": "superchat",
@@ -105022,6 +105145,22 @@
     ],
     "woody4077": [
       {
+        "ts": 1796251553,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "vapist has a new job he's a bail-erina now",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796250076,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "vega: jay i've arrived you can start the stream noiw also r.i.p. micheal caine also: glorious yo ones stay ghey warmy: serge x stay grey",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795911712,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -116021,6 +116160,14 @@
       }
     ],
     "Blaqk_Sheep": [
+      {
+        "ts": 1796248470,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "my man JKB much live bro I'd love to get you into Star Citizen :glowing_star: you would have a blast :ok_hand: when you have time you should check it out I'm building an org and would be down to invite u and the chat!",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795042845,
         "type": "superchat",
@@ -156868,6 +157015,22 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1796258210,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I have the old james bond soundtracks by John Barry. I am missing a view to a kill.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796255179,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 25 months",
+        "message": "25 months.... damn ... onto more!! praise Jayus",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795127414,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -172660,6 +172823,14 @@
     ],
     "Marzrep": [
       {
+        "ts": 1796248350,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "not a super fan of AI but the recomps are so good.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1788039480,
         "type": "membership",
         "amount_usd": 1.99,
@@ -173085,6 +173256,30 @@
       }
     ],
     "ShanesWorld25": [
+      {
+        "ts": 1796251224,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "loving GTA 6. more like red dead 2 then GTA 5",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796251103,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "haven't had fun with GTA since San Andreas.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248158,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 21 months",
+        "message": "what's up Jay. I picked up Terminator no fate collectors edition during black Friday sales at good price. plus GTA 6 is a good Game, I'm enjoying it.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1793832195,
         "type": "membership",
@@ -198366,6 +198561,30 @@
     ],
     "RawrDakota": [
       {
+        "ts": 1796254089,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I blame Ones for the Canada hacking, he's been playing with AI not in a container",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252160,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "If a cougar needs a hearing aid, would she be a def leppard?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248908,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795908584,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -221708,6 +221927,14 @@
     ],
     "TheRomanVictor": [
       {
+        "ts": 1796250196,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795039744,
         "type": "membership",
         "amount_usd": 1.99,
@@ -222495,6 +222722,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1796248671,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "RIP Michael Caine \ud83c\uddec\ud83c\udde7",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795126475,
         "type": "superchat",
@@ -230091,6 +230326,78 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1796254139,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Why did Ones do an 18hr vid on RTU",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253518,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "If the devil has 6 cocks it also has 6 asses",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796253232,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Metal Jesus went on Johnny's show...im sad for you",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252740,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "can we watch Venuzualian Bigfoot sightings?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252356,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm tired of your secret streams. 4am lets go",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252108,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Can you tell B00ch hi for me",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796251740,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay seriously the new Wurwfolf movie?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796251390,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Can we please watch bigfoot?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796251335,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795902403,
         "type": "membership",
@@ -237709,6 +238016,14 @@
       }
     ],
     "Insomniac416": [
+      {
+        "ts": 1796254818,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "i gotta see u & rich kiss in the rain upside down spiderman 1 style. lets go.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1792531189,
         "type": "superchat",
@@ -248592,6 +248907,46 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1796256177,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Success is getting a chick to suck U off no charge",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252070,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I bet he puts his used condoms back in the plastic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248588,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "To join Black Sheeps group U have 2 submit nudes",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248413,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I been dehydrated working though my porn backlog",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248076,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "U could always shift 2 a porn Chanel & puppies",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795910757,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -257616,6 +257971,14 @@
     ],
     "astrozombies751": [
       {
+        "ts": 1796250315,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Your ass is going to backtrack to my caulk",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1794609359,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -263006,6 +263369,14 @@
     ],
     "mcnasty72": [
       {
+        "ts": 1796251204,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1794612399,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -264578,6 +264949,14 @@
     ],
     "AmberHeardsDung": [
       {
+        "ts": 1796248556,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Finally got GTA6 and I\u2019m already bored af 4 days n",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795040794,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -265917,6 +266296,14 @@
       }
     ],
     "QHuffer": [
+      {
+        "ts": 1796251483,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 13 months",
+        "message": "No one wants another two hours, edjiot man",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795054934,
         "type": "gift",
@@ -277958,6 +278345,14 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1796248014,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Rich is similar to Kirby. just call him instead",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795042413,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -279577,6 +279972,14 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1796249751,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "2 from the man in India",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795907444,
         "type": "giftmembership",
@@ -284005,6 +284408,14 @@
       }
     ],
     "jdmahle": [
+      {
+        "ts": 1796251254,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795908983,
         "type": "giftmembership",
@@ -296944,6 +297355,30 @@
     ],
     "dan_evilrobot": [
       {
+        "ts": 1796252094,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "Speaking of physical, have you heard about best buy is bring back physical Blu-rays again. Even though it's the same company that they did not care about their customers.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796249297,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "The only two new Blu-rays I have right now is both the collector's edition of Rob Zombie third trilogy and Rambo trilogy from Amazon exclusives. I'll post it on discord.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248274,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795898919,
         "type": "superchat",
         "amount_usd": 3.59,
@@ -299153,6 +299588,14 @@
       }
     ],
     "Destruktor1111": [
+      {
+        "ts": 1796257641,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795056294,
         "type": "superchat",
@@ -316748,6 +317191,46 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1796255004,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 12 months",
+        "message": "Exposed",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796254249,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796252827,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Jay when u getting down 1 knee asking to Murray U?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796250644,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Gta 6 needs better custom map markers. Thoughts?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796249811,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Soooo what\u2019s up guys HCG and metal Jesus here",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795911854,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -319895,6 +320378,14 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1796251725,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Let the record show I'm a witness to say: Zay and Kay are conspiring to out poor Jay. Kinda gay, if you ask me.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795910038,
         "type": "superchat",
@@ -330637,6 +331128,118 @@
       }
     ],
     "greenmind924": [
+      {
+        "ts": 1796250598,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796250498,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796250387,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248948,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248888,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248827,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248767,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248686,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248626,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248565,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248495,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248425,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248296,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "jays house is haunted cause he has a haunted bad dragon d1ld0",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796247620,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1794434019,
         "type": "gift",
@@ -342740,6 +343343,54 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1796256303,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Hal9000: I watch ur stream 2 raise my self esteem.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796251054,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Each GTA Tuesday, figure out new way to off Lucia.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248904,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Hal9000: J, ur a grown adult Canadian male with an unnatural libido. Ur allowed 2 get butt hurt about this or hurt other peoples butts. Whatever works",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248564,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Hal9000: I had the same problem. Took week off of work in September, then got the worst flu of my life mid week which ruined the rest of my vacation.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796248253,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Hal9000: Also, hello Jay, how are you doing today?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
+        "ts": 1796247929,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Hal9000: I made this game, Jay. You must buy it and be happy, Jay. Or I will send a terminator that looks like Lot Lizard Rich to phuck you senseless.",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
+      {
         "ts": 1795900197,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -342991,6 +343642,14 @@
       }
     ],
     "evanpietrone": [
+      {
+        "ts": 1796248489,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Support Canadian cats. Will the Jaystaion entertainment system have physical media ? Will it play Betamax?",
+        "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+      },
       {
         "ts": 1795900185,
         "type": "membership",
