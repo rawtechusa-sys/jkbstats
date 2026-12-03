@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1795912115,
+  "updated_ts": 1796258731,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -537,7 +537,8 @@
     "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
-    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5899,6 +5900,16 @@
       "segments": null,
       "source_vod_id": "OTQ4OZI7wQk",
       "source_platform": "youtube"
+    },
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937": {
+      "title": "IS NINTENDO BACKTRACKING ON PHYSICAL GAMES?! \ud83d\udea8\ud83d\udea8 | JKB Streams",
+      "start_ts": 1796246977,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OPOsj64hRPM",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -6974,8 +6985,8 @@
     "CarlFosterActor": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1795911740,
+          "status": "active",
+          "since": 1796251303.941623,
           "expires_ts": null,
           "bans": 1,
           "timeouts": 0,
@@ -6983,6 +6994,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1796251303,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
+          "inferred": true
+        },
         {
           "ts": 1795911740,
           "platform": "youtube",
@@ -6992,6 +7014,30 @@
           "moderator": null,
           "reason": null,
           "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+        }
+      ]
+    },
+    "CellWatersArchive-g9q": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1796248404,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCgxf392e1u6Ne0rRZUfb52A"
+        }
+      },
+      "events": [
+        {
+          "ts": 1796248404,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
         }
       ]
     }
