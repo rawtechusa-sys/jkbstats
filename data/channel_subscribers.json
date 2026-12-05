@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796258742,
+  "updated_ts": 1796511174,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -205,6 +205,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+    },
+    {
+      "ts": 1796511072,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
     }
   ]
 }
