@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796258721,
+  "updated_ts": 1796511153,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -538,7 +538,8 @@
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
-    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5909,6 +5910,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "OPOsj64hRPM",
+      "source_platform": "youtube"
+    },
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942": {
+      "title": "HOMEMADE MEATBALLS! | JKB Cooking",
+      "start_ts": 1796503182,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "N6PFRcmQu8E",
       "source_platform": "youtube"
     }
   },
@@ -11618,6 +11629,46 @@
       }
     ],
     "oni5498": [
+      {
+        "ts": 1796509210,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "pooh: Like the phucking stream so Ionas can feed.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796508180,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "xijinping: Assalt the balls (fart)",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796507485,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "bob: What time will you two touch balls and phuck?",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796507265,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "xijinping: You hate live? You bucket of misery!ass",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506846,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796250532,
         "type": "superchat",
@@ -17430,6 +17481,30 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1796511036,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Send me the recipe I\u2019m a lazy fuck and hangry",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796510733,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I enjoyed watching ionas fondling those balls :basketball:",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796510546,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Send me the recipe and I\u2019ll make it. Looks good",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796256337,
         "type": "superchat",
@@ -45725,6 +45800,14 @@
     ],
     "DougSavona": [
       {
+        "ts": 1796503611,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 32 months",
+        "message": "4 more months and it'll be 3 years lets go I'm so happy to be here for it can get another 3 more",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1795901643,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -64405,6 +64488,14 @@
     ],
     "towerdragon4487": [
       {
+        "ts": 1796508836,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh: so he is boogie 2988 got it :banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::snowflake::horse::banana::banana::horse:",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1796257068,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -78294,6 +78385,22 @@
       }
     ],
     "SpooksterVibes": [
+      {
+        "ts": 1796504533,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "pooh: O Satana gloriose, quaeso, benedic hanc carnem nostro glorioso amore pleno, et bonam cenam habete. Amen.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796504412,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "pooh: Delicious meat for a special treat. EeEeEeEe",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1795898098,
         "type": "superchat",
@@ -99687,6 +99794,22 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1796510520,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Don't choke on your own balls Jay,",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796507284,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I can be same way, prefer listening on my own",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1795900753,
         "type": "membership",
         "amount_usd": 1.99,
@@ -105144,6 +105267,30 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1796509871,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "dsp: does it a have robust urban garlic flavor?",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506478,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "what happened to,live at 5?when you become preside you have to put dreamncastguy in charge of the fisheries department dsp: now charge 2k to see zedla",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506227,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 29 months",
+        "message": "alanwake: listen i'm awakenow restart the stream and fireme also herea heres some money from the man in calcutta dsp: don't be poor in chat",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796251553,
         "type": "superchat",
@@ -115755,6 +115902,14 @@
     ],
     "arisenarmory": [
       {
+        "ts": 1796509223,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1772932511,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -116160,6 +116315,14 @@
       }
     ],
     "Blaqk_Sheep": [
+      {
+        "ts": 1796505395,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796248470,
         "type": "membership",
@@ -173257,6 +173420,14 @@
     ],
     "ShanesWorld25": [
       {
+        "ts": 1796503994,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1796251224,
         "type": "superchat",
         "amount_usd": 2.7,
@@ -175500,6 +175671,14 @@
       }
     ],
     "rtusburritoeattingbrother": [
+      {
+        "ts": 1796508916,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "listen come in my pasta and pour it on my back",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1795903384,
         "type": "superchat",
@@ -198561,6 +198740,54 @@
     ],
     "RawrDakota": [
       {
+        "ts": 1796507373,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Some bands are so much better live, like GWAR and Babymetal. Their stage performances take their music to a whole new level.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506692,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506076,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Why is there no Christmas tree up!!!!",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796505037,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Send me a beer",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796504225,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "We want your balls, not rubbery ones.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796503357,
+        "type": "superchat",
+        "amount_usd": 50.0,
+        "amount_raw": "$50.00",
+        "message": "GET IN A FUCKING SUUUUUUUUIT WHILE MAKING METAL MEATBALLS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1796254089,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -218659,6 +218886,14 @@
     ],
     "timmarcoux": [
       {
+        "ts": 1796504200,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh: :rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster:",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1794696458,
         "type": "superchat",
         "amount_usd": 5.02,
@@ -222722,6 +222957,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1796506041,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Jay I\u2019m eating Korean meatballs and they are the dog\u2019s bollocks!",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796248671,
         "type": "superchat",
@@ -230326,6 +230569,30 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1796508594,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "It's official Saturday is Jay and Friends cooking",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506267,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Listen, put bagels on your stove and fall asleep",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796504649,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay can we watch the 18hr Rich movie, Jesus Christ",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796254139,
         "type": "superchat",
@@ -248907,6 +249174,22 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1796505586,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I heard chicks would drown if they used a bidet",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796505419,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Ask her which hand she wipes with. Just wondering",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1796256177,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -256160,6 +256443,14 @@
       }
     ],
     "ArcadeIntelligence": [
+      {
+        "ts": 1796503482,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 12 months",
+        "message": "1 Full year & counting \ud83d\udc4a\ud83c\udfff:video_game::joystick::trackball:",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1794001171,
         "type": "membership",
@@ -266750,6 +267041,14 @@
       }
     ],
     "violationentertainment": [
+      {
+        "ts": 1796503962,
+        "type": "superchat",
+        "amount_usd": 4.7,
+        "amount_raw": "A$6.66",
+        "message": "Witch:J Jay Jae Jaay J, Jae J J jay jaay Jaaay! J jae jae, J J Jaaay(knock)jae J, JJay Jay J. J. J! J!!! Jay Jay Jay, jae J(knock)jae j, j jayjay j.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1794694692,
         "type": "superchat",
@@ -278345,6 +278644,22 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1796508717,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay did you see the current OnlyUseMeBlade drama? He is a streamer like u and had his leg amputated just below the knee due to diabetes & alcoholism",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796508062,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Jay--please teach her about WingsofRedemption. He's another famous person you could introduce her to.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1796248014,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -284408,6 +284723,14 @@
       }
     ],
     "jdmahle": [
+      {
+        "ts": 1796509173,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796251254,
         "type": "giftmembership",
@@ -317191,6 +317514,22 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1796506667,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Ionas should be new host they cooler/funnier > Jay",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796506033,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Jay I\u2019m stealing Ionas from you now I know they like Monkey Island. My electric standing desk came early so I\u2019m busy putting it together. But heres $5",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1796255004,
         "type": "membership",
         "amount_usd": 1.99,
@@ -320337,6 +320676,14 @@
     ],
     "seamonkey8435": [
       {
+        "ts": 1796505225,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 9 months",
+        "message": "Make sure you make those balls big. Big balls",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
         "ts": 1795041715,
         "type": "membership",
         "amount_usd": 1.99,
@@ -320378,6 +320725,30 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1796506767,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Blow Out and Dressed to kill are my favorite De Palma films. R.I.P michael caine",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796505616,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Ioannes? Thats a Greek name right? sorry if TTS butchered it.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
+      {
+        "ts": 1796505308,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay cannot wait to put those balls in his mouth.",
+        "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+      },
       {
         "ts": 1796251725,
         "type": "superchat",
