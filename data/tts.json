@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1796258716,
+  "updated_ts": 1796511149,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -538,10 +538,11 @@
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
-    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937"
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942"
   ],
   "commands": {
-    "xijinping": 233,
+    "xijinping": 235,
     "biden": 90,
     "witch": 569,
     "spooky": 73,
@@ -563,15 +564,15 @@
     "glorious": 99,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 411,
-    "bob": 1387,
+    "dsp": 414,
+    "bob": 1388,
     "jkb": 114,
     "glados": 191,
     "king": 1,
     "pirate": 117,
     "jay": 16,
     "weeknd": 10,
-    "zerotwo": 179,
+    "zerotwo": 180,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -585,7 +586,7 @@
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 155,
+    "pooh": 160,
     "legends": 1,
     "dramatic": 23,
     "wings": 1,
@@ -608,7 +609,7 @@
     "spongebob": 22,
     "hikari": 22,
     "kanye": 2,
-    "alanwake": 102,
+    "alanwake": 103,
     "obiwan": 9,
     "hearts": 1,
     "noises": 1,
@@ -897,7 +898,7 @@
     "also": 1
   },
   "sounds": {
-    "fart": 1166,
+    "fart": 1167,
     "burp": 65,
     "laughter": 2,
     "boowomp": 41,
@@ -6380,9 +6381,154 @@
       "segments": null,
       "source_vod_id": "OPOsj64hRPM",
       "source_platform": "youtube"
+    },
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942": {
+      "title": "HOMEMADE MEATBALLS! | JKB Cooking",
+      "start_ts": 1796503182,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "N6PFRcmQu8E",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1796509871,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "dsp: does it a have robust urban garlic flavor?",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796509210,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "pooh: Like the phucking stream so Ionas can feed.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796508836,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "pooh: so he is boogie 2988 got it :banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::snowflake::horse::banana::banana::horse:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796508180,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "xijinping: Assalt the balls (fart)",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1796507485,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "bob: What time will you two touch balls and phuck?",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796507265,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "xijinping: You hate live? You bucket of misery!ass",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796506846,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "zerotwo: \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9 \u30d0\u30c3\u30c8\u30bb\u30c3\u30af\u30b9",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796506478,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "what happened to,live at 5?when you become preside you have to put dreamncastguy in charge of the fisheries department dsp: now charge 2k to see zedla",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796506227,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "alanwake: listen i'm awakenow restart the stream and fireme also herea heres some money from the man in calcutta dsp: don't be poor in chat",
+      "commands": [
+        "alanwake",
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796504533,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "pooh: O Satana gloriose, quaeso, benedic hanc carnem nostro glorioso amore pleno, et bonam cenam habete. Amen.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796504412,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "pooh: Delicious meat for a special treat. EeEeEeEe",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796504200,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+      "message": "Pooh: :rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster::rooster:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1796257068,
       "username": "@towerdragon4487",
