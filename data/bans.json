@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796511164,
+  "updated_ts": 1796963649,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -539,7 +539,8 @@
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
-    "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5921,6 +5922,16 @@
       "segments": null,
       "source_vod_id": "N6PFRcmQu8E",
       "source_platform": "youtube"
+    },
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914": {
+      "title": "THE GAME AWARDS 2026 LIVE REACTION | JKB Streams",
+      "start_ts": 1796939354,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "7Q9LIid06n0",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -6458,14 +6469,45 @@
       "platforms": {
         "youtube": {
           "status": "active",
-          "since": 1795043849.98618,
+          "since": 1796947742.847965,
           "expires_ts": null,
-          "bans": 1,
+          "bans": 3,
           "timeouts": 0,
           "user_id": "UCx-KeTEBw01opF1XMVdf89A"
         }
       },
       "events": [
+        {
+          "ts": 1796947742,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+          "inferred": true
+        },
+        {
+          "ts": 1796947646,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
+        },
+        {
+          "ts": 1796947545,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
+        },
         {
           "ts": 1795043849,
           "platform": "youtube",
@@ -7055,8 +7097,8 @@
     "NDIRISH771": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1796509133,
+          "status": "active",
+          "since": 1796963154.099892,
           "expires_ts": null,
           "bans": 2,
           "timeouts": 0,
@@ -7064,6 +7106,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1796963154,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+          "inferred": true
+        },
         {
           "ts": 1796509133,
           "platform": "youtube",
@@ -7083,6 +7136,41 @@
           "moderator": null,
           "reason": null,
           "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+        }
+      ]
+    },
+    "BackshotJunior": {
+      "platforms": {
+        "youtube": {
+          "status": "active",
+          "since": 1796951612.313223,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UC-r1ozPpZLUzuDbge1RkFgg"
+        }
+      },
+      "events": [
+        {
+          "ts": 1796951612,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+          "inferred": true
+        },
+        {
+          "ts": 1796951178,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
         }
       ]
     }
