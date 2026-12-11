@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796511174,
+  "updated_ts": 1796963660,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -211,6 +211,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+    },
+    {
+      "ts": 1796963508,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
     }
   ]
 }
