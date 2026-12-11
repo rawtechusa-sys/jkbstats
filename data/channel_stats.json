@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796511161,
+  "updated_ts": 1796963647,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -539,7 +539,8 @@
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
-    "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10224,6 +10225,24 @@
       "avg_viewers": 72.88,
       "avg_chat_mpm": 6.88,
       "avg_active_chatters": 15.82,
+      "percent_paused": null
+    },
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914": {
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "title": "THE GAME AWARDS 2026 LIVE REACTION | JKB Streams",
+      "start_ts": 1796939354,
+      "end_ts": 1796963508,
+      "duration_sec": 24154,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 503.64,
+      "donation_count": 136,
+      "donations_per_min": 1.2511,
+      "peak_viewers": 198,
+      "avg_viewers": 156.88,
+      "avg_chat_mpm": 15.4,
+      "avg_active_chatters": 26.0,
       "percent_paused": null
     }
   }
