@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1796511149,
+  "updated_ts": 1796963629,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -539,10 +539,11 @@
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
-    "homemade_meatballs_jkb_cooking_2026-12-05_203942"
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942",
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
   ],
   "commands": {
-    "xijinping": 235,
+    "xijinping": 238,
     "biden": 90,
     "witch": 569,
     "spooky": 73,
@@ -554,22 +555,22 @@
     "warmy": 620,
     "emoguy": 20,
     "baymax": 132,
-    "trump": 580,
+    "trump": 581,
     "girlfriend": 88,
     "story": 1,
     "forrest": 208,
     "point": 1,
     "kid": 1,
     "batman": 8,
-    "glorious": 99,
+    "glorious": 100,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 414,
-    "bob": 1388,
-    "jkb": 114,
+    "dsp": 416,
+    "bob": 1389,
+    "jkb": 115,
     "glados": 191,
     "king": 1,
-    "pirate": 117,
+    "pirate": 118,
     "jay": 16,
     "weeknd": 10,
     "zerotwo": 180,
@@ -582,11 +583,11 @@
     "idea": 6,
     "jingle_bells": 16,
     "it": 4,
-    "beauty": 73,
+    "beauty": 74,
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 160,
+    "pooh": 165,
     "legends": 1,
     "dramatic": 23,
     "wings": 1,
@@ -609,8 +610,8 @@
     "spongebob": 22,
     "hikari": 22,
     "kanye": 2,
-    "alanwake": 103,
-    "obiwan": 9,
+    "alanwake": 104,
+    "obiwan": 10,
     "hearts": 1,
     "noises": 1,
     "mark": 65,
@@ -657,7 +658,7 @@
     "terrifyingbob": 1,
     "chloe": 1,
     "katie": 1,
-    "vega": 16,
+    "vega": 17,
     "narator": 1,
     "optimus_prime": 7,
     "request": 1,
@@ -723,10 +724,10 @@
     "soon": 1,
     "question": 4,
     "emio": 1,
-    "morgan": 8,
+    "morgan": 9,
     "this": 2,
     "persia": 1,
-    "to": 1,
+    "to": 2,
     "dcg": 2,
     "alert": 1,
     "trum": 1,
@@ -895,11 +896,13 @@
     "concentratebob": 1,
     "concentrateasmr": 1,
     "times": 1,
-    "also": 1
+    "also": 1,
+    "old": 1,
+    "control": 1
   },
   "sounds": {
     "fart": 1167,
-    "burp": 65,
+    "burp": 67,
     "laughter": 2,
     "boowomp": 41,
     "pants_unzip": 119,
@@ -6391,9 +6394,273 @@
       "segments": null,
       "source_vod_id": "N6PFRcmQu8E",
       "source_platform": "youtube"
+    },
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914": {
+      "title": "THE GAME AWARDS 2026 LIVE REACTION | JKB Streams",
+      "start_ts": 1796939354,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "7Q9LIid06n0",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1796962796,
+      "username": "@Enraged-Gecko",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "JKB: Goatze Unleashed",
+      "commands": [
+        "jkb"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796961518,
+      "username": "@devinlyda",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Obiwan: the force is with us. It surrounds us. Mmmmmm",
+      "commands": [
+        "obiwan"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796957574,
+      "username": "@KayNubbs",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Morgan: And it was this day. The day Jay found a way. That Booch showed up after years away. His wallets smelled like piss, a guy I\u2019d always miss. Jay",
+      "commands": [
+        "morgan"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796957072,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Xijinping: so good Engrish. So much Asian! I come",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796953553,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Xijinping: Asia man! He speak uh bery good Engrish",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796952982,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Xijinping: paid for by Communist Chinese Party!",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796952442,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Beauty: Lady Gaga. My pussie's vibrating. Lesbians",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796951938,
+      "username": "@Ones2Cents",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "POOH: Big Dick Daddy is Back BABY!",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796951034,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Vega: HOLY SHIT JAY IS LIVE. ALL HAIL JAYSUS KING OF GAMING, BISEXUAL LIGHTING & LOT LIZARDS. MAY HE FOREVER MAKE US LAUGH. BUT NOT PEE OUR PANTS.",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796948565,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "glorious: there's Asian men on the stage again",
+      "commands": [
+        "glorious"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796947932,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "bob: anybody want a blo job for $2? Come on down!",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796947439,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "DSP: I. am. phucking. ree.tarded. That is all.",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796944946,
+      "username": "@Enraged-Gecko",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Control: Resonant is an outstanding game and it\u2019s on sale at the moment.",
+      "commands": [
+        "control"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796943873,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Here's something that will make you feel old: Macaulay Culkin is the same age that Joe Pesci was at the beginning of the first Home Alone film",
+      "commands": [
+        "old"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796943134,
+      "username": "@KayNubbs",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Oh my god (burp) I\u2019m gonna puke on my dick (burp)",
+      "commands": [],
+      "sounds": [
+        "burp"
+      ]
+    },
+    {
+      "ts": 1796941828,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "alanwake: listen jay here's 2 from the man in Calcutta also the results are roommate gives this stream a 5 out of 10 dsp: don't be poor in chat",
+      "commands": [
+        "alanwake",
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796941446,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Welcome to The Game Awards with your host Sammy Davis Jr from the grave. And the award for Best Game goes to: Custer\u2019s Revenge.",
+      "commands": [
+        "to"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796940902,
+      "username": "@Vito_Scaletta-h6d",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Trump: America Dry is tremendous",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796940670,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Pirate: Hurfle smurgle hurga churgle murga durgles",
+      "commands": [
+        "pirate"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796940545,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "pooh::banana::banana::banana::banana::banana::banana::horse::horse::horse::horse::horse::banana::banana::banana::banana::banana::banana::banana::banana::banana::horse::horse::horse::horse::horse::horse::banana::banana::banana::banana::banana::banana::banana::horse::horse::horse::horse::horse::horse::banana::banana::banana::banana::banana::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796940270,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Pooh: I\u2019m also sick Jay, you\u2019re not alone",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796940170,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Pooh: :chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1796939882,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+      "message": "Pooh: Is AI Jay going to host tonight? Feel better",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1796509871,
       "username": "@woody4077",
