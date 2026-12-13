@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1796963629,
+  "updated_ts": 1797132183,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -540,12 +540,13 @@
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
-    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
   ],
   "commands": {
     "xijinping": 238,
     "biden": 90,
-    "witch": 569,
+    "witch": 570,
     "spooky": 73,
     "trickster": 103,
     "kratos": 25,
@@ -566,14 +567,14 @@
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 416,
-    "bob": 1389,
-    "jkb": 115,
+    "bob": 1391,
+    "jkb": 116,
     "glados": 191,
     "king": 1,
     "pirate": 118,
     "jay": 16,
     "weeknd": 10,
-    "zerotwo": 180,
+    "zerotwo": 182,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -587,7 +588,7 @@
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 165,
+    "pooh": 167,
     "legends": 1,
     "dramatic": 23,
     "wings": 1,
@@ -898,10 +899,12 @@
     "times": 1,
     "also": 1,
     "old": 1,
-    "control": 1
+    "control": 1,
+    "reporter": 1,
+    "sabbath": 1
   },
   "sounds": {
-    "fart": 1167,
+    "fart": 1172,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -6404,9 +6407,146 @@
       "segments": null,
       "source_vod_id": "7Q9LIid06n0",
       "source_platform": "youtube"
+    },
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358": {
+      "title": "THE GAME AWARDS FAILED US ALL | JKB Streams",
+      "start_ts": 1797112438,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "rfVpyDbkQz0",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1797131469,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Pooh::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797118011,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "zerotwo: \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9, \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9, :banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9(fart) \u30a2\u30c3\u30b9",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797117817,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "zerotwo: \u30aa\u30fc\u30c6\u30a3\u30a3\u30b9\u30c6\u30a3\u30c3\u30af:banana:\u30aa\u30fc\u30c6\u30a3\u30a3\u30b9\u30c6\u30a3\u30c3\u30af:banana:\u30aa\u30fc\u30c6\u30a3\u30a3\u30b9\u30c6\u30a3\u30c3\u30af:banana:(fart)",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797115943,
+      "username": "@Generic_White_Male",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "jay looking like a 3 course meal (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797115384,
+      "username": "@dan_evilrobot",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Well, I got a new vinyl record is Black Sabbath: Back to the Beginning that comes with 4K UHD Blu-rays inside. Ozzy Osborne's last final live concert.",
+      "commands": [
+        "sabbath"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797114094,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "JKB: we\u2019re also gonna talk about me coming",
+      "commands": [
+        "jkb"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797114002,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Witch: Joochy Boochy",
+      "commands": [
+        "witch"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797113863,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Bob: why do hotdogs come in a pack of 12 when I can only fit 10 up my ass. (fart) (fart) sorry 8bit Eric eat the hotdogs.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797113823,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Pooh::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797113491,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Rockstar didn\u2019t pay off the Game Awards. They just gave Geoff a happy ending. Bob: happy endings are for fairy tales and SmashJT.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797113028,
+      "username": "@Mysterr_E",
+      "platform": "youtube",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "message": "Reporter: Coming up next on Maury. Johnny Millennium is cheating on Jay with Metal Jesus Rocks! JAY, you are NOT the FATHER!",
+      "commands": [
+        "reporter"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1796962796,
       "username": "@Enraged-Gecko",
