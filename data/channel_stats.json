@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796963647,
+  "updated_ts": 1797132197,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -540,7 +540,8 @@
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
-    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10243,6 +10244,24 @@
       "avg_viewers": 156.88,
       "avg_chat_mpm": 15.4,
       "avg_active_chatters": 26.0,
+      "percent_paused": null
+    },
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358": {
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+      "title": "THE GAME AWARDS FAILED US ALL | JKB Streams",
+      "start_ts": 1797112438,
+      "end_ts": 1797132062,
+      "duration_sec": 19624,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 605.27,
+      "donation_count": 124,
+      "donations_per_min": 1.8506,
+      "peak_viewers": 141,
+      "avg_viewers": 109.22,
+      "avg_chat_mpm": 7.04,
+      "avg_active_chatters": 16.46,
       "percent_paused": null
     }
   }
