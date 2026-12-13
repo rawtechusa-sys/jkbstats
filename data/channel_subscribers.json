@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796963660,
+  "updated_ts": 1797132210,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -217,6 +217,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
+    },
+    {
+      "ts": 1797132062,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
     }
   ]
 }
