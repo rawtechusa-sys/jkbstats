@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1796963636,
+  "updated_ts": 1797132188,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -540,7 +540,8 @@
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
-    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914"
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5931,6 +5932,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "7Q9LIid06n0",
+      "source_platform": "youtube"
+    },
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358": {
+      "title": "THE GAME AWARDS FAILED US ALL | JKB Streams",
+      "start_ts": 1797112438,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "rfVpyDbkQz0",
       "source_platform": "youtube"
     }
   },
@@ -11640,6 +11651,22 @@
       }
     ],
     "oni5498": [
+      {
+        "ts": 1797118011,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9, \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9, :banana:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9(fart) \u30a2\u30c3\u30b9",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797117817,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30aa\u30fc\u30c6\u30a3\u30a3\u30b9\u30c6\u30a3\u30c3\u30af:banana:\u30aa\u30fc\u30c6\u30a3\u30a3\u30b9\u30c6\u30a3\u30c3\u30af:banana:\u30aa\u30fc\u30c6\u30a3\u30a3\u30b9\u30c6\u30a3\u30c3\u30af:banana:(fart)",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796509210,
         "type": "superchat",
@@ -17492,6 +17519,14 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1797131171,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "It's rich after he loses another 50 lbs. 10 years",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796511036,
         "type": "superchat",
@@ -29094,6 +29129,86 @@
       }
     ],
     "CheckmateStallioN": [
+      {
+        "ts": 1797127318,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Lords of the Fallen 2 cant come soon enough!",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797127020,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "listen I might get CodeVeronica on PC for mods lol",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797126049,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "the XP era was when mom n pop PC repair shops thrived cuz of all the viruses and problems with XP. After 7 came out PC repair scene died",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797124726,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Can't wait for the new Muramasa game out in Feb!",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797123374,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "From the Brooklyn subways to breakins what's the world coming to? Where's the love?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797123131,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Why is Santa's sack so big? he only comes once/yr",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797122155,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "Here's something from Living_L393nd! not much but hope it helps",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121793,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Playing Rayman Legends Retold on PC and it is magical! Best looking sidescroller. Every asset is 3D rendered but on a 2.5D plane. Everything looks rad",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121407,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "watching Home Alone will hit different this year with most of the older actors gone. Don't know if I'm up to the challenge of watching it",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121199,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "listen spaaaank me and cover me in chili",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796963296,
         "type": "superchat",
@@ -41273,6 +41388,30 @@
     ],
     "DarthOmegas": [
       {
+        "ts": 1797131197,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "How many Bodies in his basement?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797126440,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "would rather better power grids then net",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114689,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "we're all pawns in the game of elites there done",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796940838,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -45842,6 +45981,30 @@
       }
     ],
     "DougSavona": [
+      {
+        "ts": 1797123033,
+        "type": "superchat",
+        "amount_usd": 14.36,
+        "amount_raw": "CA$20.00",
+        "message": "its not much but use this to help",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113010,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "tits",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797112825,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Rockstar paid for they're game of the year",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796503611,
         "type": "membership",
@@ -60104,6 +60267,14 @@
       }
     ],
     "Mysterr_E": [
+      {
+        "ts": 1797113028,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Reporter: Coming up next on Maury. Johnny Millennium is cheating on Jay with Metal Jesus Rocks! JAY, you are NOT the FATHER!",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796940531,
         "type": "superchat",
@@ -93515,6 +93686,30 @@
     ],
     "Enraged-Gecko": [
       {
+        "ts": 1797130472,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "There\u2019s a mission where you find a ghost of a young woman at night and your car dies, then she appears in the car",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797128382,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Boomers need to learn that the Gays are people now",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797128219,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Vapist went from not giving a shit about Jay to being his heterosexual life partner\u2026",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796963265,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -100013,6 +100208,22 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1797122092,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Not much, but that's just scum phucky as hell, here is a bit of a boost to help with that. People who do that are just assbags, stealing Christmas from kids especially in today's stuff, fuck that",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113268,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Was indeed good time. Also give credit 2 me toolol",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796961828,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -105502,6 +105713,22 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1797129086,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797128973,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "listen i'm awake now rtestart the stream and fire me also alsi s that vapist he's axtually alive and he showed up son of a (bl;eep) i lost the bet",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796962647,
         "type": "superchat",
@@ -113614,6 +113841,14 @@
       }
     ],
     "Generic_White_Male": [
+      {
+        "ts": 1797115943,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "jay looking like a 3 course meal (fart)",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1795904430,
         "type": "membership",
@@ -121935,6 +122170,14 @@
     ],
     "Juicyb00ch": [
       {
+        "ts": 1797129272,
+        "type": "superchat",
+        "amount_usd": 19.99,
+        "amount_raw": "$19.99",
+        "message": "Be free",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796957694,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -129834,6 +130077,78 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1797131677,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist's gona menstruate all over J's face tonight",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797131209,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "U wouldn't want a BJ from him with teeth like that",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797130793,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist is menstruating again. J, get him a tampon",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797128696,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "1 time Vapist looked at Jay & started phucking him",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797128121,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Is your stomach in a place to give oral? Thanks",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797125098,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Y is Vapist so mad? Is he on his menstrual cycle?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797124606,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Every Tuesday, we should all come together & come",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797122513,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "A little something for the good lady. I absolutely hate thieves! If the asshole showed up at my house, I would pump my ropes inside him until cream comes out of his mouth. The cops would understand",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121409,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "the best part was Sydney Goodman. I unloaded hard",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796960622,
         "type": "superchat",
@@ -157621,6 +157936,30 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1797122159,
+        "type": "superchat",
+        "amount_usd": 20.0,
+        "amount_raw": "$20.00",
+        "message": "here is 20 from us.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797116059,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "is vapist bringing new or used cheesecake??",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114753,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "honestly more distracted with my own bullshit.... jay you know. much love to you jay. hug your kitty for me",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796940110,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -159838,6 +160177,14 @@
       }
     ],
     "davidforinash2950": [
+      {
+        "ts": 1797122356,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Here is $5. make it right for them.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796957651,
         "type": "membership",
@@ -167015,6 +167362,14 @@
     ],
     "PaulieTheAlien": [
       {
+        "ts": 1797128416,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 31 months",
+        "message": "Probe dirty human",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1794096548,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -171431,6 +171786,14 @@
     ],
     "HappyConsoleGamer": [
       {
+        "ts": 1797123368,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Merry Christmas guys!",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1791494468,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -174657,6 +175020,22 @@
     ],
     "Mailmansson": [
       {
+        "ts": 1797130729,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "dont update those ps5s 14.40 jailbreak coming",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797130648,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I keep missing streams. I blame the hoes",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796956880,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -176170,6 +176549,22 @@
       }
     ],
     "rtusburritoeattingbrother": [
+      {
+        "ts": 1797131998,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121189,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist, which site can I get the GTA iso from",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796508916,
         "type": "superchat",
@@ -178044,6 +178439,22 @@
       }
     ],
     "Ryft7": [
+      {
+        "ts": 1797123753,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "What\u2019s your guys game of the year you and the chat",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797120033,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "I agree but no man\u2019s sky should have won an award",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1795901492,
         "type": "superchat",
@@ -199263,6 +199674,70 @@
     ],
     "RawrDakota": [
       {
+        "ts": 1797122244,
+        "type": "superchat",
+        "amount_usd": 50.0,
+        "amount_raw": "$50.00",
+        "message": "Fuck theves. Suit optional",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797118867,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Will vapist be there during the 3rd anniversery?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797116712,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "My cat likes the stream only for Zelda",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115444,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "No one talked about it because Devs will profit more from it, since there will be no used games. This award show is for Devs, not for fans.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114650,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "It's not worth the time and effort to argue about politics anymore, changing someones mind is slim to none. I just ignore it and move on.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114100,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113910,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I get up at 430 every morning lol",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113841,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "creeeeeam",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796945644,
         "type": "gift",
         "amount_usd": null,
@@ -219433,6 +219908,38 @@
     ],
     "timmarcoux": [
       {
+        "ts": 1797131469,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken::chicken:",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114094,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "JKB: we\u2019re also gonna talk about me coming",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114002,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Witch: Joochy Boochy",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113823,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana:",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796940270,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -223399,6 +223906,14 @@
     ],
     "jeffery-tucker": [
       {
+        "ts": 1797127327,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "It's the look for me and it looks like they're adding side characters that don't exist in the OG. Maybe I'm biased. It's my favorite RE game.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1795054460,
         "type": "superchat",
         "amount_usd": 10.0,
@@ -223520,6 +224035,22 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1797113863,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Bob: why do hotdogs come in a pack of 12 when I can only fit 10 up my ass. (fart) (fart) sorry 8bit Eric eat the hotdogs.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113491,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Rockstar didn\u2019t pay off the Game Awards. They just gave Geoff a happy ending. Bob: happy endings are for fairy tales and SmashJT.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796941446,
         "type": "superchat",
@@ -249793,6 +250324,30 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1797117161,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "You're talented in so many ways nobody cares about",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115943,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "U changed my mind. I think less of Canadians now.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115535,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "ive seen this.This all leads to blaming the blacks",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796943571,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -255113,6 +255668,30 @@
     ],
     "My_Paradoxical_Me": [
       {
+        "ts": 1797114905,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114648,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I might be in a different time zone but I will always watch! I love ya man and you got a fan in me for life. Hope you feel better soon.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114084,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Hello! I've been working and getting ready for the move in 18 days. Hope you've been well",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1795045809,
         "type": "membership",
         "amount_usd": 1.99,
@@ -257765,6 +258344,14 @@
     ],
     "bammersvabamm822": [
       {
+        "ts": 1797115046,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796943526,
         "type": "membership",
         "amount_usd": 1.99,
@@ -258960,6 +259547,14 @@
       }
     ],
     "astrozombies751": [
+      {
+        "ts": 1797121800,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Oh hey. It's jabba and salacious crumb. Jk, all love Vapist and Jay",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796940173,
         "type": "superchat",
@@ -267772,6 +268367,22 @@
       }
     ],
     "violationentertainment": [
+      {
+        "ts": 1797113476,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113186,
+        "type": "superchat",
+        "amount_usd": 1.41,
+        "amount_raw": "A$2.00",
+        "message": "Witch:All I want for christmas, is Jaaaaayayayaay!",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796945202,
         "type": "superchat",
@@ -279407,6 +280018,38 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1797115360,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Jay--soon the only physical media you'll be allowed to own is a risqu\u00e9 HD DVD of Review Tech USA dancing shirtless.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115011,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen just grift for a couple streams Jay. Enough to buy cocaine, women and a Sonichu necklace. You'll be set for life & safe from keyloggers",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114784,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Is this a safe space from shirtless ReviewTech USA",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113403,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Is Grifterin Craig gonna do his own game awards again this year? I predict DSP tries to collab.. You're woke unless you beat yourself off on stream.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796508717,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -281050,6 +281693,54 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1797128349,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "He doesn't donate because he only has cash",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797126570,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay, If they put a datacenter next to your house you will get fiber",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797125699,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "How many computers had viruses because of porn?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797125481,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "are you carrying gold too?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797125257,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "that was some good marriage advice",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797122702,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796963305,
         "type": "giftmembership",
@@ -294903,6 +295594,14 @@
     ],
     "BRS_v": [
       {
+        "ts": 1797113008,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1786828366,
         "type": "membership",
         "amount_usd": 1.99,
@@ -297501,6 +298200,14 @@
     ],
     "compositefrylock2973": [
       {
+        "ts": 1797120142,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Insanity is doing the same thing thing over and over again in an attempt to \u201cown the chuds\u201d also you look like keemstar with long hair.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1787259764,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -298012,6 +298719,14 @@
       }
     ],
     "OhChristopher": [
+      {
+        "ts": 1797126665,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796942993,
         "type": "gift",
@@ -298584,6 +299299,38 @@
       }
     ],
     "dan_evilrobot": [
+      {
+        "ts": 1797116169,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "Yeah, normally I don't talk about politics but I do have own opinions and just because I'm Canadian, I don't have to agree everything. I agree, We need freedom of speech.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115951,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115384,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Well, I got a new vinyl record is Black Sabbath: Back to the Beginning that comes with 4K UHD Blu-rays inside. Ozzy Osborne's last final live concert.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114120,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "The Game Awards was so goddamn cheap to watch, but there's some things I did like. Resident Evil movie won for best adaptation which I do agree, we got see a clip of the Resident Evil Veronica remake.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796942791,
         "type": "superchat",
@@ -300850,6 +301597,22 @@
       }
     ],
     "Destruktor1111": [
+      {
+        "ts": 1797121635,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "i heard the next armored core game combines on foot souls like gameplay and mechs",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797120734,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 9 months",
+        "message": "how did you get vapist to show up this time? did you put a chicken wings on a fishing line? by the way marcus is the best",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796257641,
         "type": "gift",
@@ -309247,6 +310010,22 @@
     ],
     "dogster486": [
       {
+        "ts": 1797113366,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "There won't be wee wee to look at but I love you.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113118,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay, I miss you and love you. I hope life is going better for you. Now fly to California and sleep with me and Seales.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1786740847,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -311968,6 +312747,14 @@
       }
     ],
     "JQR0666": [
+      {
+        "ts": 1797113265,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I've been spoiled for DOOMSDAY.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1794610259,
         "type": "superchat",
@@ -318461,6 +319248,14 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1797124620,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Grift Theft Jayto",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796957574,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -321736,6 +322531,30 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1797130850,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I think I know where one of KayNubbs fingers is...",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797130574,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "KayNubbs stop acting like you can play it, you fingerless mother fuuuka.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797129306,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Don't say Free Palestine, say Fuck Israel, Peace.",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1796946083,
         "type": "superchat",
@@ -335285,6 +336104,14 @@
     ],
     "thechosenone1943": [
       {
+        "ts": 1797124214,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1737940274,
         "type": "membership",
         "amount_usd": 1.99,
@@ -339041,6 +339868,14 @@
     ],
     "michaelpiatkowski5010": [
       {
+        "ts": 1797118268,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "As a Australian i want to apologise for Jake Strasser the problem with my country we love to stick your nose in other people's business",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1794361782,
         "type": "superchat",
         "amount_usd": 3.53,
@@ -340206,6 +341041,14 @@
       }
     ],
     "gillestgrant873": [
+      {
+        "ts": 1797122683,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Here\u2019s a few bucks boys. Go get a happy-ending massage later together and wings. Lastly, Vapes\u2019 fingers are covered in sauce suck a finger? Which?",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
       {
         "ts": 1795052226,
         "type": "superchat",
@@ -344173,6 +345016,70 @@
     ],
     "harryholmes4576": [
       {
+        "ts": 1797119575,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "its been done for cyberpunk 2077 with reeves and that was a terrible launch of a video game of all time",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797118842,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "the toy story remastered has extra content but take away from the original version which i have so i am on the fence about i probably get it on cheap sale as I have xbox series s but I can us keys",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797118419,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "jbk the sherk 2 remaster has a terrible user score by toy story one is amazing but I have xbox so I have the 360 version but I might get the remastered version love toy story",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797118141,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "on one talking about a week before gta 6 toy story complete edition release which is the toy story 3 game and sherk 2 remaster some terrible ps2 game the age of remakes and remaster is here",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115469,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "after my car crash and back chest and the dead of my grandma in 2008 I become spiritually person have a tattoo of guardian angels st micheal bad things change you as a person I am a trooper",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114785,
+        "type": "superchat",
+        "amount_usd": 27.0,
+        "amount_raw": "\u00a320.00",
+        "message": "that man talking about politics was silly its call the games of awards its a celebration of gaming not the place and time plus give xbox break I've been gaming on xbox since the start PlayStation is just the same these days",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113873,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "jkb I am half drunk had three drinks when seeing family today my head is mess up bad choice Guinness was the poison today",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797113392,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "game awards was a joke gta 6 isnt that perfect to win 8 awards plus there was much better games that should of one like zelda in my opinion they have to much following and get away with it rockstar",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796943769,
         "type": "superchat",
         "amount_usd": 13.5,
@@ -345097,6 +346004,22 @@
     ],
     "evanpietrone": [
       {
+        "ts": 1797114700,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I\u2019m here for a fun show To watch a man and his cat",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797114184,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Request to make Johnny millenium one of the superchat GIFS",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
         "ts": 1796956065,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -345137,6 +346060,88 @@
         "amount_raw": "Star",
         "message": "sent Star",
         "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657"
+      }
+    ],
+    "gina9i": [
+      {
+        "ts": 1797122665,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "hers for her, and break the thief off some Big Dixon Been Dover",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121670,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "JKB watching persona made you realize the main character was skinny and Vapist is big and may be the antagonist :grinning_squinting_face:",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121262,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "florida ass hat havin azz :grinning_squinting_face:",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797121040,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "a real blind man j, love the girlsses btw",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797120318,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "\u200b\u200bwhat do you call a girl with no legs in a weel chair, meals on wheels :grinning_squinting_face:",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797118707,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "wrist to yo chest, point down and try to bite ear",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797117380,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "3rd day in and you talented and your beard is nice",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797116519,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "\u200b\u200bunless his moms his dad and hes adopted Jay",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797116265,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "JKB, His mom might not have a VJ J",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      },
+      {
+        "ts": 1797115495,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "if you afraid of too much you wont enjoy enough",
+        "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
       }
     ]
   }
