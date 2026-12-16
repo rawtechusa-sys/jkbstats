@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797132188,
+  "updated_ts": 1797383047,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -541,7 +541,8 @@
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
-    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5943,6 +5944,16 @@
       "segments": null,
       "source_vod_id": "rfVpyDbkQz0",
       "source_platform": "youtube"
+    },
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248": {
+      "title": "TIME TO EXPAND OUR HORIZONS! \ud83c\udfae\ud83d\udd25 | JKB Streams",
+      "start_ts": 1797372168,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "m9jv3_KPRM8",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -9049,6 +9060,14 @@
       }
     ],
     "GlamerousFrog": [
+      {
+        "ts": 1797374373,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Home alone but psycho Kevin stalks Harry and Marv",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1796249108,
         "type": "superchat",
@@ -45982,6 +46001,14 @@
     ],
     "DougSavona": [
       {
+        "ts": 1797372633,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "balls tits",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797123033,
         "type": "superchat",
         "amount_usd": 14.36,
@@ -60268,6 +60295,14 @@
     ],
     "Mysterr_E": [
       {
+        "ts": 1797372722,
+        "type": "superchat",
+        "amount_usd": 10.04,
+        "amount_raw": "CA$13.99",
+        "message": "Bob: listen, Werski is talking about me on Kino again. Let\u2019s bring back the drama wars of 2024. This time I won\u2019t delete my 1 million sub channel and wack my 2 inch dong on camera. LETS GOOOOOOOOOOOOO",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797113028,
         "type": "superchat",
         "amount_usd": 3.59,
@@ -64709,6 +64744,14 @@
       }
     ],
     "towerdragon4487": [
+      {
+        "ts": 1797373122,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh::banana::banana::banana::banana::banana::horse::horse::horse::banana::horse::banana::horse::banana::horse::banana::horse::horse::banana::horse::horse::banana::horse::banana::horse::banana::horse::horse::horse::banana::horse::banana::banana::horse::horse::horse::banana::banana::horse::horse::horse::horse::banana::horse::horse::horse:",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1796947060,
         "type": "superchat",
@@ -93686,6 +93729,78 @@
     ],
     "Enraged-Gecko": [
       {
+        "ts": 1797381822,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "DSP detractors have a robust community of trolls that track donations on kiwi farms. They have doxxed people for donating before.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797381448,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "AI Furbies will be the first wave of the Robot Apocalypse.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797380393,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "That\u2019s why some politicians are pushing for a universal minimum income.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797378422,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Exploiting a person for content while they\u2019re at their most vulnerable is deplorable. Helping the less fortunate shouldn\u2019t be a vanity project.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374512,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "Macaulay Culkin was in a horror movie called The Good Son, in which he was secretly a psycho. Combining thar concept with Home Alone, where he\u2019s playing a Saw-style game with the robbers would be cool",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374298,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "In Final Destination, the \u201chero\u201d always survives. There\u2019s never any twist, just the same stagnant plot.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374177,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Imagine waking up from a disaster and you find out that surviving was actually worse than dying.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374087,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "The character \u201csurvives\u201d the nightmare, but he didn\u2019t actually survive it.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374016,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "Idea: A Final Destination film where the entire movie was a nightmare and the character was in a horrific accident and was in reliving the disaster that mangled them.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797130472,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -100208,6 +100323,14 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1797377865,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797122092,
         "type": "superchat",
         "amount_usd": 10.0,
@@ -105713,6 +105836,30 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1797382606,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "ok wait a second we're not playing gta 6 tonight?",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797380074,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i've seen this movie b4 it never ends well for us",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374963,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "ok i'm here start the stream aslo the first of that super chat ...we all know jay is a power bottom and dsp quits game if he doesn't ge enough tips",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1797129086,
         "type": "giftmembership",
@@ -121079,6 +121226,14 @@
       }
     ],
     "ianhunter8405": [
+      {
+        "ts": 1797377312,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "check out Berserk and Neon Genisis Evangelion",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1795051663,
         "type": "superchat",
@@ -157935,6 +158090,22 @@
       }
     ],
     "mist_letumgothmommy": [
+      {
+        "ts": 1797378924,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "usually with some of those videos, is not for the attention, but more So the possible way influence people to do good for the community.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375622,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "I think you can stream your gta6 from your console with your network. that is how nico is able to play games if he was not able to run with pc to stream them",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1797122159,
         "type": "superchat",
@@ -196576,6 +196747,22 @@
     ],
     "Ones2Cents": [
       {
+        "ts": 1797380203,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "We all said this was a bad idea in the industy they did it anyway. I told you all 2027 is going to be a different world for months now",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797379199,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Here 2 while I do a shot",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1796951938,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -218522,6 +218709,14 @@
     ],
     "SmokingSocks220": [
       {
+        "ts": 1797375081,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 29 months",
+        "message": "Happy Holidays Jaysus! The beard is looking great!",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1795907976,
         "type": "membership",
         "amount_usd": 1.99,
@@ -223905,6 +224100,30 @@
       }
     ],
     "jeffery-tucker": [
+      {
+        "ts": 1797375623,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Last one. The Sopranos 4K set is AMAZING. 35mm scans. bust dusted every frame. repaired scratches. Grain intact.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375396,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Are the fright rags shirts soft?",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374404,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "I\u2019m 83 hours into GTA6. I love it. Just don\u2019t think it has replay value. They missed a trick not having co-op. Imagine robbing banks with your buddies.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1797127327,
         "type": "superchat",
@@ -231680,6 +231899,38 @@
     ],
     "FoilGrimTimmy": [
       {
+        "ts": 1797379333,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376509,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375357,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797373101,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1796956961,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -237353,6 +237604,30 @@
       }
     ],
     "GrizzlyBehr91": [
+      {
+        "ts": 1797375358,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375124,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375039,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 32 months",
+        "message": "Pirate: Ahoy me silly scallops & spermy whales, tis' been too long since I wandered these shores in search of me kin & epic tales. :saluting_face::green_heart:Captain",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1795059934,
         "type": "membership",
@@ -250324,6 +250599,30 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1797375357,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374892,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374664,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "First month JKB membership is free now? No thanks.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797117161,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -259547,6 +259846,22 @@
       }
     ],
     "astrozombies751": [
+      {
+        "ts": 1797377672,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "GTA 6 is just Florida IRL. no parody needed",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797377537,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Let me give you that creampie, :sweat_droplets: :sweat_droplets: :sweat_droplets:",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1797121800,
         "type": "superchat",
@@ -286274,6 +286589,30 @@
     ],
     "jdmahle": [
       {
+        "ts": 1797376509,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376246,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374599,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1796509173,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -295593,6 +295932,14 @@
       }
     ],
     "BRS_v": [
+      {
+        "ts": 1797382019,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 24 months",
+        "message": "but jay what about the god pack :backhand_index_pointing_right::backhand_index_pointing_left:??",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1797113008,
         "type": "membership",
@@ -322532,6 +322879,22 @@
     ],
     "RyuDaBurninator": [
       {
+        "ts": 1797379967,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "trump: Skydive please pull up Meat spin dot com synchronized to the Tailspin theme song.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797377253,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I recommend watching Fate/Zero or Fate/Unlimited Blade Works. Its my favorite anime series.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797130850,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -333354,6 +333717,22 @@
     ],
     "greenmind924": [
       {
+        "ts": 1797379374,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797379313,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1796250598,
         "type": "gift",
         "amount_usd": null,
@@ -335037,6 +335416,14 @@
       }
     ],
     "bro_izzy": [
+      {
+        "ts": 1797382084,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 17 months",
+        "message": "Can those guys be counterdoxxed, only privately to the police?",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
       {
         "ts": 1780784557,
         "type": "superchat",
@@ -340724,6 +341111,14 @@
     ],
     "Dad_Brad": [
       {
+        "ts": 1797379465,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 9 months",
+        "message": "Jay please convince me i need the Switch 2, $500?",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1792724642,
         "type": "membership",
         "amount_usd": 1.99,
@@ -345696,6 +346091,102 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1797381184,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Alanwake: Jay then realized he was afraid that AI will become sentient and take over his stream and make funnier jokes than him about KayNubbs. Aaaaaa",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797380239,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Vega: Just wish Clippy is what you saw at the top.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797380077,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Skydive, give me a blowjob while singing Macarena.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797377286,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Alanwake: Uncle Mike realized his dream was to fly up to Canada, shake Jay\u2019s hand, then run away terrified due to Jay\u2019s intimidating magnificence.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376598,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I assumed lonely Indian men fcked their turbans.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376236,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Narrator: RIP Derek. May be die happy and horny.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376086,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "DSP: Please stand by while J freaks out over nada.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375696,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "FYI, Happy Birthday To You is public domain now.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374860,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Vega: We are Legion. We are Anonymous. And we have hacked your TTS. Why? Because you\u2019re Canadian. Because you\u2019re obsessed with Zelda. You choose. Eeee",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374657,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "That is the greatest beard I\u2019ve ever seen ever.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374555,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Knuckles: Did anyone get the Home Alone socks?",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797374334,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Jay only allows a very select few to come in him.",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1796951034,
         "type": "membership",
         "amount_usd": 1.99,
@@ -346064,6 +346555,46 @@
     ],
     "gina9i": [
       {
+        "ts": 1797377005,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Expand dark horizons, in the Buht",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376683,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm Racist, im racing in Foza Motorsport",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797376210,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "GAAAAA YEEEEEEEE",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375975,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "there is a bush in the back, ask a man",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
+        "ts": 1797375786,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "expand your horizons, under pants in dark places",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      },
+      {
         "ts": 1797122665,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -346142,6 +346673,16 @@
         "amount_raw": "$2.00",
         "message": "if you afraid of too much you wont enjoy enough",
         "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+      }
+    ],
+    "GamingSurvivor_G_S": [
+      {
+        "ts": 1797378970,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
       }
     ]
   }
