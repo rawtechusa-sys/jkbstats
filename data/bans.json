@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797132199,
+  "updated_ts": 1797383061,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -541,7 +541,8 @@
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
-    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5943,6 +5944,16 @@
       "segments": null,
       "source_vod_id": "rfVpyDbkQz0",
       "source_platform": "youtube"
+    },
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248": {
+      "title": "TIME TO EXPAND OUR HORIZONS! \ud83c\udfae\ud83d\udd25 | JKB Streams",
+      "start_ts": 1797372168,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "m9jv3_KPRM8",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -7206,6 +7217,65 @@
           "moderator": null,
           "reason": null,
           "stream_id": "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+        }
+      ]
+    },
+    "kyletech84": {
+      "platforms": {
+        "youtube": {
+          "status": "active",
+          "since": 1797381997.867601,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCe3iiBjRTG-W__YemhSO-Xg"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797381997,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+          "inferred": true
+        },
+        {
+          "ts": 1797381965,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+        }
+      ]
+    },
+    "SG707_TECH": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1797382410,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCqYfhGwzACpNXWKurhJ_eUA"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797382410,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
         }
       ]
     }
