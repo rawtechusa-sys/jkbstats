@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1797132183,
+  "updated_ts": 1797383043,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -541,7 +541,8 @@
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
-    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358"
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
   ],
   "commands": {
     "xijinping": 238,
@@ -556,7 +557,7 @@
     "warmy": 620,
     "emoguy": 20,
     "baymax": 132,
-    "trump": 581,
+    "trump": 582,
     "girlfriend": 88,
     "story": 1,
     "forrest": 208,
@@ -566,12 +567,12 @@
     "glorious": 100,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 416,
-    "bob": 1391,
+    "dsp": 417,
+    "bob": 1392,
     "jkb": 116,
     "glados": 191,
     "king": 1,
-    "pirate": 118,
+    "pirate": 119,
     "jay": 16,
     "weeknd": 10,
     "zerotwo": 182,
@@ -579,16 +580,16 @@
     "dreamcast": 118,
     "membership": 1,
     "in": 1,
-    "knuckles": 43,
+    "knuckles": 44,
     "isabelle": 3,
-    "idea": 6,
+    "idea": 7,
     "jingle_bells": 16,
     "it": 4,
     "beauty": 74,
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 167,
+    "pooh": 168,
     "legends": 1,
     "dramatic": 23,
     "wings": 1,
@@ -611,7 +612,7 @@
     "spongebob": 22,
     "hikari": 22,
     "kanye": 2,
-    "alanwake": 104,
+    "alanwake": 106,
     "obiwan": 10,
     "hearts": 1,
     "noises": 1,
@@ -619,7 +620,7 @@
     "attention": 1,
     "my": 1,
     "kermit": 8,
-    "narrator": 60,
+    "narrator": 61,
     "here": 1,
     "ps2": 1,
     "plug": 1,
@@ -659,7 +660,7 @@
     "terrifyingbob": 1,
     "chloe": 1,
     "katie": 1,
-    "vega": 17,
+    "vega": 19,
     "narator": 1,
     "optimus_prime": 7,
     "request": 1,
@@ -6417,9 +6418,151 @@
       "segments": null,
       "source_vod_id": "rfVpyDbkQz0",
       "source_platform": "youtube"
+    },
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248": {
+      "title": "TIME TO EXPAND OUR HORIZONS! \ud83c\udfae\ud83d\udd25 | JKB Streams",
+      "start_ts": 1797372168,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "m9jv3_KPRM8",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1797381184,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Alanwake: Jay then realized he was afraid that AI will become sentient and take over his stream and make funnier jokes than him about KayNubbs. Aaaaaa",
+      "commands": [
+        "alanwake"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797380239,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Vega: Just wish Clippy is what you saw at the top.",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797379967,
+      "username": "@RyuDaBurninator",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "trump: Skydive please pull up Meat spin dot com synchronized to the Tailspin theme song.",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797377286,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Alanwake: Uncle Mike realized his dream was to fly up to Canada, shake Jay\u2019s hand, then run away terrified due to Jay\u2019s intimidating magnificence.",
+      "commands": [
+        "alanwake"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797376236,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Narrator: RIP Derek. May be die happy and horny.",
+      "commands": [
+        "narrator"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797376086,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "DSP: Please stand by while J freaks out over nada.",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797375039,
+      "username": "@GrizzlyBehr91",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Pirate: Ahoy me silly scallops & spermy whales, tis' been too long since I wandered these shores in search of me kin & epic tales. :saluting_face::green_heart:Captain",
+      "commands": [
+        "pirate"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797374860,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Vega: We are Legion. We are Anonymous. And we have hacked your TTS. Why? Because you\u2019re Canadian. Because you\u2019re obsessed with Zelda. You choose. Eeee",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797374555,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Knuckles: Did anyone get the Home Alone socks?",
+      "commands": [
+        "knuckles"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797374016,
+      "username": "@Enraged-Gecko",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Idea: A Final Destination film where the entire movie was a nightmare and the character was in a horrific accident and was in reliving the disaster that mangled them.",
+      "commands": [
+        "idea"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797373122,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "pooh::banana::banana::banana::banana::banana::horse::horse::horse::banana::horse::banana::horse::banana::horse::banana::horse::horse::banana::horse::horse::banana::horse::banana::horse::banana::horse::horse::horse::banana::horse::banana::banana::horse::horse::horse::banana::banana::horse::horse::horse::horse::banana::horse::horse::horse:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797372722,
+      "username": "@Mysterr_E",
+      "platform": "youtube",
+      "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+      "message": "Bob: listen, Werski is talking about me on Kino again. Let\u2019s bring back the drama wars of 2024. This time I won\u2019t delete my 1 million sub channel and wack my 2 inch dong on camera. LETS GOOOOOOOOOOOOO",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1797131469,
       "username": "@timmarcoux",
