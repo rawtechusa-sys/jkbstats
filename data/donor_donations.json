@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797383047,
+  "updated_ts": 1797475246,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -542,7 +542,8 @@
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
-    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5953,6 +5954,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "m9jv3_KPRM8",
+      "source_platform": "youtube"
+    },
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310": {
+      "title": "GEOFF KEIGHLEY WANTS MORE MONEY?! THE GAME AWARDS CONTROVERSY! \ud83d\ude33\ud83c\udfae | JKB Streams",
+      "start_ts": 1797457390,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "uZP3QWC3M1Q",
       "source_platform": "youtube"
     }
   },
@@ -17538,6 +17549,14 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1797461598,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": ": never met a girl who didn\u2019t like my beard. Cum.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797131171,
         "type": "superchat",
@@ -41407,6 +41426,14 @@
     ],
     "DarthOmegas": [
       {
+        "ts": 1797458998,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "any cheesier it isn't going to be Gouda",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797131197,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -46000,6 +46027,22 @@
       }
     ],
     "DougSavona": [
+      {
+        "ts": 1797465444,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "gay",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797465397,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "balls balls balls balls",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797372633,
         "type": "superchat",
@@ -59947,6 +59990,22 @@
     ],
     "brahman_noodles": [
       {
+        "ts": 1797472785,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Where do you find these soundtrack LPs?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797461415,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Will Nintendo will continue to release consoles?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1795042178,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -64744,6 +64803,54 @@
       }
     ],
     "towerdragon4487": [
+      {
+        "ts": 1797464809,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Luke..... use the potty the potty will be with you always",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463106,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pee poop poppy pants poopy pant pee poop potty",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462148,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Use the Force, Luke... actually, no, turn the targeting computer back on, you're drifting three degrees to the left.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797461309,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse:",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797458218,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Has nothing to do with the Game Awards, but Disney confirmed that Doomday post-credit scene is attached to the more premium tickets wtf marvel",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797458050,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana:",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797373122,
         "type": "superchat",
@@ -93729,6 +93836,38 @@
     ],
     "Enraged-Gecko": [
       {
+        "ts": 1797463200,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Why not speak through a voice filter post-op?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460770,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "Sony\u2019s decision to abandon physical media is nothing short of corporate suicide. They\u2019re going to get hit with numerous antitrust lawsuits and consumer sentiment is in the toilet.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460550,
+        "type": "superchat",
+        "amount_usd": 19.99,
+        "amount_raw": "$19.99",
+        "message": "Rumors of Microsoft\u2019s potential divestiture of the Xbox comes from one industry insider\u2019s speculation, with absolutely no concrete evidence. Until the first quarter projections on Helix sales, I wouldn\u2019t put any stock in it.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460034,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Geoff demanded additional fees to broadcast a game trailer that\u2019d been leaked through no fault of Saber. That\u2019s predatory bait and switch marketing.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797381822,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -100323,6 +100462,14 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1797460025,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Glad it was shown regardless. & glad it's still a thing after Aspyr was taken off and saber assigned to it. I'm excited either way, it's 1 of my goats",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797377865,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -105836,6 +105983,38 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1797473924,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "jay crasshed out over e.t. and close encounters",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797470672,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "slight correction jay will be 46 in feb not 47",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467537,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i've eaten my taco bell order pray for my anus",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467200,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "im going to jay on his birthday celebration stream",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797382606,
         "type": "superchat",
@@ -122325,6 +122504,14 @@
     ],
     "Juicyb00ch": [
       {
+        "ts": 1797473958,
+        "type": "superchat",
+        "amount_usd": 19.99,
+        "amount_raw": "$19.99",
+        "message": ":sweat_droplets:",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797129272,
         "type": "superchat",
         "amount_usd": 19.99,
@@ -130232,6 +130419,54 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1797470342,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "all this talk about colored & black. Pure racism",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797469324,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Beauty: Babe. My pussie's way cuter than that cat",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797468190,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Imagine. a whole city would drown in lizard come",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467948,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: It'll never get bigger. Son, u got bad genes",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466243,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "& let's not forget. The Boo Baddies loved my plate",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797465915,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Canadian cats don't deserve support. Now phuck off",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797131677,
         "type": "superchat",
@@ -158091,6 +158326,22 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1797462368,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I am very angry that I cant find James bond scores digitally. only physical",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797458215,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797378924,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -172808,6 +173059,14 @@
       }
     ],
     "devinlyda": [
+      {
+        "ts": 1797468622,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1796961518,
         "type": "superchat",
@@ -196747,6 +197006,14 @@
     ],
     "Ones2Cents": [
       {
+        "ts": 1797461562,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Keem when did you take over the JKB Channel?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797380203,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -199860,6 +200127,22 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1797458629,
+        "type": "giftmembership",
+        "amount_usd": 39.8,
+        "amount_raw": "20 gifted memberships",
+        "message": "Sent 20 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797458558,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "have company over this week, won't be around much.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797122244,
         "type": "superchat",
@@ -220103,6 +220386,22 @@
     ],
     "timmarcoux": [
       {
+        "ts": 1797461466,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh::rooster::snake::banana::rooster::snake::banana::rooster::snake::banana::rooster::snake::banana::rooster::snake::banana:",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460691,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh: :banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream:",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797131469,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -224101,6 +224400,14 @@
     ],
     "jeffery-tucker": [
       {
+        "ts": 1797458581,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Anyone who watches Doomsday is dumb. Watch Dune Part 3 instead. That's legitimate art, unlike Marvel CGI slop.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797375623,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -224254,6 +224561,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1797458374,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "DSP: If you love gaming as much as I do then lick my ass and suck my balls",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797113863,
         "type": "superchat",
@@ -231898,6 +232213,38 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1797473139,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Im tired of you Jay, you never ban or un ban me",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797472963,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay, listen baby RTU will run around and burn shit",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797468585,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay I saw the Odyssey and I thought It was rushed",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467534,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay, Jared, Jay-Jay. Vapsit reminds me of R2D2",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797379333,
         "type": "gift",
@@ -250599,6 +250946,38 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1797464117,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463905,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463620,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I will go in on a donkey show 4 your birthday Jay",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463278,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I have extra ball sack skin if you need a donnor",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797375357,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -266865,6 +267244,38 @@
     ],
     "AmberHeardsDung": [
       {
+        "ts": 1797462997,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462576,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462303,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797459457,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1796951576,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -277741,6 +278152,14 @@
     ],
     "stormtrooper421": [
       {
+        "ts": 1797463743,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1794704030,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -280333,6 +280752,94 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1797467250,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay imagining you raised a kid w/ good morals, ethics, everything you could want but his facial features & body type are exactly like Review Tech USA",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467064,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Imagine if Jay had kids who all looked like Review Tech USA. Even the girls.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466887,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I hate to say but if Review Tech had kept it together and kept you on Jay. I think u would both be 2x wealthier. Rich might even not be a lolcow",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466594,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "It's a cyle. Rich guhroomed Jay. Now Jay is gruhrooming Vapist. Look at Vapist's eyes. You can see the sadness, defeat and despair.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466145,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "DSP also infamously uses paperplates :thinking_face:",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797465204,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Listen Jay--you're popular in the gay community",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463653,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Jay: Your Christmas gift is the friends you made along the way. Well...and those keyloggers.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462762,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Jay imagine if, instead of DK Oldies, you teased an OnlyFans video with Rich and he calls you right away with excitement in his voice & the \"Exposed\" music playing in the background.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462413,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "As much as I dislike Rockstar for not having physical, at least they are vocally against AI. AI & loss of physical media are both bad for consumers",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797461574,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "U don't have Keemstar's $ but do u have his shed?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797461423,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Are you & Rich still releasing a video?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797115360,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -282008,6 +282515,54 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1797466458,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "RTU tried to put his usb into your back port",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463764,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462997,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462997,
+        "type": "giftmembership",
+        "amount_usd": 39.8,
+        "amount_raw": "20 gifted memberships",
+        "message": "Sent 20 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462908,
+        "type": "giftmembership",
+        "amount_usd": 39.8,
+        "amount_raw": "20 gifted memberships",
+        "message": "Sent 20 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462858,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797128349,
         "type": "superchat",
@@ -299565,6 +300120,14 @@
     ],
     "Ciph3r_nu11": [
       {
+        "ts": 1797464803,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Vapist is your most stable relationship in years",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1792706425,
         "type": "membership",
         "amount_usd": 1.99,
@@ -299646,6 +300209,22 @@
       }
     ],
     "dan_evilrobot": [
+      {
+        "ts": 1797459910,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "I don't even that surprised. FUCK U GIVE ME MONEY.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797459453,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "What am I doing on christmas? Probably nothing watch a bunch of movies that I already bought this year. so yeah, of course, I'm gonna watch your stream on New Year's Eve.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797116169,
         "type": "superchat",
@@ -302308,6 +302887,22 @@
       }
     ],
     "pixelboy83": [
+      {
+        "ts": 1797460311,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "gta new update downgraded graphics on ps5. the game looks like shit. the game is a fucking joke..best place to play my ass ..",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460083,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Jay viagra ain't working on my cock im going nuts",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1795901600,
         "type": "superchat",
@@ -308607,6 +309202,14 @@
     ],
     "SIDEWINDERSS": [
       {
+        "ts": 1797458254,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Peen Stream Peen Stream Peen Stream Peen Stream",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1796940481,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -313034,6 +313637,14 @@
       }
     ],
     "jaynukem1929": [
+      {
+        "ts": 1797462063,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I wish to signal boost John Hancock's Zelda inspired GBA game about fighting cancer. I feel it's for a good cause. he made an emotional video about it",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1794694873,
         "type": "superchat",
@@ -322878,6 +323489,22 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1797468206,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay look at my DM.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466037,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Night Breaker bout to get dem cheeks clapped.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1797379967,
         "type": "superchat",
@@ -333123,6 +333750,14 @@
     ],
     "dropdaniels": [
       {
+        "ts": 1797463713,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1780111223,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -340139,6 +340774,14 @@
     ],
     "PhilsLostDoorDashShrimp": [
       {
+        "ts": 1797462713,
+        "type": "superchat",
+        "amount_usd": 2.11,
+        "amount_raw": "A$2.99",
+        "message": "Hello there. you look like macho man Randy savage.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1793409099,
         "type": "superchat",
         "amount_usd": 2.11,
@@ -341196,6 +341839,22 @@
       }
     ],
     "technogatsby86": [
+      {
+        "ts": 1797459087,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Toilet humor aside, I just want to say thank you for making mental wellness a topic of discussion in this space. Rare as rocking horse shit you are!",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797458866,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I'm not as special as Mr. Dakota but here's a fiver to say Happy Holidays, Jay. Thank you for another year of exceptional content sir. Merci Encore!",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
       {
         "ts": 1795040060,
         "type": "superchat",
@@ -345035,6 +345694,14 @@
     ],
     "kitosmith8049": [
       {
+        "ts": 1797467259,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay you would have been an excellent father just like Anikin",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1791091980,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -346091,6 +346758,86 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1797469082,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "When Zelda dies, you should stuff her and mount her to a record player so when you play vinyls you can say that you\u2019re playing music on your pussy.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467514,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Girlfriend: Ban me daddy! Ban me hard!! Oh yes!!",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467387,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "J, I am your father. Ur mom was amazing in bed btw",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466003,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Narrator: & this concludes Jay\u2019s streaming career.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797464451,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Stewiegriffin: As I\u2019ve mentioned before, Vapist is the vaporware of friends. Go get a new friend or 2 and be happier. Or don\u2019t. I don\u2019t give a shit.",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797463347,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Not to be confused with a deviated rectum. Eeeeeee",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797462024,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I have the high ground on your physical medium!!!",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797461748,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Alanwake: Then it began - Jay\u2019s slow mental decline into insanity triggered by stress of the holidays and numerous low support streams. Mery Christmas",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460690,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Dramatic: At least GTA 6 isn\u2019t frying Xbox consols",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797460269,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Jay, are all your graphic tees from horror movies?",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797381184,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -346555,6 +347302,110 @@
     ],
     "gina9i": [
       {
+        "ts": 1797469292,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "you mean eaten more than hale berry on Swordfish",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797468515,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Whos the baby daddy, was it Vapist",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797468180,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Godzilla s a girl",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467987,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Wait its 2026 those type of women Do back bush",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467860,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I dint no you had a bush in the back jay",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467701,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "\u200b\u200bi know Jay isnt racist he thought i was Italian",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467530,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "okay you efable by helen keller",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797467406,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "NGL jay you cute but not effable",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466987,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i shoot webs with spiderman action figure 1991",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466265,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "those jokes are original as a Drake song",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797466123,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "that joke was slower than molasses pouring",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797465982,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "that was the dumbest DAMN joke",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
+        "ts": 1797465611,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i love the shirt love",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797377005,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -346677,12 +347528,30 @@
     ],
     "GamingSurvivor_G_S": [
       {
+        "ts": 1797463919,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 1 month",
+        "message": "glorious: Jay will be back on review tech usa 2027",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      },
+      {
         "ts": 1797378970,
         "type": "membership",
         "amount_usd": 1.99,
         "amount_raw": "Member",
         "message": "Welcome to Basic Legend!",
         "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+      }
+    ],
+    "Shanny1034": [
+      {
+        "ts": 1797470321,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
       }
     ]
   }
