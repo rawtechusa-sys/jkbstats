@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797383059,
+  "updated_ts": 1797475254,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -542,7 +542,8 @@
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
-    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10281,6 +10282,24 @@
       "avg_viewers": 82.95,
       "avg_chat_mpm": 8.76,
       "avg_active_chatters": 17.55,
+      "percent_paused": null
+    },
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310": {
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "title": "GEOFF KEIGHLEY WANTS MORE MONEY?! THE GAME AWARDS CONTROVERSY! \ud83d\ude33\ud83c\udfae | JKB Streams",
+      "start_ts": 1797457390,
+      "end_ts": 1797475093,
+      "duration_sec": 17703,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 507.75,
+      "donation_count": 107,
+      "donations_per_min": 1.7209,
+      "peak_viewers": 129,
+      "avg_viewers": 97.64,
+      "avg_chat_mpm": 8.18,
+      "avg_active_chatters": 16.76,
       "percent_paused": null
     }
   }
