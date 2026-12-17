@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1797383043,
+  "updated_ts": 1797475241,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -542,7 +542,8 @@
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
-    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
   ],
   "commands": {
     "xijinping": 238,
@@ -558,22 +559,22 @@
     "emoguy": 20,
     "baymax": 132,
     "trump": 582,
-    "girlfriend": 88,
+    "girlfriend": 89,
     "story": 1,
     "forrest": 208,
     "point": 1,
     "kid": 1,
     "batman": 8,
-    "glorious": 100,
+    "glorious": 101,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 417,
-    "bob": 1392,
+    "dsp": 418,
+    "bob": 1393,
     "jkb": 116,
     "glados": 191,
     "king": 1,
     "pirate": 119,
-    "jay": 16,
+    "jay": 17,
     "weeknd": 10,
     "zerotwo": 182,
     "grandpa": 42,
@@ -585,17 +586,17 @@
     "idea": 7,
     "jingle_bells": 16,
     "it": 4,
-    "beauty": 74,
+    "beauty": 75,
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 168,
+    "pooh": 172,
     "legends": 1,
-    "dramatic": 23,
+    "dramatic": 24,
     "wings": 1,
     "baby": 40,
     "forest": 3,
-    "stewiegriffin": 4,
+    "stewiegriffin": 5,
     "chewbacca": 9,
     "doom": 60,
     "qtv": 29,
@@ -612,7 +613,7 @@
     "spongebob": 22,
     "hikari": 22,
     "kanye": 2,
-    "alanwake": 106,
+    "alanwake": 107,
     "obiwan": 10,
     "hearts": 1,
     "noises": 1,
@@ -620,7 +621,7 @@
     "attention": 1,
     "my": 1,
     "kermit": 8,
-    "narrator": 61,
+    "narrator": 62,
     "here": 1,
     "ps2": 1,
     "plug": 1,
@@ -6428,9 +6429,173 @@
       "segments": null,
       "source_vod_id": "m9jv3_KPRM8",
       "source_platform": "youtube"
+    },
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310": {
+      "title": "GEOFF KEIGHLEY WANTS MORE MONEY?! THE GAME AWARDS CONTROVERSY! \ud83d\ude33\ud83c\udfae | JKB Streams",
+      "start_ts": 1797457390,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "uZP3QWC3M1Q",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1797469324,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Beauty: Babe. My pussie's way cuter than that cat",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797467948,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Bob: It'll never get bigger. Son, u got bad genes",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797467514,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Girlfriend: Ban me daddy! Ban me hard!! Oh yes!!",
+      "commands": [
+        "girlfriend"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797466003,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Narrator: & this concludes Jay\u2019s streaming career.",
+      "commands": [
+        "narrator"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797464451,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Stewiegriffin: As I\u2019ve mentioned before, Vapist is the vaporware of friends. Go get a new friend or 2 and be happier. Or don\u2019t. I don\u2019t give a shit.",
+      "commands": [
+        "stewiegriffin"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797463919,
+      "username": "@GamingSurvivor_G_S",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "glorious: Jay will be back on review tech usa 2027",
+      "commands": [
+        "glorious"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797463653,
+      "username": "@DeportedSicilianGamer",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Listen Jay: Your Christmas gift is the friends you made along the way. Well...and those keyloggers.",
+      "commands": [
+        "jay"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797461748,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Alanwake: Then it began - Jay\u2019s slow mental decline into insanity triggered by stress of the holidays and numerous low support streams. Mery Christmas",
+      "commands": [
+        "alanwake"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797461466,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Pooh::rooster::snake::banana::rooster::snake::banana::rooster::snake::banana::rooster::snake::banana::rooster::snake::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797461309,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "pooh::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse::banana::monkey::horse:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797460691,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Pooh: :banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream::banana::ice_cream:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797460690,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "Dramatic: At least GTA 6 isn\u2019t frying Xbox consols",
+      "commands": [
+        "dramatic"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797458374,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "DSP: If you love gaming as much as I do then lick my ass and suck my balls",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797458050,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+      "message": "pooh::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana::monkey::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1797381184,
       "username": "@UncleMike84",
