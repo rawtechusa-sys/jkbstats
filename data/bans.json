@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797383061,
+  "updated_ts": 1797475256,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -542,7 +542,8 @@
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
-    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5954,6 +5955,16 @@
       "segments": null,
       "source_vod_id": "m9jv3_KPRM8",
       "source_platform": "youtube"
+    },
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310": {
+      "title": "GEOFF KEIGHLEY WANTS MORE MONEY?! THE GAME AWARDS CONTROVERSY! \ud83d\ude33\ud83c\udfae | JKB Streams",
+      "start_ts": 1797457390,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "uZP3QWC3M1Q",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -7258,8 +7269,8 @@
     "SG707_TECH": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1797382410,
+          "status": "active",
+          "since": 1797466627.280376,
           "expires_ts": null,
           "bans": 1,
           "timeouts": 0,
@@ -7267,6 +7278,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1797466627,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+          "inferred": true
+        },
         {
           "ts": 1797382410,
           "platform": "youtube",
