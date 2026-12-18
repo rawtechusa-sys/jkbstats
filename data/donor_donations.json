@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797475246,
+  "updated_ts": 1797554322,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -543,7 +543,8 @@
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
-    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+    "off_the_rails_jkb_streams_2026-12-17_214057"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5964,6 +5965,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "uZP3QWC3M1Q",
+      "source_platform": "youtube"
+    },
+    "off_the_rails_jkb_streams_2026-12-17_214057": {
+      "title": "OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797543657,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "I-Nj99r-dcI",
       "source_platform": "youtube"
     }
   },
@@ -17549,6 +17560,22 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1797546058,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "This voice makes me want to off myself n Minecraft",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545456,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Now imagine your age in 2030 and pussy you ate.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797461598,
         "type": "superchat",
@@ -46028,6 +46055,14 @@
     ],
     "DougSavona": [
       {
+        "ts": 1797545021,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "thank god",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797465444,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -64804,6 +64839,14 @@
     ],
     "towerdragon4487": [
       {
+        "ts": 1797544536,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "pooh::horse::peach::peach::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::monkey::monkey::horse::monkey::banana::folded_hands::monkey::banana::horse::monkey::banana::horse::monkey::monkey::banana::horse::monkey::banana::horse::monkey::banana::banana::banana::banana::banana:",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797464809,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -76297,6 +76340,54 @@
       }
     ],
     "Billy-Dillinger": [
+      {
+        "ts": 1797554141,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797553749,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797553064,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797552802,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797552118,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551142,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1795042144,
         "type": "membership",
@@ -105984,6 +106075,38 @@
     ],
     "woody4077": [
       {
+        "ts": 1797553737,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "go to dalewood and deficate in the woods",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797552977,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "dsp: reminder don't be poor in chat",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797544985,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "sounds like you need to get a toilet snake",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797544819,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "and get over here and pray upon by goodwill",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797473924,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -122504,6 +122627,14 @@
     ],
     "Juicyb00ch": [
       {
+        "ts": 1797545682,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797473958,
         "type": "superchat",
         "amount_usd": 19.99,
@@ -129576,6 +129707,14 @@
     ],
     "jaieroc": [
       {
+        "ts": 1797551398,
+        "type": "superchat",
+        "amount_usd": 5.02,
+        "amount_raw": "CA$6.99",
+        "message": "I\u2019ve been watching for over a year, and still haven\u2019t been able to catch a stream on the rails :skier:",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1795056650,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -130419,6 +130558,102 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1797553653,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay's ass tonight. (peeing) (fart) liquid turds",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551920,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay, come on the plate to give him a good send off",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551683,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "bob: its true. I have a uterus N my colon. Lets go",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551441,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pooh: instant karma, bich! Having a senior moment",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551109,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "also J has a 6.7 incher. Bigger than yor boyfriend",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797550241,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "beauty: u look so hot wen u serious. Now phuck me",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797548560,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "bob: wood u buy a Masucci Micro & shove N yor ass?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547931,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "if its watery poop, yor ass becomes an aerosol can",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547789,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Used his ass cheeks as a turd paint brush (fart)",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547537,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay, why do I sound like I have a stroke & downs?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547449,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "1 bucket, 2 holes, 2 diks. Gay men. Come together",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547235,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "what images were in the discord? DM me the deets",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797470342,
         "type": "superchat",
@@ -158326,6 +158561,22 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1797550021,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "sent nico & I's lunch money for today as members",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797549823,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797462368,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -176980,6 +177231,14 @@
     ],
     "rtusburritoeattingbrother": [
       {
+        "ts": 1797553708,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797131998,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -182050,6 +182309,22 @@
     ],
     "confusedsiren56": [
       {
+        "ts": 1797547316,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Just google dune 3 popcorn buckets",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547135,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Dune part 3 popcorn bucket also what about the discord",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1793404093,
         "type": "superchat",
         "amount_usd": 6.74,
@@ -184323,6 +184598,22 @@
       }
     ],
     "seales8414": [
+      {
+        "ts": 1797546115,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Can't you buy the switch one game on cartridge",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545802,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I am even buying physical game",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1796944889,
         "type": "membership",
@@ -200127,6 +200418,54 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1797553809,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797553682,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "last",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797550150,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I will dress up as Pooh if you do Christopher Robin in Feb.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547961,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547845,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "You put your ass on the wall then take a shit",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547761,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Everyone get off the fucking rails lets gooooooooooooooo. Just dropping in.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797458629,
         "type": "giftmembership",
@@ -220386,6 +220725,22 @@
     ],
     "timmarcoux": [
       {
+        "ts": 1797546221,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Number 9: Warmy: Zelda needs to eat",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545873,
+        "type": "superchat",
+        "amount_usd": 5.02,
+        "amount_raw": "CA$6.99",
+        "message": "These are the top 10 people that need shoutouts, number 10: Witch: Joochy Boochy",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797461466,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -224399,6 +224754,14 @@
       }
     ],
     "jeffery-tucker": [
+      {
+        "ts": 1797547954,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "(fart)(fart)(fart)(fart)(fart)(fart)(fart)(fart)(fart)(fart)",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797458581,
         "type": "superchat",
@@ -232213,6 +232576,22 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1797553608,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797548963,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "KayNubbs and Zaylen are making a DK Oldies video",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797473139,
         "type": "superchat",
@@ -250946,6 +251325,14 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1797544240,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "This Christmas I'm getting a new blow up wife. This new one is a black chick you can flip it inside out and it turns into a midget. Jingle all the way",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797464117,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -267244,6 +267631,14 @@
     ],
     "AmberHeardsDung": [
       {
+        "ts": 1797546408,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797462997,
         "type": "gift",
         "amount_usd": null,
@@ -268631,6 +269026,14 @@
       }
     ],
     "QHuffer": [
+      {
+        "ts": 1797548182,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1796943013,
         "type": "gift",
@@ -271175,6 +271578,14 @@
       }
     ],
     "DemolitionDaddy": [
+      {
+        "ts": 1797548255,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pirate:I aim me hole at ye walls and fire me soup.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1793488454,
         "type": "superchat",
@@ -277766,6 +278177,14 @@
     ],
     "adamthiry868": [
       {
+        "ts": 1797546265,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 21 months",
+        "message": "Mega man is getting a switch 1 physical in Japan",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1795041906,
         "type": "membership",
         "amount_usd": 1.99,
@@ -280752,6 +281171,38 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1797548503,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Jay--mentioning that you've seen micro Rich probably isn't the best way to put to rest those relationship rumors.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797548404,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "meeting Rich in person could rekindle your :fire:",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797548195,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Are we calling the activities you and Rich perform alone together and video tape a \"documentary\" now?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547967,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen Jay--lots of rumors Xbox will be sold off. You should just buy it. What do you have to lose? You like Xbox. Why not?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797467250,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -282515,6 +282966,38 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1797551792,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I am sorry for your loss Jay... I know how much the plate meant to you",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551642,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "is that why he works the lot? to pay you child support?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551536,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The bookshelf accident was worse",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551182,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797466458,
         "type": "superchat",
@@ -287143,6 +287626,14 @@
       }
     ],
     "jdmahle": [
+      {
+        "ts": 1797545157,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797376509,
         "type": "giftmembership",
@@ -296594,6 +297085,38 @@
     ],
     "Gamermeetsworld": [
       {
+        "ts": 1797554082,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Last supper chat",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797550111,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Not all heroes wear cape some have butt plug.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797549085,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Just curious, can you check who was the first to support? If it not to much to ask, thanks.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797543778,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "First super chat",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1796953272,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -300210,6 +300733,38 @@
     ],
     "dan_evilrobot": [
       {
+        "ts": 1797547859,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "I don't know, grown ass people can't shit in toilets anymore.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545991,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Yeah, I was disappointed that I heard Duskbloods is a key-card but I'm so excited playing it but I aint buying no key card. Buy it digitally only.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545707,
+        "type": "superchat",
+        "amount_usd": 14.36,
+        "amount_raw": "CA$20.00",
+        "message": "PlayStation 6 in 2030?! That's a huge delay. Honestly, I'm not even that surprised. And I have no desire to buy it. I'm done with Sony. I'm still playing my PS5 games. If they want to do a digital only console then let them.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545292,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "I'm good. You're toilet is clogged, man that sucks. That sounds like mine I had to call somebody to clean out my separate tank a year ago this month.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797459910,
         "type": "superchat",
         "amount_usd": 3.59,
@@ -302523,6 +303078,14 @@
       }
     ],
     "Destruktor1111": [
+      {
+        "ts": 1797545492,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "listen, shit in the sink and demand free rent",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797121635,
         "type": "superchat",
@@ -322128,6 +322691,14 @@
     ],
     "Phoenix12157": [
       {
+        "ts": 1797548892,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "buy Anthro Heat...",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1795049135,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -323242,6 +323813,14 @@
     ],
     "DJSnub": [
       {
+        "ts": 1797545517,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "How many wangs do I need to eat to afford a PS6?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1749854218,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -323489,6 +324068,22 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1797551398,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Time to take advantage boys!",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547963,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Someone in the middle of their business, got the sudden urge finger painting.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797468206,
         "type": "superchat",
@@ -340774,6 +341369,14 @@
     ],
     "PhilsLostDoorDashShrimp": [
       {
+        "ts": 1797548689,
+        "type": "superchat",
+        "amount_usd": 2.11,
+        "amount_raw": "A$2.99",
+        "message": "Bob:does slow poke have a crusty hole. Oh my eeeee",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797462713,
         "type": "superchat",
         "amount_usd": 2.11,
@@ -341839,6 +342442,30 @@
       }
     ],
     "technogatsby86": [
+      {
+        "ts": 1797546047,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Hot take - Mega Man needs the Mario Odyssey/Kirby 3D, open world treatment. How many times do you go back to the 2D well without evolving the product?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545523,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "How frustrating it is that the nostalgia of our childhood with gaming is being ruined by endless corporate greed and tone-deaf leaders who actively don't like their own customers or their opinions?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545170,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "This is for more treats for the kitty. May she grow legs and lead a long, happy life competing for affection with Boocy and UncleMike.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797459087,
         "type": "superchat",
@@ -346758,6 +347385,86 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1797552345,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "So\u2026 most people put large shelves against walls.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797552016,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Beauty: Duct tape fixes all, even prolapsed anuses",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797551196,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Beauty: Jay, was that the comment of the day?",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797549775,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "You were cancelled 10 cancellations ago. You\u2019re hanging on by a thread of cum and cat hair, weighted down by a Starbucks bible and KayNubbs nubbs.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547668,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "My dad had similar bathroom incident in a Kmart in the 90s. Got it all over the walls and everything. He dubbed it the \u201cKmart Special\u201d. Ah, the 1990s.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797547456,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Popcorn bucket that doubles as 2 man pocket puzzy.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545891,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Alanwake: Jay then realized he shud beat Sony at their own game and release the JayStation 6 which comes with free condoms & a fun sized Canadian flag",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545474,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Gives us mo time to be entertained by melting PS5s",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545330,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Playstation is for poohsies. Viva la Xbox forever!",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797544585,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "U shud watch Ryan Reynold\u2019s new Xmas ad on stream.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1797469082,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -347192,6 +347899,14 @@
     ],
     "realWillyfonsworth": [
       {
+        "ts": 1797546227,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Gold coin",
+        "message": "sent Gold coin",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
         "ts": 1794449113,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -347301,6 +348016,22 @@
       }
     ],
     "gina9i": [
+      {
+        "ts": 1797545599,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "if price werent raised like that be wount be cying",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
+      {
+        "ts": 1797545199,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dope to hear that ps5 is still holding out",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      },
       {
         "ts": 1797469292,
         "type": "superchat",
@@ -347552,6 +348283,16 @@
         "amount_raw": "Member",
         "message": "Welcome to Basic Legend!",
         "stream_id": "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+      }
+    ],
+    "SaltyBagfries": [
+      {
+        "ts": 1797545638,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "@jdmahle Thanks for the sub! Oddly, I was going to ultimate sub today now that I'm not poor, so here's most of the difference for this month. Rock on.",
+        "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
       }
     ]
   }
