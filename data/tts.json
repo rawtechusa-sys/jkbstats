@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1797475241,
+  "updated_ts": 1797554317,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -543,19 +543,20 @@
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
-    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+    "off_the_rails_jkb_streams_2026-12-17_214057"
   ],
   "commands": {
     "xijinping": 238,
     "biden": 90,
-    "witch": 570,
+    "witch": 571,
     "spooky": 73,
     "trickster": 103,
     "kratos": 25,
     "asmr": 183,
     "obama": 70,
     "confirmed": 2,
-    "warmy": 620,
+    "warmy": 621,
     "emoguy": 20,
     "baymax": 132,
     "trump": 582,
@@ -568,8 +569,8 @@
     "glorious": 101,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 418,
-    "bob": 1393,
+    "dsp": 419,
+    "bob": 1395,
     "jkb": 116,
     "glados": 191,
     "king": 1,
@@ -586,11 +587,11 @@
     "idea": 7,
     "jingle_bells": 16,
     "it": 4,
-    "beauty": 75,
+    "beauty": 78,
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 172,
+    "pooh": 174,
     "legends": 1,
     "dramatic": 24,
     "wings": 1,
@@ -613,7 +614,7 @@
     "spongebob": 22,
     "hikari": 22,
     "kanye": 2,
-    "alanwake": 107,
+    "alanwake": 108,
     "obiwan": 10,
     "hearts": 1,
     "noises": 1,
@@ -906,7 +907,7 @@
     "sabbath": 1
   },
   "sounds": {
-    "fart": 1172,
+    "fart": 1184,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -915,7 +916,7 @@
     "wilhelm_scream": 15,
     "sm64_hurt": 27,
     "gta_mission_pass": 13,
-    "peeing": 83,
+    "peeing": 84,
     "evil_laugh": 28,
     "i_see_you": 35,
     "goofy_yell": 36,
@@ -6439,9 +6440,174 @@
       "segments": null,
       "source_vod_id": "uZP3QWC3M1Q",
       "source_platform": "youtube"
+    },
+    "off_the_rails_jkb_streams_2026-12-17_214057": {
+      "title": "OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797543657,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "I-Nj99r-dcI",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1797553653,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Jay's ass tonight. (peeing) (fart) liquid turds",
+      "commands": [],
+      "sounds": [
+        "peeing",
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797552977,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "dsp: reminder don't be poor in chat",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797552016,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Beauty: Duct tape fixes all, even prolapsed anuses",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797551683,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "bob: its true. I have a uterus N my colon. Lets go",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797551441,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Pooh: instant karma, bich! Having a senior moment",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797551196,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Beauty: Jay, was that the comment of the day?",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797550241,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "beauty: u look so hot wen u serious. Now phuck me",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797548560,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "bob: wood u buy a Masucci Micro & shove N yor ass?",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797547954,
+      "username": "@jeffery-tucker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "(fart)(fart)(fart)(fart)(fart)(fart)(fart)(fart)(fart)(fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797547789,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Used his ass cheeks as a turd paint brush (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797546221,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Number 9: Warmy: Zelda needs to eat",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797545891,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "Alanwake: Jay then realized he shud beat Sony at their own game and release the JayStation 6 which comes with free condoms & a fun sized Canadian flag",
+      "commands": [
+        "alanwake"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797545873,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "These are the top 10 people that need shoutouts, number 10: Witch: Joochy Boochy",
+      "commands": [
+        "witch"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797544536,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "message": "pooh::horse::peach::peach::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::horse::monkey::banana::monkey::monkey::horse::monkey::banana::folded_hands::monkey::banana::horse::monkey::banana::horse::monkey::monkey::banana::horse::monkey::banana::horse::monkey::banana::banana::banana::banana::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1797469324,
       "username": "@Night_Breaker",
