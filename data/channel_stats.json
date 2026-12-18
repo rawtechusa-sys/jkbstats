@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797475254,
+  "updated_ts": 1797554329,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -543,7 +543,8 @@
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
-    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+    "off_the_rails_jkb_streams_2026-12-17_214057"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10300,6 +10301,24 @@
       "avg_viewers": 97.64,
       "avg_chat_mpm": 8.18,
       "avg_active_chatters": 16.76,
+      "percent_paused": null
+    },
+    "off_the_rails_jkb_streams_2026-12-17_214057": {
+      "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057",
+      "title": "OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797543657,
+      "end_ts": 1797554194,
+      "duration_sec": 10537,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 321.56,
+      "donation_count": 91,
+      "donations_per_min": 1.831,
+      "peak_viewers": 131,
+      "avg_viewers": 100.02,
+      "avg_chat_mpm": 9.25,
+      "avg_active_chatters": 20.47,
       "percent_paused": null
     }
   }
