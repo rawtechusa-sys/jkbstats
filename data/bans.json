@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797475256,
+  "updated_ts": 1797554331,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -543,7 +543,8 @@
     "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
-    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310"
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
+    "off_the_rails_jkb_streams_2026-12-17_214057"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5965,6 +5966,16 @@
       "segments": null,
       "source_vod_id": "uZP3QWC3M1Q",
       "source_platform": "youtube"
+    },
+    "off_the_rails_jkb_streams_2026-12-17_214057": {
+      "title": "OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797543657,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "I-Nj99r-dcI",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -7298,6 +7309,30 @@
           "moderator": null,
           "reason": null,
           "stream_id": "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248"
+        }
+      ]
+    },
+    "KingOfLesbia": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1797553698,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCAEuVunwvhQ37FC5ujoU2mA"
+        }
+      },
+      "events": [
+        {
+          "ts": 1797553698,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
         }
       ]
     }
