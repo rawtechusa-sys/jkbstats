@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797554322,
+  "updated_ts": 1797639278,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -544,7 +544,8 @@
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
-    "off_the_rails_jkb_streams_2026-12-17_214057"
+    "off_the_rails_jkb_streams_2026-12-17_214057",
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5975,6 +5976,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "I-Nj99r-dcI",
+      "source_platform": "youtube"
+    },
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126": {
+      "title": "CAPCOM APOLOGIZES! OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797630686,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "Q00GEdLfHfo",
       "source_platform": "youtube"
     }
   },
@@ -17560,6 +17571,14 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1797631146,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pooh: gunna fuck you till you have a good day. Mmm",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797546058,
         "type": "superchat",
@@ -60389,6 +60408,22 @@
     ],
     "Mysterr_E": [
       {
+        "ts": 1797632097,
+        "type": "superchat",
+        "amount_usd": 5.02,
+        "amount_raw": "CA$6.99",
+        "message": "Bob: I fucked up that last super just like I fucked up my last 2 YouTube channels, my legs when I walk down stairs & my friendship with Jay. LETS GO!!",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797631660,
+        "type": "superchat",
+        "amount_usd": 10.04,
+        "amount_raw": "CA$13.99",
+        "message": "Bob, listen, no matter how much weight I lose on monjaro, I\u2019ll always have huge man tits. Also Jay is secretly my new editor. Don\u2019t be a lazy bum again and delete the video of my 2 incher. Let\u2019s go!",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797372722,
         "type": "superchat",
         "amount_usd": 10.04,
@@ -78912,6 +78947,22 @@
       }
     ],
     "SpooksterVibes": [
+      {
+        "ts": 1797631895,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "pooh: Oh Christopher my ass is stuck in the chimney please gently rub me up and down until I am free from the christmas hole. Oh yes. Oh fuck. EeEeEe.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797631734,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Listen I am back after disappearing like a ghost. Christmas is next week and I am still wishing I could get my Christmas spirit back. Regardless dress as Santa and fuck the chimney lets go.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1796504533,
         "type": "superchat",
@@ -100553,6 +100604,22 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1797638726,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Ol pooh bear took it upthe pooper without any lube",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797637881,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "What can I say, ur fun as hell & not bland or dry",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797460025,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -106074,6 +106141,14 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1797631976,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i'm awake now restart stream and fire me",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797553737,
         "type": "superchat",
@@ -121529,6 +121604,14 @@
     ],
     "ianhunter8405": [
       {
+        "ts": 1797632095,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "just got a switch 2 today my friend got ocarina of time remake too",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797377312,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -130558,6 +130641,62 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1797639157,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "tomorrow, I'll put you to bed with my dik. Night",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797637957,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "bob: maybe Murray didn't get wet cuz u hav a micro",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797637516,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "(kiss) Bob: I just kissed ur ass. Feel better now?",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797637282,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Got blue poop? Get checked. U might have anal AIDS",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797634872,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pooh: thats the happiest looking man I'v ever seen",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797633647,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Forrest: Did u buy Vapist another ree tard helmet?",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797633096,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Glorious: Congratulations J. So proud of u, friend",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797553653,
         "type": "superchat",
@@ -158560,6 +158699,14 @@
       }
     ],
     "mist_letumgothmommy": [
+      {
+        "ts": 1797635147,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797550021,
         "type": "superchat",
@@ -200419,6 +200566,22 @@
     ],
     "RawrDakota": [
       {
+        "ts": 1797634370,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "That's some R Kelly stuff the pee pee and poo poo",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797631703,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797553809,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -220595,6 +220758,30 @@
     ],
     "justinvigil9244": [
       {
+        "ts": 1797632099,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Dollar train! Who\u2019s with me????",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797631896,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "I\u2019ll be spending my New Year\u2019s Eve watching your stream. Thanks for hanging out with us. I\u2019m a lonely person and your streams help a lot.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797631321,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1792531292,
         "type": "membership",
         "amount_usd": 1.99,
@@ -224081,6 +224268,14 @@
     ],
     "TheRomanVictor": [
       {
+        "ts": 1797633149,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 28 months",
+        "message": "gay 4 jay",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1796250196,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -224924,6 +225119,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1797632754,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "I collect monkey turds. Hope my hobby never goes digital.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797458374,
         "type": "superchat",
@@ -251325,6 +251528,14 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1797635912,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797544240,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -269027,6 +269238,14 @@
     ],
     "QHuffer": [
       {
+        "ts": 1797631520,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 14 months",
+        "message": "Play Rob Run with us this weekend. Free to play.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797548182,
         "type": "membership",
         "amount_usd": 1.99,
@@ -281171,6 +281390,46 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1797634103,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Do you count Boogie2988 among your children, Jay?",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797633931,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I was team Jay for the Jay vs Rich war arc. Such a good arc. Jay got to keep Wings of Redemption and Wife Kelly in the divorce.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797633701,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Imagine u finish work on ur movie, then all excited, dressed up, sitting in your seat when the movie premieres its just a shirtless Review Tech USA staring into the camera babbling incoherently.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797633077,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay wants DSP to come to his home in a police uniform.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797632871,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "David Jaffe was your cohost. Have some respect.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797548503,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -287626,6 +287885,14 @@
       }
     ],
     "jdmahle": [
+      {
+        "ts": 1797635318,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797545157,
         "type": "giftmembership",
@@ -297085,6 +297352,14 @@
     ],
     "Gamermeetsworld": [
       {
+        "ts": 1797630820,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Listen fuck the rails first support let\u2019s go",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797554082,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -300643,6 +300918,14 @@
     ],
     "Ciph3r_nu11": [
       {
+        "ts": 1797637981,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "You gonna kiss Murray or Vapist on New Year\u2019s Eve?",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797464803,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -303450,6 +303733,46 @@
       }
     ],
     "pixelboy83": [
+      {
+        "ts": 1797632986,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "can u be like Mike matei and sell cum in a bottle",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797632880,
+        "type": "superchat",
+        "amount_usd": 14.36,
+        "amount_raw": "CA$20.00",
+        "message": "jay i think digital wouldn't be an issue if we where allowed to keep the game forever and no sever connection and allowed to store them on external hard drives but I think its the fear of loosing our games",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797632709,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "I like x box series x as a good paper weight lol",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797632122,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "oh that i heard its key card thats BS for 8 gigs",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797632025,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "jay I have to leave soon what's capcom mistake",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797460311,
         "type": "superchat",
@@ -314269,6 +314592,14 @@
     ],
     "JQR0666": [
       {
+        "ts": 1797631416,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Rumor spreading that Avengers: DOOMSDAY has an Extended Cut being 3 hours and 45 minutes long. Might Release before SECRET WARS or as a Blu Ray disc",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1797113265,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -324068,6 +324399,30 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1797637520,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay watch the YouTube link I sent you. There is your rob the robot idea. Just play the sound for us I wanna see your reaction.:rolling_on_the_floor_laughing:",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797636279,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Love ya, bro, but a Triforce tattoo is the pumpkin spice of middle-aged white dudes.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797635581,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I thought you were gonna say Shill, Hard R. :rolling_on_the_floor_laughing:",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797551398,
         "type": "superchat",
@@ -341223,6 +341578,14 @@
     ],
     "Gamerfreak-MLP-Lover20248": [
       {
+        "ts": 1797632867,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Hasan: Free Palestine. Please don't fire me 4 that",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
         "ts": 1794088703,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -342442,6 +342805,22 @@
       }
     ],
     "technogatsby86": [
+      {
+        "ts": 1797632628,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "This hobby we love costs money. Lots of it. If we can't enjoy the hobby the way we want to enjoy it, then what's the point? These companies are KILLING the enjoyment for me going this digital path.",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
+      {
+        "ts": 1797632133,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "No more key cards is only acceptable apology. ;)",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797546047,
         "type": "superchat",
@@ -347956,6 +348335,14 @@
       }
     ],
     "evanpietrone": [
+      {
+        "ts": 1797636198,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Will Zelda review better then avengers doomsday?",
+        "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+      },
       {
         "ts": 1797114700,
         "type": "superchat",
