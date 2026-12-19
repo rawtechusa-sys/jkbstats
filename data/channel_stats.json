@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797554329,
+  "updated_ts": 1797639286,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -544,7 +544,8 @@
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
-    "off_the_rails_jkb_streams_2026-12-17_214057"
+    "off_the_rails_jkb_streams_2026-12-17_214057",
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10319,6 +10320,24 @@
       "avg_viewers": 100.02,
       "avg_chat_mpm": 9.25,
       "avg_active_chatters": 20.47,
+      "percent_paused": null
+    },
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126": {
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "title": "CAPCOM APOLOGIZES! OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797630686,
+      "end_ts": 1797639185,
+      "duration_sec": 8499,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 186.72,
+      "donation_count": 47,
+      "donations_per_min": 1.3182,
+      "peak_viewers": 109,
+      "avg_viewers": 87.59,
+      "avg_chat_mpm": 7.98,
+      "avg_active_chatters": 17.08,
       "percent_paused": null
     }
   }
