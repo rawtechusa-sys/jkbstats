@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1797554317,
+  "updated_ts": 1797639274,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -544,7 +544,8 @@
     "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
-    "off_the_rails_jkb_streams_2026-12-17_214057"
+    "off_the_rails_jkb_streams_2026-12-17_214057",
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
   ],
   "commands": {
     "xijinping": 238,
@@ -562,15 +563,15 @@
     "trump": 582,
     "girlfriend": 89,
     "story": 1,
-    "forrest": 208,
+    "forrest": 209,
     "point": 1,
     "kid": 1,
     "batman": 8,
-    "glorious": 101,
+    "glorious": 102,
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 419,
-    "bob": 1395,
+    "bob": 1398,
     "jkb": 116,
     "glados": 191,
     "king": 1,
@@ -591,7 +592,7 @@
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 174,
+    "pooh": 177,
     "legends": 1,
     "dramatic": 24,
     "wings": 1,
@@ -904,7 +905,9 @@
     "old": 1,
     "control": 1,
     "reporter": 1,
-    "sabbath": 1
+    "sabbath": 1,
+    "avengers": 1,
+    "hasan": 1
   },
   "sounds": {
     "fart": 1184,
@@ -945,7 +948,7 @@
     "eating": 11,
     "ohmygawd": 27,
     "baby_cry2": 1,
-    "kiss": 33,
+    "kiss": 34,
     "baby_cry1": 3,
     "smw_coin": 4,
     "yahoo": 14,
@@ -6450,9 +6453,131 @@
       "segments": null,
       "source_vod_id": "I-Nj99r-dcI",
       "source_platform": "youtube"
+    },
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126": {
+      "title": "CAPCOM APOLOGIZES! OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797630686,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "Q00GEdLfHfo",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1797637957,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "bob: maybe Murray didn't get wet cuz u hav a micro",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797637516,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "(kiss) Bob: I just kissed ur ass. Feel better now?",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "kiss"
+      ]
+    },
+    {
+      "ts": 1797634872,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Pooh: thats the happiest looking man I'v ever seen",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797633647,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Forrest: Did u buy Vapist another ree tard helmet?",
+      "commands": [
+        "forrest"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797633096,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Glorious: Congratulations J. So proud of u, friend",
+      "commands": [
+        "glorious"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797632867,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Hasan: Free Palestine. Please don't fire me 4 that",
+      "commands": [
+        "hasan"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797632097,
+      "username": "@Mysterr_E",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Bob: I fucked up that last super just like I fucked up my last 2 YouTube channels, my legs when I walk down stairs & my friendship with Jay. LETS GO!!",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797631895,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "pooh: Oh Christopher my ass is stuck in the chimney please gently rub me up and down until I am free from the christmas hole. Oh yes. Oh fuck. EeEeEe.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797631416,
+      "username": "@JQR0666",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Rumor spreading that Avengers: DOOMSDAY has an Extended Cut being 3 hours and 45 minutes long. Might Release before SECRET WARS or as a Blu Ray disc",
+      "commands": [
+        "avengers"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797631146,
+      "username": "@DrummerCream",
+      "platform": "youtube",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+      "message": "Pooh: gunna fuck you till you have a good day. Mmm",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1797553653,
       "username": "@Night_Breaker",
