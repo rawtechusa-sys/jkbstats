@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797554341,
+  "updated_ts": 1797639298,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -241,6 +241,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+    },
+    {
+      "ts": 1797639185,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
     }
   ]
 }
