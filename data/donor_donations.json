@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797639278,
+  "updated_ts": 1797992286,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -545,7 +545,8 @@
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
     "off_the_rails_jkb_streams_2026-12-17_214057",
-    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -5986,6 +5987,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "Q00GEdLfHfo",
+      "source_platform": "youtube"
+    },
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423": {
+      "title": "NINTENDO'S ZELDA MOVIE TRAILER HAS ARRIVED! WHAT DO WE THINK?! | JKB Streams",
+      "start_ts": 1797976463,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "fPFWdf_tnjQ",
       "source_platform": "youtube"
     }
   },
@@ -17571,6 +17582,14 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1797986772,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Don't fuck your stomach up, not worth it dude.",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797631146,
         "type": "superchat",
@@ -93978,6 +93997,22 @@
     ],
     "Enraged-Gecko": [
       {
+        "ts": 1797988801,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Sounds like Jay pre-fabricated his own logs",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797986086,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Vapist would rather give his ass than eat bad food",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797463200,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -100603,6 +100638,22 @@
       }
     ],
     "BansheeTK": [
+      {
+        "ts": 1797987763,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Zelda movie didn't really impress me much, idk",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797987417,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797638726,
         "type": "superchat",
@@ -121604,6 +121655,22 @@
     ],
     "ianhunter8405": [
       {
+        "ts": 1797991650,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "The Zelda Movie Looks Good BTW I'm excited Saw the trailer. Caught the Direct when I woke up this morning",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797991518,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The Zelda Movie Reminded Me of Lord Of The Rings",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797632095,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -129790,6 +129857,14 @@
     ],
     "jaieroc": [
       {
+        "ts": 1797986124,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797551398,
         "type": "superchat",
         "amount_usd": 5.02,
@@ -130641,6 +130716,54 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1797992020,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pooh: I can scream from my honey khunt. YaaaaAaay!",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797991742,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: Hooray for KayNubbs! Let's go Nubbsy! Yaaaaay",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797986857,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "later, Vapist will butt phuck J to sooth his anus",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797986649,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "gonna sue Dr. Pepper 4 being a fake Dr. Easy money",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797985945,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "At the end of the movie, Link gets cucked by Ganon",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797985615,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist's sitting like he's being blown by a mijjit",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797639157,
         "type": "superchat",
@@ -158700,6 +158823,14 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1797987433,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I want to gift it to you cause I know my uncle would love for a horror fan to want it",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797635147,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -170043,6 +170174,30 @@
       }
     ],
     "JacobstanfordOCD": [
+      {
+        "ts": 1797987822,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "was always partial to Amityville horror myself.men",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797987699,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797987581,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 27 months",
+        "message": "J. look here look listen. everything is well.birds",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1794013937,
         "type": "giftmembership",
@@ -200565,6 +200720,22 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1797991544,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Check DMs",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797989475,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "XQC is a shit person",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797634370,
         "type": "superchat",
@@ -232779,6 +232950,94 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1797991836,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: listen (fart) (fart) Oh Yaaaaaay",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797990271,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The AI games are copies of games, not originals",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797989875,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Jay, My company got hacked by Malware on Sunday, we have been home since. There is a ransomware for all our biotech data. AI is out of control, I won't be going tomorrow either or maybe the week",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797989559,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "xQC is a piece is shit Bob: Listen did some one AH",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797989085,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "How many more days left Super chat of the year?",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797988834,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I used to throw my lunch fruit in to the compost heap at home, parents found out once a tree started growing from it side ways, I got an ass beating",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797988598,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Sorry, Exorcist : The Beginning was sick",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797988354,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay DSP made KayNubbs honorary member of the month",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797987948,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Rich, why dont you like Lucio Fulci?",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797986273,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist, is the mother of fokhas you shmokin as be",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797985602,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "2 be honest, something is off with Zelda lighting",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797553608,
         "type": "giftmembership",
@@ -269716,6 +269975,14 @@
     ],
     "violationentertainment": [
       {
+        "ts": 1797989361,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Zerotwo: \u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3002\u3070\u30a2\u30a2\u306a\u30a2\u306a\u30a2\u3002\u3070\u30a2\u30a2\u30a2\u306a\u30a2\u306a\u30a2\u3002\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u30a2\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3070\u306a\u306a\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30fc\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3002\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30fc\u3092\u30c3\u3093\u3093\u30c3\u3093\u30fc\u30c3\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u30c3\u3093",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797113476,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -281389,6 +281656,30 @@
       }
     ],
     "DeportedSicilianGamer": [
+      {
+        "ts": 1797991541,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Imagine if Wings of Redemption was in Mystic River",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797991466,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Sean Penn won best actor too. Amazing film.",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
+        "ts": 1797991368,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Your old pal WingsofRedemption just admitted he fell of the wagon on his diet. He stopped dieting, is back on soda & has lymphedema which he prounounces \"lymphademia.\" Family history of heart failure",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797634103,
         "type": "superchat",
@@ -303362,6 +303653,14 @@
     ],
     "Destruktor1111": [
       {
+        "ts": 1797985948,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "i will only watch the zelda movie if zelda and link tag team a goron.",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797545492,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -314592,6 +314891,14 @@
     ],
     "JQR0666": [
       {
+        "ts": 1797989885,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 19 months",
+        "message": "Joined!",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797631416,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -321100,6 +321407,14 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1797985945,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Vapist lives in a HIGH rule castle everyday",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
+      {
         "ts": 1797124620,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -324399,6 +324714,14 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1797988106,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 6 months",
+        "message": "the L is missing because KayNubbs has it.",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+      },
       {
         "ts": 1797637520,
         "type": "superchat",
@@ -348680,6 +349003,16 @@
         "amount_raw": "$5.00",
         "message": "@jdmahle Thanks for the sub! Oddly, I was going to ultimate sub today now that I'm not poor, so here's most of the difference for this month. Rock on.",
         "stream_id": "off_the_rails_jkb_streams_2026-12-17_214057"
+      }
+    ],
+    "F1ugPlatzz": [
+      {
+        "ts": 1797986124,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
       }
     ]
   }
