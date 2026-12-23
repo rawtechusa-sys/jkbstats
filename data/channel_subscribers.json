@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797639298,
+  "updated_ts": 1797992306,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -247,6 +247,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+    },
+    {
+      "ts": 1797992176,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
     }
   ]
 }
