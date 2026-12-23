@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1797992281,
+  "updated_ts": 1798005272,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -8,6 +8,8 @@
     "12_hour_memberthon_jkb_streams_2025-09-26_162010",
     "2_men_on_valentines_day_jkb_streams_2026-02-14_214831",
     "2_year_anniversary_birthday_stream_jkb_streams_2026-02-17_215748",
+    "3_hour_marathon_jkb_streams_2026-09-30_201938",
+    "400_for_gta_vi_merch_and_no_game_jkb_streams_gtavi_2026-09-24_191832",
     "6_month_anniversary_party_jkb_streams_2024-08-16_204359",
     "6_month_anniversary_party_part_2_jkb_streams_2024-08-17_204612",
     "a_major_storm_is_coming_jkb_streams_2026-03-30_211846",
@@ -19,6 +21,7 @@
     "a_relaxing_walk_in_the_woods_jkb_streams_2025-09-18_175347",
     "a_succulent_chinese_meal_jkb_streams_2026-04-08_195543",
     "advice_from_two_men_live_jkb_streams_2026-01-24_214149",
+    "ai_is_about_to_end_playstation_xbox_and_nintendo_jkb_streams_2026-10-13_204058",
     "ai_story_night_jkb_streams_2025-04-17_204620",
     "aliens_bigfoot_vampires_are_they_real_jkb_streams_2026-04-10_195834",
     "asmr_live_jkb_streams_2025-11-14_210222",
@@ -30,6 +33,7 @@
     "birthday_bash_jkb_streams_2025-02-17_232131",
     "blame_canada_wild_fire_friday_jkb_streams_2026-07-17_223123",
     "can_xbox_come_back_and_beat_playstation_jkb_streams_2026-07-08_204549",
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
     "capcom_wow_did_you_guys_see_this_jkb_streams_2026-02-02_214705",
     "celebrating_16_years_on_youtube_jkb_streams_2025-10-17_202746",
     "chill_sunday_stream_jkb_streams_2024-03-17_175242",
@@ -38,6 +42,7 @@
     "classic_off_the_rails_thursday_jkb_streams_2026-05-28_213910",
     "community_awards_jkb_streams_2025-02-27_215600",
     "concussion_friday_jkb_streams_2025-02-14_233358",
+    "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "cooking_stream_handheld_treats_jkb_streams_2024-04-07_175435",
     "cooking_with_jkb_jkb_streams_2025-01-25_214946",
     "crimson_desert_vs_jkb_jkb_streams_2026-03-22_194757",
@@ -53,6 +58,7 @@
     "drones_superman_jkb_streams_2024-12-19_215238",
     "dsp_begging_off_the_rails_dsj_streams_2025-11-28_215235",
     "dsps_may_1st_burst_9_hour_stream_jkb_streams_2026-05-01_185629",
+    "ea_shuts_down_bioware_cancels_mass_effect_jkb_streams_2026-10-21_201452",
     "elden_ring_12_hour_marathon_jkb_streams_2024-07-20_144627",
     "elden_ring_late_night_jkb_streams_2024-07-31_004208",
     "elden_ring_part_2_jkb_streams_2024-07-26_195720",
@@ -79,17 +85,24 @@
     "game_chat_with_happy_console_gamer_jkb_streams_2024-10-11_192947",
     "game_night_chat_jkb_streams_2024-11-02_205709",
     "game_night_jkb_streams_2025-10-04_211529",
+    "game_of_the_year_2026_gta_6_vs_zelda_vs_resident_evil_9_jkb_streams_2026-11-11_214403",
     "gamescom_2024_reaction_jkb_streams_2024-08-20_165441",
     "gamescom_opening_night_live_2026_live_reaction_jkb_streams_2026-08-25_164032",
     "gaming_is_cooked_jkb_streams_2026-06-18_210047",
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
     "george_washington_looks_at_the_aurora_borealis_jkb_streams_2024-05-11_025706",
     "good_bye_jkb_streams_2024-12-27_220851",
     "gourmet_submarine_sandwich_wednesday_jkb_streams_2026-07-15_195452",
+    "gta_6_is_only_30_fps_is_this_a_dealbreaker_jkb_streams_2026-11-10_214836",
     "gta_vi_gameplay_deep_dive_jkb_streams_2026-08-28_210802",
     "gta_vi_has_been_revealed_and_it_looks_jkb_streams_2026-08-27_205009",
     "gta_vi_has_sold_39_million_copies_already_xbox_price_increasing_jkb_gaming_2026-06-25_205009",
+    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
+    "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
     "gta_vi_leaks_just_cost_take_two_28_billion_what_happens_now_jkb_streams_2026-08-20_205307",
     "gta_vis_controversy_download_code_in_box_steam_machine_is_doa_jkb_gaming_2026-06-24_204222",
+    "happy_halloween_jkb_streams_2026-10-31_210755",
+    "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
     "happyconsolegamer_live_jkb_streams_2024-10-04_185528",
     "haunted_ghost_tour_jkb_streams_2024-04-27_204833",
     "health_update_live_gout_confirmed_jkb_streams_2025-03-18_204741",
@@ -97,9 +110,11 @@
     "hiking_during_a_storm_one_piece_edition_jkb_streams_2026-04-15_193803",
     "hiking_during_the_solar_eclipse_jkb_streams_2024-04-08_183128",
     "hiking_in_the_woods_jkb_streams_2024-08-29_180405",
+    "hiking_jkb_streams_2026-09-26_204411",
     "hiking_with_blacksheep_doug_jkb_streams_2026-05-02_192120",
     "hiking_with_ionas_jkb_streams_2025-07-30_181842",
     "his_channel_is_gone_jkb_streams_2024-10-18_210724",
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942",
     "horror_night_1_jkb_streams_2024-03-14_211912",
     "hot_chili_night_jkb_streams_2025-12-21_220447",
     "hot_mic_saturday_jkb_streams_2025-11-01_203558",
@@ -123,6 +138,7 @@
     "im_going_full_goth_jkb_streams_2025-11-26_212914",
     "im_in_tremendous_pain_jkb_streams_2024-08-14_195115",
     "im_never_blowing_bubbles_again_jkb_streams_2025-12-06_214333",
+    "im_running_for_president_of_the_usa_in_2028_jkb_streams_2026-11-04_214137",
     "im_selling_my_movie_video_game_collection_heres_why_jkb_2024-05-02_194205",
     "im_trapped_in_a_snow_storm_jkb_streams_2024-12-05_212350",
     "important_channel_update_stream_jkb_streams_2025-06-30_001743",
@@ -140,15 +156,20 @@
     "irl_taco_adventure_jkb_streams_2024-05-09_184557",
     "irl_the_great_blue_heron_hunt_jkb_streams_2025-05-07_180408",
     "irl_with_broken_youtube_jkb_streams_2025-06-01_202357",
+    "is_ai_jailbreaking_killing_gaming_jkb_streams_2026-10-20_200400",
     "is_black_myth_wukong_good_lets_find_out_jkb_streams_2024-08-20_213837",
     "is_forza_horizon_6_worth_playing_jkb_streams_2026-05-24_185611",
     "is_game_collecting_worth_it_jkb_streams_2024-04-13_205009",
     "is_gaming_dying_ps5_price_hike_jkb_streams_2026-03-27_195515",
     "is_gaming_dying_what_can_save_it_jkb_streams_2024-06-01_214739",
     "is_gaming_in_trouble_lets_discuss_jkb_streams_2025-05-03_210204",
+    "is_gta_vi_the_best_game_ever_made_jkb_streams_2026-11-25_215209",
     "is_my_new_computer_hacked_jkb_streams_2024-11-10_231413",
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "is_the_gaming_industry_dying_jkb_streams_2024-05-08_214027",
     "is_the_gaming_industry_falling_apart_2024-02-29_215558",
+    "is_the_legend_of_zelda_the_greatest_game_series_of_all_time_jkb_streams_2026-11-07_211004",
+    "is_the_new_castlevania_worth_the_hype_jkb_streams_2026-10-16_204733",
     "is_this_a_good_idea_jkb_streams_2026-04-28_200449",
     "is_xbox_dead_jkb_streams_2026-02-25_212143",
     "italian_joe_is_here_jkb_streams_2026-03-05_214819",
@@ -157,11 +178,14 @@
     "its_been_9_months_when_will_the_drama_end_jkb_streams_2024-11-16_214756",
     "its_friday_i_blame_playstation_jkb_streams_2026-07-10_201903",
     "its_friday_lets_hangout_jkb_streams_2025-10-10_222749",
+    "its_halloween_season_jkb_streams_2026-10-01_205654",
     "its_mario_kart_night_jkb_streams_2026-03-11_205951",
     "ive_had_enough_im_done_jkb_streams_2026-01-29_213041",
     "jaysus_has_risen_hike_jkb_streams_2026-04-03_182153",
     "jaysus_has_risen_still_super_sick_2024-03-10_010121",
+    "jkb_crashout_halloween_edition_jkb_streams_2026-10-29_204636",
     "jkb_exposed_sunday_jkb_streams_2026-01-18_214343",
+    "jkb_has_returned_halloween_countdown_jkb_streams_2026-10-28_192651",
     "jkb_returns_to_full_time_streaming_jkb_streams_2024-05-22_164531",
     "jkb_taste_testing_chill_sunday_stream_2024-03-03_185836",
     "jkb_vs_ai_jkb_streams_2025-03-06_220340",
@@ -187,9 +211,12 @@
     "lets_debate_jkb_streams_2025-01-04_233534",
     "lets_finish_the_mario_kart_lego_build_jkb_streams_2025-05-19_205200",
     "lets_get_serious_jkb_streams_2025-09-04_202943",
+    "lets_go_hiking_jkb_streams_2026-09-26_192252",
+    "lets_go_hiking_part_2_jkb_streams_2026-09-26_194440",
     "lets_go_on_a_relaxing_hike_jkb_streams_2024-09-18_185356",
     "lets_have_a_discussion_about_video_games_jkb_streams_2026-06-03_212003",
     "lets_investigate_the_crime_scene_jkb_streams_2025-11-08_190027",
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "lets_open_a_25_year_old_gamecube_jkb_streams_2026-07-30_205206",
     "lets_play_pacific_drive_jkb_streams_2024-07-20_020108",
     "lets_talk_about_this_jkb_streams_2024-12-03_223626",
@@ -198,6 +225,8 @@
     "lets_visit_the_retro_toy_store_jkb_streams_2024-05-23_182315",
     "live_from_happyconsolegamers_livingroom_jkb_streams_2024-10-06_191337",
     "live_from_north_carolina_jkb_streams_2024-05-17_005220",
+    "live_from_the_hinsdale_house_2026-10-04_002153",
+    "live_paranormal_investigation_jkb_x_boo_baddies_2026-10-30_211132",
     "live_until_my_internet_dies_friday_jkb_streams_2025-02-07_220145",
     "live_with_jamie_kennedy_jkb_streams_2024-06-08_154805",
     "live_with_justin_the_cop_2024-03-02_215230",
@@ -275,6 +304,7 @@
     "nintendo_treehouse_day_2_live_reaction_jkb_streams_2025-04-04_125621",
     "nintendo_what_are_you_doing_jkb_streams_2025-04-12_201839",
     "nintendo_world_championships_vs_jkb_jkb_streams_2024-07-24_204447",
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
     "no_more_hot_sauce_jkb_streams_2026-03-01_215002",
     "no_rails_friday_jkb_streams_2024-05-10_195605",
     "nobody_liked_my_blonde_hair_jkb_streams_2024-10-15_215540",
@@ -295,6 +325,7 @@
     "off_the_rails_internet_jkb_streams_2025-01-11_215351",
     "off_the_rails_jkb_streams_2025-10-09_204650",
     "off_the_rails_jkb_streams_2025-12-03_220429",
+    "off_the_rails_jkb_streams_2026-12-17_214057",
     "off_the_rails_nintendo_edition_jkb_streams_2025-07-10_205646",
     "off_the_rails_overpriced_nintendo_edition_jkb_streams_2025-04-18_210042",
     "off_the_rails_thursday_jkb_streams_2026-02-05_221146",
@@ -332,6 +363,7 @@
     "return_of_the_lego_stream_jkb_streams_2026-04-19_201913",
     "return_to_america_jkb_streams_2024-07-04_204925",
     "return_to_silent_hill_any_good_jkb_streams_2026-01-23_215636",
+    "returning_to_hyrule_ocarina_of_time_gameplay_live_jkb_streams_2026-11-06_175945",
     "reviewtechusa_vs_8_bit_eric_my_statement_jkb_streams_2025-08-31_204449",
     "rich_blew_it_mario_kart_world_jkb_streams_2025-07-02_201146",
     "rip_playstation_1995_2028_jkb_gaming_2026-07-03_204537",
@@ -361,12 +393,16 @@
     "sony_state_of_play_live_reaction_jkb_streams_2025-06-04_185002",
     "sony_state_of_play_september_3rd_live_reaction_jkb_streams_2026-09-03_110514",
     "spooky_hike_jkb_streams_2026-03-29_202717",
+    "spooky_hike_jkb_streams_2026-09-29_171039",
+    "spooky_hike_part_2_jkb_streams_2026-09-29_175245",
     "spooky_low_support_saturday_jkb_streams_2024-07-13_215519",
+    "spooky_video_games_that_will_haunt_you_horror_games_retro_scares_jkb_streams_2026-10-09_204725",
     "starfox_is_back_is_it_good_jkb_gaming_nintendo_switch2_2026-06-27_183534",
     "starting_a_retro_gaming_club_jkb_streams_2026-08-15_205245",
     "state_of_play_february_2026_live_reaction_jkb_streams_2026-02-12_195741",
     "state_of_play_live_reaction_jkb_streams_2024-05-30_201319",
     "state_of_play_september_24th_reaction_jkb_streams_2025-09-24_185900",
+    "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
     "stormy_sunday_hike_we_visit_the_beach_jkb_streams_2024-09-29_193256",
     "story_time_jkb_streams_2024-11-30_214207",
     "streaming_from_the_new_pc_jkb_streams_2024-06-12_203744",
@@ -395,6 +431,7 @@
     "support_humanity_and_watch_a_man_jkb_streams_2025-05-23_195030",
     "surprise_murry_is_here_jkb_streams_2024-10-17_002743",
     "switch_2_aftermath_are_you_buying_it_jkb_streams_2025-04-06_200846",
+    "switch_2_jailbroken_nintendo_ninjas_are_coming_jkb_streams_2026-10-22_205634",
     "taco_challenge_night_more_retro_games_jkb_streams_2026-07-29_204328",
     "take_two_goes_to_war_rockstar_subpoenas_microsoft_discord_over_gta_6_leaks_jkb_s_2026-08-21_204700",
     "take_two_just_predicted_the_end_of_consoles_jkb_streams_2026-08-08_210049",
@@ -416,11 +453,15 @@
     "the_friday_late_night_stream_jkb_streams_2024-05-04_021022",
     "the_game_awards_2024_live_reaction_jkb_streams_2024-12-12_214148",
     "the_game_awards_2025_live_reaction_jkb_streams_2025-12-11_220051",
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
     "the_game_awards_controversy_2024_goty_nominees_jkb_streams_2024-11-18_215404",
     "the_game_awards_controversy_2024_goty_nominees_part_2_jkb_streams_2024-11-19_001124",
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
     "the_great_mystery_in_the_woods_jkb_hikes_2026-03-10_190254",
+    "the_gta_vi_leak_drama_just_took_another_turn_jkb_streams_2026-10-14_204948",
     "the_handheld_console_wars_jkb_streams_2024-12-06_224958",
     "the_haunted_hinsdale_house_jkb_streams_2026-07-02_002042",
+    "the_hinsdale_house_aftermath_jkb_streams_2026-10-07_203308",
     "the_hottest_hot_sauce_in_canada_jkb_streams_2026-02-28_213746",
     "the_ionas_city_tour_with_thunderstorms_jkb_streams_2026-05-19_184508",
     "the_jkb_retro_game_club_is_about_to_begin_jkb_streams_2026-08-11_205253",
@@ -445,10 +486,12 @@
     "the_secret_late_night_stream_jkb_streams_2025-02-01_031930",
     "the_secret_monday_stream_jkb_streams_2025-11-17_204218",
     "the_secret_show_jkb_streams_2025-01-25_030334",
+    "the_state_of_gaming_in_2026_jkb_streams_2026-10-08_204618",
     "the_super_easter_super_show_jkb_streams_2024-03-31_174924",
     "the_super_friday_hangout_pre_stream_2024-04-05_191920",
     "the_super_friday_stream_jkb_streams_2024-04-05_205116",
     "the_therapist_is_in_doctor_jkb_jkb_streams_2026-02-04_215318",
+    "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034",
     "the_worst_console_generation_ever_jkb_streams_2025-01-18_220356",
     "the_worst_game_on_psn_jkb_streams_2024-08-09_195130",
     "the_worst_of_the_playstation_store_jkb_streams_2024-04-06_210932",
@@ -459,6 +502,7 @@
     "thursday_late_night_hangout_jkb_streams_2025-01-17_004428",
     "thursday_off_the_rails_jkb_streams_2025-01-30_220002",
     "time_for_an_update_jkb_streams_2026-05-13_204913",
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "tonight_was_wild_jkb_streams_2024-10-25_214342",
     "touring_my_full_game_collection_live_from_xbox_nintendo_playstation_games_jkb_st_2026-06-12_205943",
     "tubs_4_subs_live_from_my_bathtub_jkbstreams_2025-12-07_215637",
@@ -481,6 +525,7 @@
     "wednesday_chill_vibes_jkb_streams_2026-03-25_211257",
     "wednesday_low_support_stream_jkb_streams_2024-05-29_200525",
     "wednesday_night_hamburgers_jkb_streams_2026-08-19_204849",
+    "what_video_games_are_you_thankful_for_horror_games_retro_scares_jkb_streams_2026-10-10_205930",
     "whats_really_going_on_with_jkb_jkb_streams_2025-03-13_212602",
     "whats_the_best_game_for_every_console_jkb_streams_2024-07-14_195927",
     "whats_the_best_souls_like_game_jkb_streams_2024-07-29_204351",
@@ -498,6 +543,7 @@
     "xbox_direct_live_reaction_fable_forza_jkb_streams_2026-01-22_165224",
     "xbox_direct_reaction_jkb_streams_2025-01-23_220142",
     "xbox_games_showcase_2026_live_reaction_jkb_streams_2026-06-07_150253",
+    "xbox_is_falling_apart_halo_going_to_activision_jkb_streams_2026-09-23_205601",
     "xbox_partner_preview_live_reaction_jkb_streams_2024-10-17_161828",
     "xbox_playstation_nintendo_the_worst_gaming_timeline_jkb_streams_2025-10-01_204746",
     "xbox_showcase_2024_live_reaction_jkb_streams_2024-06-09_145345",
@@ -505,81 +551,40 @@
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
     "you_may_want_to_watch_this_jkb_streams_2025-09-13_223216",
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
-    "youtube_is_broken_jkb_streams_2025-10-30_205645",
-    "xbox_is_falling_apart_halo_going_to_activision_jkb_streams_2026-09-23_205601",
-    "400_for_gta_vi_merch_and_no_game_jkb_streams_gtavi_2026-09-24_191832",
-    "lets_go_hiking_jkb_streams_2026-09-26_192252",
-    "hiking_jkb_streams_2026-09-26_204411",
-    "spooky_hike_jkb_streams_2026-09-29_171039",
-    "3_hour_marathon_jkb_streams_2026-09-30_201938",
-    "its_halloween_season_jkb_streams_2026-10-01_205654",
-    "live_from_the_hinsdale_house_2026-10-04_002153",
-    "the_hinsdale_house_aftermath_jkb_streams_2026-10-07_203308",
-    "the_state_of_gaming_in_2026_jkb_streams_2026-10-08_204618",
-    "spooky_video_games_that_will_haunt_you_horror_games_retro_scares_jkb_streams_2026-10-09_204725",
-    "what_video_games_are_you_thankful_for_horror_games_retro_scares_jkb_streams_2026-10-10_205930",
-    "ai_is_about_to_end_playstation_xbox_and_nintendo_jkb_streams_2026-10-13_204058",
-    "the_gta_vi_leak_drama_just_took_another_turn_jkb_streams_2026-10-14_204948",
-    "is_the_new_castlevania_worth_the_hype_jkb_streams_2026-10-16_204733",
-    "is_ai_jailbreaking_killing_gaming_jkb_streams_2026-10-20_200400",
-    "ea_shuts_down_bioware_cancels_mass_effect_jkb_streams_2026-10-21_201452",
-    "switch_2_jailbroken_nintendo_ninjas_are_coming_jkb_streams_2026-10-22_205634",
-    "jkb_has_returned_halloween_countdown_jkb_streams_2026-10-28_192651",
-    "jkb_crashout_halloween_edition_jkb_streams_2026-10-29_204636",
-    "live_paranormal_investigation_jkb_x_boo_baddies_2026-10-30_211132",
-    "happy_halloween_jkb_streams_2026-10-31_210755",
-    "im_running_for_president_of_the_usa_in_2028_jkb_streams_2026-11-04_214137",
-    "returning_to_hyrule_ocarina_of_time_gameplay_live_jkb_streams_2026-11-06_175945",
-    "is_the_legend_of_zelda_the_greatest_game_series_of_all_time_jkb_streams_2026-11-07_211004",
-    "gta_6_is_only_30_fps_is_this_a_dealbreaker_jkb_streams_2026-11-10_214836",
-    "game_of_the_year_2026_gta_6_vs_zelda_vs_resident_evil_9_jkb_streams_2026-11-11_214403",
-    "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034",
-    "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
-    "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
-    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
-    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
-    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
-    "homemade_meatballs_jkb_cooking_2026-12-05_203942",
-    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914",
-    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358",
-    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
-    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
-    "off_the_rails_jkb_streams_2026-12-17_214057",
-    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
-    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+    "youtube_is_broken_jkb_streams_2025-10-30_205645"
   ],
   "commands": {
-    "xijinping": 238,
-    "biden": 90,
-    "witch": 571,
+    "xijinping": 242,
+    "biden": 91,
+    "witch": 572,
     "spooky": 73,
     "trickster": 103,
-    "kratos": 25,
-    "asmr": 183,
+    "kratos": 26,
+    "asmr": 184,
     "obama": 70,
     "confirmed": 2,
-    "warmy": 621,
+    "warmy": 623,
     "emoguy": 20,
     "baymax": 132,
-    "trump": 582,
+    "trump": 585,
     "girlfriend": 89,
     "story": 1,
     "forrest": 209,
     "point": 1,
     "kid": 1,
     "batman": 8,
-    "glorious": 102,
+    "glorious": 104,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 419,
-    "bob": 1401,
+    "dsp": 422,
+    "bob": 1416,
     "jkb": 116,
     "glados": 191,
     "king": 1,
     "pirate": 119,
     "jay": 17,
     "weeknd": 10,
-    "zerotwo": 183,
+    "zerotwo": 187,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -589,16 +594,22 @@
     "idea": 7,
     "jingle_bells": 16,
     "it": 4,
-    "beauty": 78,
+    "beauty": 81,
+    "alanwake": 108,
+    "narrator": 62,
+    "pooh": 187,
+    "mark": 65,
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 178,
     "legends": 1,
     "dramatic": 24,
     "wings": 1,
     "baby": 40,
     "forest": 3,
+    "listen": 8,
+    "yacht": 1,
+    "security": 1,
     "stewiegriffin": 5,
     "chewbacca": 9,
     "doom": 60,
@@ -616,17 +627,16 @@
     "spongebob": 22,
     "hikari": 22,
     "kanye": 2,
-    "alanwake": 108,
     "obiwan": 10,
     "hearts": 1,
     "noises": 1,
-    "mark": 65,
     "attention": 1,
     "my": 1,
     "kermit": 8,
-    "narrator": 62,
     "here": 1,
     "ps2": 1,
+    "avengers": 1,
+    "hasan": 1,
     "plug": 1,
     "tip": 2,
     "santa": 14,
@@ -634,6 +644,7 @@
     "fact": 5,
     "berries": 1,
     "javier": 20,
+    "morgan": 10,
     "out": 1,
     "us": 1,
     "today": 2,
@@ -646,6 +657,8 @@
     "lesson": 1,
     "c3p0": 26,
     "jr": 1,
+    "foods": 1,
+    "smashjt": 24,
     "dagoth": 3,
     "which": 4,
     "bpb": 1,
@@ -659,17 +672,20 @@
     "announcement": 2,
     "wimsy": 4,
     "shapiro": 4,
+    "vega": 19,
+    "advice": 2,
     "adonis": 1,
-    "smashjt": 24,
     "terrifyingbob": 1,
     "chloe": 1,
     "katie": 1,
-    "vega": 19,
+    "parody": 1,
+    "redwings": 1,
     "narator": 1,
     "optimus_prime": 7,
     "request": 1,
     "sagiri": 3,
     "vomit": 20,
+    "times": 1,
     "eminem": 11,
     "announcer": 8,
     "hal9000": 12,
@@ -681,18 +697,19 @@
     "clarification": 1,
     "condition": 1,
     "quote": 1,
-    "listen": 8,
     "poll": 1,
     "concept": 2,
     "disclaimer": 1,
-    "gobble": 5,
+    "gobble": 6,
     "masterchief": 6,
     "fl": 1,
     "now": 3,
     "report": 3,
+    "zelda": 4,
     "asmrguy": 4,
     "albus": 3,
     "problem": 1,
+    "xijnping": 1,
     "wars": 3,
     "moment": 1,
     "kong": 1,
@@ -701,12 +718,15 @@
     "say": 3,
     "weeb": 8,
     "as": 1,
+    "also": 1,
     "claus": 1,
     "age": 1,
     "drdisrespect": 4,
     "amsr": 1,
     "zaylen": 1,
     "ram": 13,
+    "rich": 13,
+    "world": 2,
     "gordon": 1,
     "re": 1,
     "plankton": 4,
@@ -716,7 +736,7 @@
     "kkona": 2,
     "pitch": 1,
     "bojack": 2,
-    "simp": 1,
+    "simp": 2,
     "archibald": 1,
     "gladis": 1,
     "adam": 4,
@@ -730,8 +750,9 @@
     "soon": 1,
     "question": 4,
     "emio": 1,
-    "morgan": 9,
     "this": 2,
+    "comedy": 1,
+    "narrrator": 1,
     "persia": 1,
     "to": 2,
     "dcg": 2,
@@ -741,7 +762,6 @@
     "go": 1,
     "spoiler": 1,
     "called": 1,
-    "advice": 2,
     "robocop": 1,
     "ascend": 11,
     "evelina": 2,
@@ -753,7 +773,6 @@
     "klaus": 1,
     "r2d2": 6,
     "p0": 1,
-    "rich": 13,
     "mom": 1,
     "alien": 1,
     "hole": 1,
@@ -768,7 +787,6 @@
     "wtich": 1,
     "haiku": 1,
     "gustav": 1,
-    "world": 2,
     "prediction": 1,
     "mariokart": 1,
     "media": 1,
@@ -822,9 +840,9 @@
     "war": 1,
     "opinion": 1,
     "politics": 1,
+    "sos": 1,
     "units": 1,
     "xininping": 1,
-    "zelda": 4,
     "longshot": 1,
     "sonic": 2,
     "dmc": 1,
@@ -851,7 +869,11 @@
     "rob": 1,
     "rfk": 1,
     "dreamy": 1,
+    "old": 1,
+    "control": 1,
     "support": 1,
+    "reporter": 1,
+    "sabbath": 1,
     "resolution": 1,
     "winnie": 1,
     "said": 1,
@@ -864,6 +886,9 @@
     "night": 1,
     "andy": 1,
     "zesty": 1,
+    "rule": 2,
+    "concentratebob": 1,
+    "concentrateasmr": 1,
     "sekiro": 1,
     "hag": 1,
     "title": 1,
@@ -880,7 +905,6 @@
     "earth": 1,
     "pants": 1,
     "bloodrayne": 1,
-    "rule": 2,
     "purple_heart": 1,
     "backdsp": 1,
     "animals": 1,
@@ -889,29 +913,10 @@
     "a": 1,
     "coconut": 1,
     "on": 1,
-    "vampire": 1,
-    "comedy": 1,
-    "sos": 1,
-    "yacht": 1,
-    "security": 1,
-    "xijnping": 1,
-    "foods": 1,
-    "narrrator": 1,
-    "parody": 1,
-    "redwings": 1,
-    "concentratebob": 1,
-    "concentrateasmr": 1,
-    "times": 1,
-    "also": 1,
-    "old": 1,
-    "control": 1,
-    "reporter": 1,
-    "sabbath": 1,
-    "avengers": 1,
-    "hasan": 1
+    "vampire": 1
   },
   "sounds": {
-    "fart": 1186,
+    "fart": 1190,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -922,15 +927,16 @@
     "gta_mission_pass": 13,
     "peeing": 84,
     "evil_laugh": 28,
-    "i_see_you": 35,
+    "i_see_you": 36,
     "goofy_yell": 36,
     "heartbeat": 6,
     "fn_shield_drink": 9,
-    "door_knock": 20,
+    "door_knock": 21,
     "explosion": 16,
     "slap": 133,
     "fail": 57,
     "tada": 15,
+    "bleep": 91,
     "yoda": 93,
     "ripping": 49,
     "spiderman": 11,
@@ -941,8 +947,8 @@
     "drinking_2": 16,
     "augh": 26,
     "quack": 20,
+    "punch": 13,
     "thwomp": 76,
-    "bleep": 91,
     "badumtiss": 5,
     "stab": 16,
     "mario_fall": 10,
@@ -997,12 +1003,13 @@
     "ho_ho_ho": 4,
     "clown_horn": 5,
     "cave": 6,
-    "punch": 13,
     "daddy_chill": 3,
     "this_guy_stinks": 5,
     "leave_a_message": 4,
     "noot_noot": 10,
     "walking": 3,
+    "plug_in": 6,
+    "plug_out": 5,
     "error": 2,
     "smw_spinjump": 1,
     "kaching": 5,
@@ -1011,8 +1018,6 @@
     "cod_mission_fail": 2,
     "phone_nokia": 2,
     "pluh": 1,
-    "plug_in": 6,
-    "plug_out": 5,
     "nope": 6,
     "glass_breaking": 1,
     "minecraft_explosion": 2,
@@ -1083,6 +1088,26 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "WGTXBOopl0o",
+      "source_platform": "youtube"
+    },
+    "3_hour_marathon_jkb_streams_2026-09-30_201938": {
+      "title": "3 HOUR MARATHON! \ud83d\udc80 | JKB Streams",
+      "start_ts": 1790799578,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "JSeWjchNwyM",
+      "source_platform": "youtube"
+    },
+    "400_for_gta_vi_merch_and_no_game_jkb_streams_gtavi_2026-09-24_191832": {
+      "title": "$400 FOR GTA VI MERCH?! AND NO GAME! \ud83d\udc80 | JKB Streams #GTAVI",
+      "start_ts": 1790277512,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "di8d0KS1fmU",
       "source_platform": "youtube"
     },
     "6_month_anniversary_party_jkb_streams_2024-08-16_204359": {
@@ -1195,6 +1220,16 @@
       "source_vod_id": "d9VzUHo0JEk",
       "source_platform": "youtube"
     },
+    "ai_is_about_to_end_playstation_xbox_and_nintendo_jkb_streams_2026-10-13_204058": {
+      "title": "A.I. IS ABOUT TO END PLAYSTATION, XBOX AND NINTENDO\ud83d\udc7b\ud83c\udf83| JKB Streams",
+      "start_ts": 1791924058,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "3X50_n4pDZA",
+      "source_platform": "youtube"
+    },
     "ai_story_night_jkb_streams_2025-04-17_204620": {
       "title": "A.I. Story Night! | JKB Streams",
       "start_ts": 1744922780,
@@ -1305,6 +1340,16 @@
       "source_vod_id": "OyUrLkJyncM",
       "source_platform": "youtube"
     },
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126": {
+      "title": "CAPCOM APOLOGIZES! OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797630686,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "Q00GEdLfHfo",
+      "source_platform": "youtube"
+    },
     "capcom_wow_did_you_guys_see_this_jkb_streams_2026-02-02_214705": {
       "title": "CAPCOM WOW! DID YOU GUYS SEE THIS? | JKB Streams",
       "start_ts": 1770068825,
@@ -1383,6 +1428,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "PXRv5de_qmk",
+      "source_platform": "youtube"
+    },
+    "conspriacy_theory_night_jkb_streams_2026-11-14_215806": {
+      "title": "CONSPRIACY THEORY NIGHT! | JKB Streams",
+      "start_ts": 1794693486,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "SBKAeIhp8Ck",
       "source_platform": "youtube"
     },
     "cooking_stream_handheld_treats_jkb_streams_2024-04-07_175435": {
@@ -1533,6 +1588,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "W9gDByjVtfQ",
+      "source_platform": "youtube"
+    },
+    "ea_shuts_down_bioware_cancels_mass_effect_jkb_streams_2026-10-21_201452": {
+      "title": "EA SHUTS DOWN BIOWARE & CANCELS MASS EFFECT! \ud83d\udc80\ud83d\udc7b\ud83c\udf83 | JKB Streams",
+      "start_ts": 1792613692,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "YRz0QE5G0_0",
       "source_platform": "youtube"
     },
     "elden_ring_12_hour_marathon_jkb_streams_2024-07-20_144627": {
@@ -1795,6 +1860,16 @@
       "source_vod_id": "3OGDS77Qrn4",
       "source_platform": "youtube"
     },
+    "game_of_the_year_2026_gta_6_vs_zelda_vs_resident_evil_9_jkb_streams_2026-11-11_214403": {
+      "title": "GAME OF THE YEAR 2026?! GTA 6 vs ZELDA vs RESIDENT EVIL 9! | JKB Streams",
+      "start_ts": 1794433443,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "0P7RxaFCaFw",
+      "source_platform": "youtube"
+    },
     "gamescom_2024_reaction_jkb_streams_2024-08-20_165441": {
       "title": "GAMESCOM 2024 REACTION - JKB Streams",
       "start_ts": 1724172881,
@@ -1823,6 +1898,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "ZNeR7_7jofs",
+      "source_platform": "youtube"
+    },
+    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310": {
+      "title": "GEOFF KEIGHLEY WANTS MORE MONEY?! THE GAME AWARDS CONTROVERSY! \ud83d\ude33\ud83c\udfae | JKB Streams",
+      "start_ts": 1797457390,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "uZP3QWC3M1Q",
       "source_platform": "youtube"
     },
     "george_washington_looks_at_the_aurora_borealis_jkb_streams_2024-05-11_025706": {
@@ -1855,6 +1940,16 @@
       "source_vod_id": "jHmwfqX_eEE",
       "source_platform": "youtube"
     },
+    "gta_6_is_only_30_fps_is_this_a_dealbreaker_jkb_streams_2026-11-10_214836": {
+      "title": "GTA 6 IS ONLY 30 FPS \ud83d\udc80 IS THIS A DEALBREAKER? | JKB Streams",
+      "start_ts": 1794347316,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "LI3rQRU6Czg",
+      "source_platform": "youtube"
+    },
     "gta_vi_gameplay_deep_dive_jkb_streams_2026-08-28_210802": {
       "title": "GTA VI GAMEPLAY DEEP DIVE! | JKB Streams",
       "start_ts": 1787951282,
@@ -1885,6 +1980,26 @@
       "source_vod_id": "4_C-X5w1eTs",
       "source_platform": "youtube"
     },
+    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811": {
+      "title": "GTA VI IS INSANE! MORE GAMEPLAY! \ud83d\ude31 | JKB Streams",
+      "start_ts": 1795124291,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "QeGBNwoNbXE",
+      "source_platform": "youtube"
+    },
+    "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940": {
+      "title": "GTA VI: IS THIS ALREADY A 10/10 GAME?! \ud83e\udd2f | JKB Streams",
+      "start_ts": 1795039180,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "h0TUg4cx9UM",
+      "source_platform": "youtube"
+    },
     "gta_vi_leaks_just_cost_take_two_28_billion_what_happens_now_jkb_streams_2026-08-20_205307": {
       "title": "GTA VI LEAKS JUST COST TAKE-TWO $2.8 BILLION! WHAT HAPPENS NOW? | JKB Streams",
       "start_ts": 1787259187,
@@ -1903,6 +2018,26 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "X2PkQFGkZj0",
+      "source_platform": "youtube"
+    },
+    "happy_halloween_jkb_streams_2026-10-31_210755": {
+      "title": "HAPPY HALLOWEEN \ud83d\udc7b| JKB Streams",
+      "start_ts": 1793480875,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "SvxhzF5O0lE",
+      "source_platform": "youtube"
+    },
+    "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122": {
+      "title": "\ud83e\udd83 HAPPY THANKSGIVING! CELEBRATING WITH YOU! \ud83c\udf57 | JKB Streams",
+      "start_ts": 1795728682,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "SDXGl4BqM10",
       "source_platform": "youtube"
     },
     "happyconsolegamer_live_jkb_streams_2024-10-04_185528": {
@@ -1975,6 +2110,16 @@
       "source_vod_id": "UklHscj_IdM",
       "source_platform": "youtube"
     },
+    "hiking_jkb_streams_2026-09-26_204411": {
+      "title": "Hiking \u2026.| JKB Streams",
+      "start_ts": 1790455451,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "I-87SozgfRo",
+      "source_platform": "youtube"
+    },
     "hiking_with_blacksheep_doug_jkb_streams_2026-05-02_192120": {
       "title": "HIKING WITH BLACKSHEEP & DOUG | JKB Streams",
       "start_ts": 1777749680,
@@ -2003,6 +2148,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "5tmcBaKH5hU",
+      "source_platform": "youtube"
+    },
+    "homemade_meatballs_jkb_cooking_2026-12-05_203942": {
+      "title": "HOMEMADE MEATBALLS! | JKB Cooking",
+      "start_ts": 1796503182,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "N6PFRcmQu8E",
       "source_platform": "youtube"
     },
     "horror_night_1_jkb_streams_2024-03-14_211912": {
@@ -2235,6 +2390,16 @@
       "source_vod_id": "TLs0haS4Yww",
       "source_platform": "youtube"
     },
+    "im_running_for_president_of_the_usa_in_2028_jkb_streams_2026-11-04_214137": {
+      "title": "I'M RUNNING FOR PRESIDENT OF THE USA IN 2028 | JKB Streams",
+      "start_ts": 1793828497,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "8KZvhZSbfB4",
+      "source_platform": "youtube"
+    },
     "im_selling_my_movie_video_game_collection_heres_why_jkb_2024-05-02_194205": {
       "title": "I\u2019m Selling My Movie & Video Game Collection. Here\u2019s Why! | JKB",
       "start_ts": 1714678925,
@@ -2405,6 +2570,16 @@
       "source_vod_id": "mspDYWytZ6M",
       "source_platform": "youtube"
     },
+    "is_ai_jailbreaking_killing_gaming_jkb_streams_2026-10-20_200400": {
+      "title": "IS AI & JAILBREAKING KILLING GAMING?! \ud83d\udc80\ud83c\udfae\ud83d\udd25\ud83d\udc7b\ud83c\udf83 | JKB Streams",
+      "start_ts": 1792526640,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "FXaMZpxJnwY",
+      "source_platform": "youtube"
+    },
     "is_black_myth_wukong_good_lets_find_out_jkb_streams_2024-08-20_213837": {
       "title": "IS BLACK MYTH: WUKONG GOOD? LET'S FIND OUT! - JKB Streams",
       "start_ts": 1724189917,
@@ -2465,6 +2640,16 @@
       "source_vod_id": "BvPzWfVzOog",
       "source_platform": "youtube"
     },
+    "is_gta_vi_the_best_game_ever_made_jkb_streams_2026-11-25_215209": {
+      "title": "IS GTA VI THE BEST GAME EVER MADE?! \ud83e\udd2f\ud83d\udd25 | JKB Streams",
+      "start_ts": 1795643529,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "yWhJafDXkRA",
+      "source_platform": "youtube"
+    },
     "is_my_new_computer_hacked_jkb_streams_2024-11-10_231413": {
       "title": "IS MY NEW COMPUTER HACKED? - JKB Streams",
       "start_ts": 1731280453,
@@ -2473,6 +2658,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "R2OURjulZUo",
+      "source_platform": "youtube"
+    },
+    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937": {
+      "title": "IS NINTENDO BACKTRACKING ON PHYSICAL GAMES?! \ud83d\udea8\ud83d\udea8 | JKB Streams",
+      "start_ts": 1796246977,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OPOsj64hRPM",
       "source_platform": "youtube"
     },
     "is_the_gaming_industry_dying_jkb_streams_2024-05-08_214027": {
@@ -2493,6 +2688,26 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "hxYyLpahhco",
+      "source_platform": "youtube"
+    },
+    "is_the_legend_of_zelda_the_greatest_game_series_of_all_time_jkb_streams_2026-11-07_211004": {
+      "title": "IS THE LEGEND OF ZELDA THE GREATEST GAME SERIES OF ALL TIME?! \ud83d\udde1\ufe0f\ud83d\udd25 | JKB Streams",
+      "start_ts": 1794085804,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "Tr2H4XPoACM",
+      "source_platform": "youtube"
+    },
+    "is_the_new_castlevania_worth_the_hype_jkb_streams_2026-10-16_204733": {
+      "title": "\ud83e\udd87 IS THE NEW CASTLEVANIA WORTH THE HYPE?! \ud83d\udd25 \ud83d\udc7b\ud83c\udf83| JKB Streams",
+      "start_ts": 1792183653,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "pX5i-7FHQm8",
       "source_platform": "youtube"
     },
     "is_this_a_good_idea_jkb_streams_2026-04-28_200449": {
@@ -2575,6 +2790,16 @@
       "source_vod_id": "mWDJ9HYBykw",
       "source_platform": "youtube"
     },
+    "its_halloween_season_jkb_streams_2026-10-01_205654": {
+      "title": "\ud83c\udf83 IT\u2019S HALLOWEEN SEASON! \ud83d\udc7b | JKB Streams",
+      "start_ts": 1790888214,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OnyMPANAsX0",
+      "source_platform": "youtube"
+    },
     "its_mario_kart_night_jkb_streams_2026-03-11_205951": {
       "title": "IT'S MARIO KART NIGHT! | JKB Streams",
       "start_ts": 1773262791,
@@ -2615,6 +2840,16 @@
       "source_vod_id": "HHCbY3tiG2A",
       "source_platform": "youtube"
     },
+    "jkb_crashout_halloween_edition_jkb_streams_2026-10-29_204636": {
+      "title": "JKB CRASHOUT HALLOWEEN EDITION \ud83d\udc7b\ud83c\udf83 | JKB Streams",
+      "start_ts": 1793306796,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "GOJxGk0M66k",
+      "source_platform": "youtube"
+    },
     "jkb_exposed_sunday_jkb_streams_2026-01-18_214343": {
       "title": "JKB EXPOSED SUNDAY! | JKB Streams",
       "start_ts": 1768772623,
@@ -2623,6 +2858,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "g4h91K4r0dI",
+      "source_platform": "youtube"
+    },
+    "jkb_has_returned_halloween_countdown_jkb_streams_2026-10-28_192651": {
+      "title": "JKB HAS RETURNED! HALLOWEEN COUNTDOWN! \ud83d\udc7b\ud83c\udf83 | JKB Streams",
+      "start_ts": 1793215611,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "PVE3Nz2GzEI",
       "source_platform": "youtube"
     },
     "jkb_returns_to_full_time_streaming_jkb_streams_2024-05-22_164531": {
@@ -2875,6 +3120,26 @@
       "source_vod_id": "lMH4YShOptc",
       "source_platform": "youtube"
     },
+    "lets_go_hiking_jkb_streams_2026-09-26_192252": {
+      "title": "LET\u2019S GO HIKING! | JKB Streams",
+      "start_ts": 1790450572,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "aUeIOpHWl3s",
+      "source_platform": "youtube"
+    },
+    "lets_go_hiking_part_2_jkb_streams_2026-09-26_194440": {
+      "title": "LET\u2019S GO HIKING PART 2 | JKB Streams",
+      "start_ts": 1790451880,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "0bjBGayco2k",
+      "source_platform": "youtube"
+    },
     "lets_go_on_a_relaxing_hike_jkb_streams_2024-09-18_185356": {
       "title": "Let\u2019s Go On A Relaxing Hike | JKB Streams",
       "start_ts": 1726685636,
@@ -2903,6 +3168,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "tC--7BzMhQE",
+      "source_platform": "youtube"
+    },
+    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657": {
+      "title": "LET'S MAKE A LASAGNA! | Cooking With JKB",
+      "start_ts": 1795897017,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "OTQ4OZI7wQk",
       "source_platform": "youtube"
     },
     "lets_open_a_25_year_old_gamecube_jkb_streams_2026-07-30_205206": {
@@ -2983,6 +3258,26 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "fnwM2eD7mAY",
+      "source_platform": "youtube"
+    },
+    "live_from_the_hinsdale_house_2026-10-04_002153": {
+      "title": "LIVE FROM THE HINSDALE HOUSE",
+      "start_ts": 1791073313,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "gdsxP4sOcMI",
+      "source_platform": "youtube"
+    },
+    "live_paranormal_investigation_jkb_x_boo_baddies_2026-10-30_211132": {
+      "title": "LIVE PARANORMAL INVESTIGATION \ud83d\udc7bJKB X BOO BADDIES",
+      "start_ts": 1793394692,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "UXdRS9VW4BI",
       "source_platform": "youtube"
     },
     "live_until_my_internet_dies_friday_jkb_streams_2025-02-07_220145": {
@@ -3755,6 +4050,16 @@
       "source_vod_id": "TmZQcCqUACI",
       "source_platform": "youtube"
     },
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423": {
+      "title": "NINTENDO'S ZELDA MOVIE TRAILER HAS ARRIVED! WHAT DO WE THINK?! | JKB Streams",
+      "start_ts": 1797976463,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "fPFWdf_tnjQ",
+      "source_platform": "youtube"
+    },
     "no_more_hot_sauce_jkb_streams_2026-03-01_215002": {
       "title": "NO MORE HOT SAUCE! | JKB Streams",
       "start_ts": 1772401802,
@@ -3953,6 +4258,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "3sd_HsDiSOw",
+      "source_platform": "youtube"
+    },
+    "off_the_rails_jkb_streams_2026-12-17_214057": {
+      "title": "OFF THE RAILS! | JKB Streams",
+      "start_ts": 1797543657,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "I-Nj99r-dcI",
       "source_platform": "youtube"
     },
     "off_the_rails_nintendo_edition_jkb_streams_2025-07-10_205646": {
@@ -4325,6 +4640,16 @@
       "source_vod_id": "YqqPkKTmZVQ",
       "source_platform": "youtube"
     },
+    "returning_to_hyrule_ocarina_of_time_gameplay_live_jkb_streams_2026-11-06_175945": {
+      "title": "\ud83d\udd25 RETURNING TO HYRULE! | OCARINA OF TIME GAMEPLAY LIVE! | JKB Streams",
+      "start_ts": 1793987985,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "xFqfKhDAhpg",
+      "source_platform": "youtube"
+    },
     "reviewtechusa_vs_8_bit_eric_my_statement_jkb_streams_2025-08-31_204449": {
       "title": "REVIEWTECHUSA VS 8-BIT ERIC - MY STATEMENT | JKB Streams",
       "start_ts": 1756673089,
@@ -4615,6 +4940,26 @@
       "source_vod_id": "pK3XBEBjT0A",
       "source_platform": "youtube"
     },
+    "spooky_hike_jkb_streams_2026-09-29_171039": {
+      "title": "SPOOKY HIKE! | JKB Streams",
+      "start_ts": 1790701839,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "riSc5oagTSA",
+      "source_platform": "youtube"
+    },
+    "spooky_hike_part_2_jkb_streams_2026-09-29_175245": {
+      "title": "SPOOKY HIKE PART 2 | JKB Streams",
+      "start_ts": 1790704365,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "wtB4IE3mbdc",
+      "source_platform": "youtube"
+    },
     "spooky_low_support_saturday_jkb_streams_2024-07-13_215519": {
       "title": "Spooky Low Support Saturday - JKB Streams",
       "start_ts": 1720907719,
@@ -4623,6 +4968,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "2JD0xT5NGgA",
+      "source_platform": "youtube"
+    },
+    "spooky_video_games_that_will_haunt_you_horror_games_retro_scares_jkb_streams_2026-10-09_204725": {
+      "title": "\ud83c\udf83 SPOOKY VIDEO GAMES THAT WILL HAUNT YOU! \ud83d\udc7b HORROR GAMES, RETRO SCARES \ud83d\udc80  | JKB Streams",
+      "start_ts": 1791578845,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "An_01UAZQ5k",
       "source_platform": "youtube"
     },
     "starfox_is_back_is_it_good_jkb_gaming_nintendo_switch2_2026-06-27_183534": {
@@ -4673,6 +5028,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "S_S1B2cXPVA",
+      "source_platform": "youtube"
+    },
+    "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958": {
+      "title": "STEAM IS RUNNING ON PS5! \ud83e\udd2f | JKB Streams",
+      "start_ts": 1797717598,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "o9elcurd5DI",
       "source_platform": "youtube"
     },
     "stormy_sunday_hike_we_visit_the_beach_jkb_streams_2024-09-29_193256": {
@@ -4955,6 +5320,16 @@
       "source_vod_id": "Lps3Tyvjjt4",
       "source_platform": "youtube"
     },
+    "switch_2_jailbroken_nintendo_ninjas_are_coming_jkb_streams_2026-10-22_205634": {
+      "title": "SWITCH 2! JAILBROKEN? NINTENDO NINJA'S ARE COMING! \ud83d\udc7b\ud83c\udf83 | JKB Streams",
+      "start_ts": 1792702594,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "DlucVyCNmY8",
+      "source_platform": "youtube"
+    },
     "taco_challenge_night_more_retro_games_jkb_streams_2026-07-29_204328": {
       "title": "TACO CHALLENGE NIGHT + MORE RETRO GAMES! | JKB Streams",
       "start_ts": 1785357808,
@@ -5165,6 +5540,16 @@
       "source_vod_id": "fw-9AomrykQ",
       "source_platform": "youtube"
     },
+    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914": {
+      "title": "THE GAME AWARDS 2026 LIVE REACTION | JKB Streams",
+      "start_ts": 1796939354,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "7Q9LIid06n0",
+      "source_platform": "youtube"
+    },
     "the_game_awards_controversy_2024_goty_nominees_jkb_streams_2024-11-18_215404": {
       "title": "THE GAME AWARDS CONTROVERSY & 2024 GOTY NOMINEES  - JKB Streams",
       "start_ts": 1731966844,
@@ -5185,6 +5570,16 @@
       "source_vod_id": "t3rtzybqqaw",
       "source_platform": "youtube"
     },
+    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358": {
+      "title": "THE GAME AWARDS FAILED US ALL | JKB Streams",
+      "start_ts": 1797112438,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "rfVpyDbkQz0",
+      "source_platform": "youtube"
+    },
     "the_great_mystery_in_the_woods_jkb_hikes_2026-03-10_190254": {
       "title": "THE GREAT MYSTERY IN THE WOODS | JKB HIKES",
       "start_ts": 1773169374,
@@ -5193,6 +5588,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "gTOweiFTMtM",
+      "source_platform": "youtube"
+    },
+    "the_gta_vi_leak_drama_just_took_another_turn_jkb_streams_2026-10-14_204948": {
+      "title": "THE GTA VI LEAK DRAMA JUST TOOK ANOTHER TURN! \ud83d\udc7b\ud83c\udf83| JKB Streams",
+      "start_ts": 1792010988,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "6SRf1WaJ1sM",
       "source_platform": "youtube"
     },
     "the_handheld_console_wars_jkb_streams_2024-12-06_224958": {
@@ -5213,6 +5618,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "cpVbjQb-f10",
+      "source_platform": "youtube"
+    },
+    "the_hinsdale_house_aftermath_jkb_streams_2026-10-07_203308": {
+      "title": "THE HINSDALE HOUSE AFTERMATH! \ud83d\udc7b\ud83c\udf83  | JKB Streams",
+      "start_ts": 1791405188,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "lDbqHH4eEU4",
       "source_platform": "youtube"
     },
     "the_hottest_hot_sauce_in_canada_jkb_streams_2026-02-28_213746": {
@@ -5455,6 +5870,16 @@
       "source_vod_id": "LC5jWD1ZatM",
       "source_platform": "youtube"
     },
+    "the_state_of_gaming_in_2026_jkb_streams_2026-10-08_204618": {
+      "title": "THE STATE OF GAMING IN 2026! \ud83d\udc7b\ud83c\udf83  | JKB Streams",
+      "start_ts": 1791492378,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "j1X9XAFqFZI",
+      "source_platform": "youtube"
+    },
     "the_super_easter_super_show_jkb_streams_2024-03-31_174924": {
       "title": "The Super Easter Super Show  - JKB Streams",
       "start_ts": 1711907364,
@@ -5493,6 +5918,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "TW3paoNZQYk",
+      "source_platform": "youtube"
+    },
+    "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034": {
+      "title": "\u2708\ufe0f THE USA JUST GROUNDED ALL FLIGHTS?! | MARIO KART WORLD! | JKB Streams",
+      "start_ts": 1794606634,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "6pUpncKRFbM",
       "source_platform": "youtube"
     },
     "the_worst_console_generation_ever_jkb_streams_2025-01-18_220356": {
@@ -5593,6 +6028,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "rYWXQVBrinc",
+      "source_platform": "youtube"
+    },
+    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248": {
+      "title": "TIME TO EXPAND OUR HORIZONS! \ud83c\udfae\ud83d\udd25 | JKB Streams",
+      "start_ts": 1797372168,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "m9jv3_KPRM8",
       "source_platform": "youtube"
     },
     "tonight_was_wild_jkb_streams_2024-10-25_214342": {
@@ -5815,6 +6260,16 @@
       "source_vod_id": "OEnMu6w7FjM",
       "source_platform": "youtube"
     },
+    "what_video_games_are_you_thankful_for_horror_games_retro_scares_jkb_streams_2026-10-10_205930": {
+      "title": "WHAT VIDEO GAMES ARE YOU THANKFUL FOR? \ud83d\udc7b\ud83c\udf83 HORROR GAMES, RETRO SCARES \ud83d\udc80  | JKB Streams",
+      "start_ts": 1791665970,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "TiMN8UxNp44",
+      "source_platform": "youtube"
+    },
     "whats_really_going_on_with_jkb_jkb_streams_2025-03-13_212602": {
       "title": "What's Really Going On With JKB? | JKB Streams",
       "start_ts": 1741901162,
@@ -5985,6 +6440,16 @@
       "source_vod_id": "-HMFrmRWh0g",
       "source_platform": "youtube"
     },
+    "xbox_is_falling_apart_halo_going_to_activision_jkb_streams_2026-09-23_205601": {
+      "title": "XBOX IS FALLING APART?! HALO GOING TO ACTIVISION! | JKB Streams",
+      "start_ts": 1790196961,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "h8-2quCZuVw",
+      "source_platform": "youtube"
+    },
     "xbox_partner_preview_live_reaction_jkb_streams_2024-10-17_161828": {
       "title": "Xbox Partner Preview Live Reaction - JKB Streams",
       "start_ts": 1729181908,
@@ -6064,416 +6529,6 @@
       "segments": null,
       "source_vod_id": "liu72EYSc_0",
       "source_platform": "youtube"
-    },
-    "xbox_is_falling_apart_halo_going_to_activision_jkb_streams_2026-09-23_205601": {
-      "title": "XBOX IS FALLING APART?! HALO GOING TO ACTIVISION! | JKB Streams",
-      "start_ts": 1790196961,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "h8-2quCZuVw",
-      "source_platform": "youtube"
-    },
-    "400_for_gta_vi_merch_and_no_game_jkb_streams_gtavi_2026-09-24_191832": {
-      "title": "$400 FOR GTA VI MERCH?! AND NO GAME! \ud83d\udc80 | JKB Streams #GTAVI",
-      "start_ts": 1790277512,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "di8d0KS1fmU",
-      "source_platform": "youtube"
-    },
-    "lets_go_hiking_jkb_streams_2026-09-26_192252": {
-      "title": "LET\u2019S GO HIKING! | JKB Streams",
-      "start_ts": 1790450572,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "aUeIOpHWl3s",
-      "source_platform": "youtube"
-    },
-    "hiking_jkb_streams_2026-09-26_204411": {
-      "title": "Hiking \u2026.| JKB Streams",
-      "start_ts": 1790455451,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "I-87SozgfRo",
-      "source_platform": "youtube"
-    },
-    "spooky_hike_jkb_streams_2026-09-29_171039": {
-      "title": "SPOOKY HIKE! | JKB Streams",
-      "start_ts": 1790701839,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "riSc5oagTSA",
-      "source_platform": "youtube"
-    },
-    "3_hour_marathon_jkb_streams_2026-09-30_201938": {
-      "title": "3 HOUR MARATHON! \ud83d\udc80 | JKB Streams",
-      "start_ts": 1790799578,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "JSeWjchNwyM",
-      "source_platform": "youtube"
-    },
-    "its_halloween_season_jkb_streams_2026-10-01_205654": {
-      "title": "\ud83c\udf83 IT\u2019S HALLOWEEN SEASON! \ud83d\udc7b | JKB Streams",
-      "start_ts": 1790888214,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "OnyMPANAsX0",
-      "source_platform": "youtube"
-    },
-    "live_from_the_hinsdale_house_2026-10-04_002153": {
-      "title": "LIVE FROM THE HINSDALE HOUSE",
-      "start_ts": 1791073313,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "gdsxP4sOcMI",
-      "source_platform": "youtube"
-    },
-    "the_hinsdale_house_aftermath_jkb_streams_2026-10-07_203308": {
-      "title": "THE HINSDALE HOUSE AFTERMATH! \ud83d\udc7b\ud83c\udf83  | JKB Streams",
-      "start_ts": 1791405188,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "lDbqHH4eEU4",
-      "source_platform": "youtube"
-    },
-    "the_state_of_gaming_in_2026_jkb_streams_2026-10-08_204618": {
-      "title": "THE STATE OF GAMING IN 2026! \ud83d\udc7b\ud83c\udf83  | JKB Streams",
-      "start_ts": 1791492378,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "j1X9XAFqFZI",
-      "source_platform": "youtube"
-    },
-    "spooky_video_games_that_will_haunt_you_horror_games_retro_scares_jkb_streams_2026-10-09_204725": {
-      "title": "\ud83c\udf83 SPOOKY VIDEO GAMES THAT WILL HAUNT YOU! \ud83d\udc7b HORROR GAMES, RETRO SCARES \ud83d\udc80  | JKB Streams",
-      "start_ts": 1791578845,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "An_01UAZQ5k",
-      "source_platform": "youtube"
-    },
-    "what_video_games_are_you_thankful_for_horror_games_retro_scares_jkb_streams_2026-10-10_205930": {
-      "title": "WHAT VIDEO GAMES ARE YOU THANKFUL FOR? \ud83d\udc7b\ud83c\udf83 HORROR GAMES, RETRO SCARES \ud83d\udc80  | JKB Streams",
-      "start_ts": 1791665970,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "TiMN8UxNp44",
-      "source_platform": "youtube"
-    },
-    "ai_is_about_to_end_playstation_xbox_and_nintendo_jkb_streams_2026-10-13_204058": {
-      "title": "A.I. IS ABOUT TO END PLAYSTATION, XBOX AND NINTENDO\ud83d\udc7b\ud83c\udf83| JKB Streams",
-      "start_ts": 1791924058,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "3X50_n4pDZA",
-      "source_platform": "youtube"
-    },
-    "the_gta_vi_leak_drama_just_took_another_turn_jkb_streams_2026-10-14_204948": {
-      "title": "THE GTA VI LEAK DRAMA JUST TOOK ANOTHER TURN! \ud83d\udc7b\ud83c\udf83| JKB Streams",
-      "start_ts": 1792010988,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "6SRf1WaJ1sM",
-      "source_platform": "youtube"
-    },
-    "is_the_new_castlevania_worth_the_hype_jkb_streams_2026-10-16_204733": {
-      "title": "\ud83e\udd87 IS THE NEW CASTLEVANIA WORTH THE HYPE?! \ud83d\udd25 \ud83d\udc7b\ud83c\udf83| JKB Streams",
-      "start_ts": 1792183653,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "pX5i-7FHQm8",
-      "source_platform": "youtube"
-    },
-    "is_ai_jailbreaking_killing_gaming_jkb_streams_2026-10-20_200400": {
-      "title": "IS AI & JAILBREAKING KILLING GAMING?! \ud83d\udc80\ud83c\udfae\ud83d\udd25\ud83d\udc7b\ud83c\udf83 | JKB Streams",
-      "start_ts": 1792526640,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "FXaMZpxJnwY",
-      "source_platform": "youtube"
-    },
-    "ea_shuts_down_bioware_cancels_mass_effect_jkb_streams_2026-10-21_201452": {
-      "title": "EA SHUTS DOWN BIOWARE & CANCELS MASS EFFECT! \ud83d\udc80\ud83d\udc7b\ud83c\udf83 | JKB Streams",
-      "start_ts": 1792613692,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "YRz0QE5G0_0",
-      "source_platform": "youtube"
-    },
-    "switch_2_jailbroken_nintendo_ninjas_are_coming_jkb_streams_2026-10-22_205634": {
-      "title": "SWITCH 2! JAILBROKEN? NINTENDO NINJA'S ARE COMING! \ud83d\udc7b\ud83c\udf83 | JKB Streams",
-      "start_ts": 1792702594,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "DlucVyCNmY8",
-      "source_platform": "youtube"
-    },
-    "jkb_has_returned_halloween_countdown_jkb_streams_2026-10-28_192651": {
-      "title": "JKB HAS RETURNED! HALLOWEEN COUNTDOWN! \ud83d\udc7b\ud83c\udf83 | JKB Streams",
-      "start_ts": 1793215611,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "PVE3Nz2GzEI",
-      "source_platform": "youtube"
-    },
-    "jkb_crashout_halloween_edition_jkb_streams_2026-10-29_204636": {
-      "title": "JKB CRASHOUT HALLOWEEN EDITION \ud83d\udc7b\ud83c\udf83 | JKB Streams",
-      "start_ts": 1793306796,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "GOJxGk0M66k",
-      "source_platform": "youtube"
-    },
-    "live_paranormal_investigation_jkb_x_boo_baddies_2026-10-30_211132": {
-      "title": "LIVE PARANORMAL INVESTIGATION \ud83d\udc7bJKB X BOO BADDIES",
-      "start_ts": 1793394692,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "UXdRS9VW4BI",
-      "source_platform": "youtube"
-    },
-    "happy_halloween_jkb_streams_2026-10-31_210755": {
-      "title": "HAPPY HALLOWEEN \ud83d\udc7b| JKB Streams",
-      "start_ts": 1793480875,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "SvxhzF5O0lE",
-      "source_platform": "youtube"
-    },
-    "im_running_for_president_of_the_usa_in_2028_jkb_streams_2026-11-04_214137": {
-      "title": "I'M RUNNING FOR PRESIDENT OF THE USA IN 2028 | JKB Streams",
-      "start_ts": 1793828497,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "8KZvhZSbfB4",
-      "source_platform": "youtube"
-    },
-    "returning_to_hyrule_ocarina_of_time_gameplay_live_jkb_streams_2026-11-06_175945": {
-      "title": "\ud83d\udd25 RETURNING TO HYRULE! | OCARINA OF TIME GAMEPLAY LIVE! | JKB Streams",
-      "start_ts": 1793987985,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "xFqfKhDAhpg",
-      "source_platform": "youtube"
-    },
-    "is_the_legend_of_zelda_the_greatest_game_series_of_all_time_jkb_streams_2026-11-07_211004": {
-      "title": "IS THE LEGEND OF ZELDA THE GREATEST GAME SERIES OF ALL TIME?! \ud83d\udde1\ufe0f\ud83d\udd25 | JKB Streams",
-      "start_ts": 1794085804,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "Tr2H4XPoACM",
-      "source_platform": "youtube"
-    },
-    "gta_6_is_only_30_fps_is_this_a_dealbreaker_jkb_streams_2026-11-10_214836": {
-      "title": "GTA 6 IS ONLY 30 FPS \ud83d\udc80 IS THIS A DEALBREAKER? | JKB Streams",
-      "start_ts": 1794347316,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "LI3rQRU6Czg",
-      "source_platform": "youtube"
-    },
-    "game_of_the_year_2026_gta_6_vs_zelda_vs_resident_evil_9_jkb_streams_2026-11-11_214403": {
-      "title": "GAME OF THE YEAR 2026?! GTA 6 vs ZELDA vs RESIDENT EVIL 9! | JKB Streams",
-      "start_ts": 1794433443,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "0P7RxaFCaFw",
-      "source_platform": "youtube"
-    },
-    "the_usa_just_grounded_all_flights_mario_kart_world_jkb_streams_2026-11-13_215034": {
-      "title": "\u2708\ufe0f THE USA JUST GROUNDED ALL FLIGHTS?! | MARIO KART WORLD! | JKB Streams",
-      "start_ts": 1794606634,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "6pUpncKRFbM",
-      "source_platform": "youtube"
-    },
-    "conspriacy_theory_night_jkb_streams_2026-11-14_215806": {
-      "title": "CONSPRIACY THEORY NIGHT! | JKB Streams",
-      "start_ts": 1794693486,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "SBKAeIhp8Ck",
-      "source_platform": "youtube"
-    },
-    "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940": {
-      "title": "GTA VI: IS THIS ALREADY A 10/10 GAME?! \ud83e\udd2f | JKB Streams",
-      "start_ts": 1795039180,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "h0TUg4cx9UM",
-      "source_platform": "youtube"
-    },
-    "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811": {
-      "title": "GTA VI IS INSANE! MORE GAMEPLAY! \ud83d\ude31 | JKB Streams",
-      "start_ts": 1795124291,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "QeGBNwoNbXE",
-      "source_platform": "youtube"
-    },
-    "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657": {
-      "title": "LET'S MAKE A LASAGNA! | Cooking With JKB",
-      "start_ts": 1795897017,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "OTQ4OZI7wQk",
-      "source_platform": "youtube"
-    },
-    "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937": {
-      "title": "IS NINTENDO BACKTRACKING ON PHYSICAL GAMES?! \ud83d\udea8\ud83d\udea8 | JKB Streams",
-      "start_ts": 1796246977,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "OPOsj64hRPM",
-      "source_platform": "youtube"
-    },
-    "homemade_meatballs_jkb_cooking_2026-12-05_203942": {
-      "title": "HOMEMADE MEATBALLS! | JKB Cooking",
-      "start_ts": 1796503182,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "N6PFRcmQu8E",
-      "source_platform": "youtube"
-    },
-    "the_game_awards_2026_live_reaction_jkb_streams_2026-12-10_214914": {
-      "title": "THE GAME AWARDS 2026 LIVE REACTION | JKB Streams",
-      "start_ts": 1796939354,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "7Q9LIid06n0",
-      "source_platform": "youtube"
-    },
-    "the_game_awards_failed_us_all_jkb_streams_2026-12-12_215358": {
-      "title": "THE GAME AWARDS FAILED US ALL | JKB Streams",
-      "start_ts": 1797112438,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "rfVpyDbkQz0",
-      "source_platform": "youtube"
-    },
-    "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248": {
-      "title": "TIME TO EXPAND OUR HORIZONS! \ud83c\udfae\ud83d\udd25 | JKB Streams",
-      "start_ts": 1797372168,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "m9jv3_KPRM8",
-      "source_platform": "youtube"
-    },
-    "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310": {
-      "title": "GEOFF KEIGHLEY WANTS MORE MONEY?! THE GAME AWARDS CONTROVERSY! \ud83d\ude33\ud83c\udfae | JKB Streams",
-      "start_ts": 1797457390,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "uZP3QWC3M1Q",
-      "source_platform": "youtube"
-    },
-    "off_the_rails_jkb_streams_2026-12-17_214057": {
-      "title": "OFF THE RAILS! | JKB Streams",
-      "start_ts": 1797543657,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "I-Nj99r-dcI",
-      "source_platform": "youtube"
-    },
-    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126": {
-      "title": "CAPCOM APOLOGIZES! OFF THE RAILS! | JKB Streams",
-      "start_ts": 1797630686,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "Q00GEdLfHfo",
-      "source_platform": "youtube"
-    },
-    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423": {
-      "title": "NINTENDO'S ZELDA MOVIE TRAILER HAS ARRIVED! WHAT DO WE THINK?! | JKB Streams",
-      "start_ts": 1797976463,
-      "youtube_archive_id": null,
-      "archive_org_id": null,
-      "archive_start_ts": null,
-      "segments": null,
-      "source_vod_id": "fPFWdf_tnjQ",
-      "source_platform": "youtube"
     }
   },
   "messages": [
@@ -6531,6 +6586,323 @@
       "message": "Zerotwo: \u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3002\u3070\u30a2\u30a2\u306a\u30a2\u306a\u30a2\u3002\u3070\u30a2\u30a2\u30a2\u306a\u30a2\u306a\u30a2\u3002\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u30a2\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3070\u306a\u306a\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30fc\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3002\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30fc\u3092\u30c3\u3093\u3093\u30c3\u3093\u30fc\u30c3\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u30c3\u3093",
       "commands": [
         "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797728384,
+      "username": "@devinlyda",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Trump: Grimmace has the yip. I don\u2019t have the yip",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797725659,
+      "username": "@AndrewMorales928",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Bob: (door_knock) Jay I'm at the door (fart)",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "door_knock",
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797725322,
+      "username": "@gina9i",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Beauty: hes so big when he turns it take 24hrs",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797725194,
+      "username": "@gina9i",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Beauty: But when vapist turns around its a new Day",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797724797,
+      "username": "@DrummerCream",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Pooh: GTA already runs better over 60FPS it's wild",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797724262,
+      "username": "@RyuDaBurninator",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Bob: That cheese is made from milk freshly squeezed from Vapist's breasts",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797723601,
+      "username": "@Ratboi",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Kratos: 2 men 1 camera 4 tipples 8 slices lets go",
+      "commands": [
+        "kratos"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797723470,
+      "username": "@Ratboi",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Gobble: that pizza looks like my kind of pizza",
+      "commands": [
+        "gobble"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797723368,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "bob: Tell them to stop being Horny (fart)",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797723075,
+      "username": "@Ratboi",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Biden: hire an editor, install key loggers, hide the drop box files, take off your shirt, eat a mailbox burrito, eat shrimp and trout, lets go",
+      "commands": [
+        "biden"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797722782,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "xijinping: Check Discord, watch from 10:31 onwards",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797722434,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "zerotwo: Amazon Prime :banana: quality :banana::banana::banana::banana::banana::banana::banana::pile_of_poo:\u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797722106,
+      "username": "@DrummerCream",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Pooh: I will dig deep in my ass hole to top that.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797721730,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "If he has a 6.7, then guys are bros 4 life (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797721309,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "simp: wud u hire a black man 2 pump u wit his BBC?",
+      "commands": [
+        "simp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797721088,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Bob: In truth, I fired him cuz his cawk is bigger",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797720506,
+      "username": "@Ones2Cents",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Bob: I Hired an editor, but then I got High.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797720334,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "xijinping: Listen, update your calls every fkn day",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797720294,
+      "username": "@Mysterr_E",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Bob: Listen, I had to fire my new editor after one day because he couldn't read my mind about what I wanted. I'm never going to hire a friend to edit my videos again. Jay scarred me for life. Let's go",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797720190,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "xijinping: Listen, mod your logs out of your ass",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797720075,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "xijinping: Listen, Steam clean your PS5 ass (fart)",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797719914,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "dsp: i need that money i really need that noney",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797719242,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Warmy: Welcome cheese wedge. Glorious: 1s stay gay",
+      "commands": [
+        "warmy",
+        "glorious"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797718410,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Witch: Off the rails j. Bob: Eric is gay eeeeeeeee",
+      "commands": [
+        "witch",
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797718322,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "These are the top 10 most disturbing superchats, number 10: Pooh: :banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797718164,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "trump: those reports are lies it's fake news",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797718051,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "Pooh: 20 months of gifted memberships",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797718011,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+      "message": "nightbreaker needs to banned so we can havea full stream todayalso i'm on time for the stream for once in like 6 mioths now dsp: don't be poor in chat",
+      "commands": [
+        "dsp"
       ],
       "sounds": []
     },
@@ -7928,6 +8300,241 @@
       "platform": "youtube",
       "stream_id": "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
       "message": "pooh: Oh CHRISTOPHER make me some Lasagna and put it in ALL my HOLES. Then put me in the oven and roast me like a DELICIOUS bear FEAST. EeEeEeEeEeEe.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795738990,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "asmr: Christmas Pussy Time? (i_see_you)",
+      "commands": [
+        "asmr"
+      ],
+      "sounds": [
+        "i_see_you"
+      ]
+    },
+    {
+      "ts": 1795737277,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "pooh: Oh Christopher lets fuck carlos the chicken but dress him up in a turkey costume to celebrate the holiday then lets snort coke and play GTA6",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795737081,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "beauty: babe. my pussie's open like a church hore",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795736818,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "dsp: I need the devil inside me to give me money",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795736423,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "bob: O Satana, benedic nos in hac gloriosa Gratiarum Actione, gratias age et daemones me dormientem spectare sinas, amen.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795736037,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Glorious: Yo ones stay g a. Bob: oh yes boy aaaaaa",
+      "commands": [
+        "glorious",
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795735872,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Pooh::banana::snake::ice_cream::rooster::banana::snake::ice_cream::rooster::banana::snake::ice_cream::rooster::banana::snake:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795734991,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Bob: Oh yes baby more I like it when you eeee aaaa",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795732991,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "bob: Oh god Jay I need to fill my holes with turkey and stuffing. Oh god yes. Oh Fuck. AAAAAAAAAAAAAHHHHHHHHH.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795732917,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Bob: oh yes j oh yes o god j o god absolutelyyyyyy",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795732601,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "pooh: Oh Christopher lets fuck the Thanksgiving turkey and let everyone have our holiday suprise filled to the brim. Delicious succulent meat. Lol.",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795732430,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Warmy: Happy Thanksgiving stuff up all of yor hols",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795731670,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Trump: Happy Thanksgiving to all. Miley Cyrus will be my next press secretary. Ones stay gay with cream. Bob: The pugs going nuts Jay i need an editor",
+      "commands": [
+        "trump",
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795731616,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "morgan: reminder no drinking and donating",
+      "commands": [
+        "morgan"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795730642,
+      "username": "@DrummerCream",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Pooh: fuck the lasagna afterwards on stream",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795730142,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "zerotwo: \u30a2\u30c3\u30b9\u3000\u30a2\u30c3\u30b9\u3000\u30a2\u30c3\u30b9\u3000\u30d0\u30c3\u30c8\u3000\u30d0\u30c3\u30c8\u3000\u30d0\u30c3\u30c8\u3001\u3000\u30a2\u30c3\u30b9\u3000\u30d0\u30c3\u30c8\u3000\u30a2\u30c3\u30b9\u3000\u30d0\u30c3\u30c8:pile_of_poo:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795729974,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Bob: I\u2019m British so I don\u2019t celebrate thanksgiving. Shove a turkey up Ronald Reagan\u2019s tight ass.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795729856,
+      "username": "@PhilsLostDoorDashShrimp",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Bob: for the Zelda legs fund. Oh my eeeeeeeeeeeee",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795729544,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "zerotwo: \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9 \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9 \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9 \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9 \u30d0\u30c3\u30c8\u30c1\u30fc\u30af\u30b9 :peach:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795729402,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "zerotwo: \u30f4\u30a1\u30ae\u30ca\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3001\u3000\u30f4\u30a1\u30ae\u30ca\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3001\u30a2\u30c3\u30b9\u30db\u30fc\u30eb\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30f4\u30a1\u30ae\u30ca\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30d3\u30c3\u30c1\u3000\u30d3\u30c3\u30c1\u3002\u3000\u30d3\u30c3\u30c1\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3001\u30f4\u30a1\u30ae\u30ca\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30f4\u30a1\u30ae\u30ca\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30c9\u30c3\u30c8\u3000\u30a2\u30c3\u30b9\u30db\u30fc\u30eb\uff01 :banana::banana::banana::banana::banana::pile_of_poo::banana:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1795728758,
+      "username": "@DrummerCream",
+      "platform": "youtube",
+      "stream_id": "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
+      "message": "Pooh: Listen, gobble me up and fuck me oh bother.",
       "commands": [
         "pooh"
       ],

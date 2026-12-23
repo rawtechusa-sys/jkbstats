@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797992295,
+  "updated_ts": 1798005282,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -509,8 +509,10 @@
     "xbox_is_falling_apart_halo_going_to_activision_jkb_streams_2026-09-23_205601",
     "400_for_gta_vi_merch_and_no_game_jkb_streams_gtavi_2026-09-24_191832",
     "lets_go_hiking_jkb_streams_2026-09-26_192252",
+    "lets_go_hiking_part_2_jkb_streams_2026-09-26_194440",
     "hiking_jkb_streams_2026-09-26_204411",
     "spooky_hike_jkb_streams_2026-09-29_171039",
+    "spooky_hike_part_2_jkb_streams_2026-09-29_175245",
     "3_hour_marathon_jkb_streams_2026-09-30_201938",
     "its_halloween_season_jkb_streams_2026-10-01_205654",
     "live_from_the_hinsdale_house_2026-10-04_002153",
@@ -537,6 +539,8 @@
     "conspriacy_theory_night_jkb_streams_2026-11-14_215806",
     "gta_vi_is_this_already_a_1010_game_jkb_streams_2026-11-18_215940",
     "gta_vi_is_insane_more_gameplay_jkb_streams_2026-11-19_213811",
+    "is_gta_vi_the_best_game_ever_made_jkb_streams_2026-11-25_215209",
+    "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122",
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657",
     "is_nintendo_backtracking_on_physical_games_jkb_streams_2026-12-02_212937",
     "homemade_meatballs_jkb_cooking_2026-12-05_203942",
@@ -546,6 +550,7 @@
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
     "off_the_rails_jkb_streams_2026-12-17_214057",
     "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+    "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
     "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
   ],
   "streams": {
@@ -5619,6 +5624,16 @@
       "source_vod_id": "aUeIOpHWl3s",
       "source_platform": "youtube"
     },
+    "lets_go_hiking_part_2_jkb_streams_2026-09-26_194440": {
+      "title": "LET\u2019S GO HIKING PART 2 | JKB Streams",
+      "start_ts": 1790451880,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "0bjBGayco2k",
+      "source_platform": "youtube"
+    },
     "hiking_jkb_streams_2026-09-26_204411": {
       "title": "Hiking \u2026.| JKB Streams",
       "start_ts": 1790455451,
@@ -5637,6 +5652,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "riSc5oagTSA",
+      "source_platform": "youtube"
+    },
+    "spooky_hike_part_2_jkb_streams_2026-09-29_175245": {
+      "title": "SPOOKY HIKE PART 2 | JKB Streams",
+      "start_ts": 1790704365,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "wtB4IE3mbdc",
       "source_platform": "youtube"
     },
     "3_hour_marathon_jkb_streams_2026-09-30_201938": {
@@ -5899,6 +5924,26 @@
       "source_vod_id": "QeGBNwoNbXE",
       "source_platform": "youtube"
     },
+    "is_gta_vi_the_best_game_ever_made_jkb_streams_2026-11-25_215209": {
+      "title": "IS GTA VI THE BEST GAME EVER MADE?! \ud83e\udd2f\ud83d\udd25 | JKB Streams",
+      "start_ts": 1795643529,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "yWhJafDXkRA",
+      "source_platform": "youtube"
+    },
+    "happy_thanksgiving_celebrating_with_you_jkb_streams_2026-11-26_213122": {
+      "title": "\ud83e\udd83 HAPPY THANKSGIVING! CELEBRATING WITH YOU! \ud83c\udf57 | JKB Streams",
+      "start_ts": 1795728682,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "SDXGl4BqM10",
+      "source_platform": "youtube"
+    },
     "lets_make_a_lasagna_cooking_with_jkb_2026-11-28_201657": {
       "title": "LET'S MAKE A LASAGNA! | Cooking With JKB",
       "start_ts": 1795897017,
@@ -5987,6 +6032,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "Q00GEdLfHfo",
+      "source_platform": "youtube"
+    },
+    "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958": {
+      "title": "STEAM IS RUNNING ON PS5! \ud83e\udd2f | JKB Streams",
+      "start_ts": 1797717598,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "o9elcurd5DI",
       "source_platform": "youtube"
     },
     "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423": {
@@ -6769,8 +6824,8 @@
     "wildrelicproductions4879": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1795041905,
+          "status": "active",
+          "since": 1797718226.922,
           "expires_ts": null,
           "bans": 2,
           "timeouts": 0,
@@ -6778,6 +6833,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1797718226,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
+          "inferred": true
+        },
         {
           "ts": 1795041905,
           "platform": "youtube",
