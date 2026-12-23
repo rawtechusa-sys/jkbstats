@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1797639274,
+  "updated_ts": 1797992281,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -545,7 +545,8 @@
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
     "off_the_rails_jkb_streams_2026-12-17_214057",
-    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
   ],
   "commands": {
     "xijinping": 238,
@@ -571,14 +572,14 @@
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 419,
-    "bob": 1398,
+    "bob": 1401,
     "jkb": 116,
     "glados": 191,
     "king": 1,
     "pirate": 119,
     "jay": 17,
     "weeknd": 10,
-    "zerotwo": 182,
+    "zerotwo": 183,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -592,7 +593,7 @@
     "bateman": 25,
     "brok": 7,
     "tate": 2,
-    "pooh": 177,
+    "pooh": 178,
     "legends": 1,
     "dramatic": 24,
     "wings": 1,
@@ -910,7 +911,7 @@
     "hasan": 1
   },
   "sounds": {
-    "fart": 1184,
+    "fart": 1186,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -6463,9 +6464,76 @@
       "segments": null,
       "source_vod_id": "Q00GEdLfHfo",
       "source_platform": "youtube"
+    },
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423": {
+      "title": "NINTENDO'S ZELDA MOVIE TRAILER HAS ARRIVED! WHAT DO WE THINK?! | JKB Streams",
+      "start_ts": 1797976463,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "fPFWdf_tnjQ",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1797992020,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+      "message": "Pooh: I can scream from my honey khunt. YaaaaAaay!",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797991836,
+      "username": "@FoilGrimTimmy",
+      "platform": "youtube",
+      "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+      "message": "Bob: listen (fart) (fart) Oh Yaaaaaay",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1797991742,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+      "message": "Bob: Hooray for KayNubbs! Let's go Nubbsy! Yaaaaay",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797989559,
+      "username": "@FoilGrimTimmy",
+      "platform": "youtube",
+      "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+      "message": "xQC is a piece is shit Bob: Listen did some one AH",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1797989361,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+      "message": "Zerotwo: \u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3002\u3070\u30a2\u30a2\u306a\u30a2\u306a\u30a2\u3002\u3070\u30a2\u30a2\u30a2\u306a\u30a2\u306a\u30a2\u3002\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u30a2\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3070\u306a\u306a\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30fc\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u3002\u3070\u306a\u306a\u30fc\u3070\u306a\u306a\u3002\u3070\u306a\u306a\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30a2\u30fc\u3092\u30c3\u3093\u3093\u30c3\u3093\u30fc\u30c3\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u30c3\u3093",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1797637957,
       "username": "@Night_Breaker",
