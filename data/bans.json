@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797639288,
+  "updated_ts": 1797992295,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -545,7 +545,8 @@
     "time_to_expand_our_horizons_jkb_streams_2026-12-15_220248",
     "geoff_keighley_wants_more_money_the_game_awards_controversy_jkb_streams_2026-12-16_214310",
     "off_the_rails_jkb_streams_2026-12-17_214057",
-    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126"
+    "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -5987,6 +5988,16 @@
       "segments": null,
       "source_vod_id": "Q00GEdLfHfo",
       "source_platform": "youtube"
+    },
+    "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423": {
+      "title": "NINTENDO'S ZELDA MOVIE TRAILER HAS ARRIVED! WHAT DO WE THINK?! | JKB Streams",
+      "start_ts": 1797976463,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "fPFWdf_tnjQ",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -6324,14 +6335,35 @@
       "platforms": {
         "youtube": {
           "status": "active",
-          "since": 1795911854.141412,
+          "since": 1797987922.625812,
           "expires_ts": null,
-          "bans": 5,
+          "bans": 6,
           "timeouts": 0,
           "user_id": "UCIMf0YmeZHcsaMoL4stBQ6w"
         }
       },
       "events": [
+        {
+          "ts": 1797987922,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+          "inferred": true
+        },
+        {
+          "ts": 1797987820,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+        },
         {
           "ts": 1795911854,
           "platform": "youtube",
@@ -6524,14 +6556,35 @@
       "platforms": {
         "youtube": {
           "status": "active",
-          "since": 1796947742.847965,
+          "since": 1797986736.474182,
           "expires_ts": null,
-          "bans": 3,
+          "bans": 4,
           "timeouts": 0,
           "user_id": "UCx-KeTEBw01opF1XMVdf89A"
         }
       },
       "events": [
+        {
+          "ts": 1797986736,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
+          "inferred": true
+        },
+        {
+          "ts": 1797986659,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+        },
         {
           "ts": 1796947742,
           "platform": "youtube",
@@ -7152,15 +7205,25 @@
     "NDIRISH771": {
       "platforms": {
         "youtube": {
-          "status": "active",
-          "since": 1796963154.099892,
+          "status": "banned",
+          "since": 1797989415,
           "expires_ts": null,
-          "bans": 2,
+          "bans": 3,
           "timeouts": 0,
           "user_id": "UCxAO0G873hNKB5T0I7z5gPQ"
         }
       },
       "events": [
+        {
+          "ts": 1797989415,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+        },
         {
           "ts": 1796963154,
           "platform": "youtube",
