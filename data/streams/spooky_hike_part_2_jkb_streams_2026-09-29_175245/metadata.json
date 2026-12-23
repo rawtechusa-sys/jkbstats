@@ -1,0 +1,16 @@
+{
+  "stream_id": "spooky_hike_part_2_jkb_streams_2026-09-29_175245",
+  "slug": "spooky_hike_part_2_jkb_streams",
+  "title": "SPOOKY HIKE PART 2 | JKB Streams",
+  "start_ts": 1790704365,
+  "end_ts": 1790705694,
+  "platforms": [
+    "youtube"
+  ],
+  "source_channel": "@Jayhooft",
+  "source_platform": "youtube",
+  "source_vod_id": "wtB4IE3mbdc",
+  "start_ts_aligned": true,
+  "origin": "backfill",
+  "parser": 2
+}
