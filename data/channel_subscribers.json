@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1797992306,
+  "updated_ts": 1798081374,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -253,6 +253,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423"
+    },
+    {
+      "ts": 1798081158,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
     }
   ]
 }
