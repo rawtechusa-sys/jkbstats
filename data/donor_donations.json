@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798005274,
+  "updated_ts": 1798081337,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -551,7 +551,8 @@
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
     "you_may_want_to_watch_this_jkb_streams_2025-09-13_223216",
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
-    "youtube_is_broken_jkb_streams_2025-10-30_205645"
+    "youtube_is_broken_jkb_streams_2025-10-30_205645",
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -6052,6 +6053,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "liu72EYSc_0",
+      "source_platform": "youtube"
+    },
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121": {
+      "title": "MERRY CHRISTMAS EVERYONE! \ud83c\udf84\ud83c\udf85 | JKB Streams",
+      "start_ts": 1798062081,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "AMqqvOTmh3U",
       "source_platform": "youtube"
     }
   },
@@ -11793,6 +11804,38 @@
       }
     ],
     "oni5498": [
+      {
+        "ts": 1798068248,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798068071,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30a2\u30a4\u3000\u30a2\u30e0\u3000\u30b9\u30d4\u30fc\u30ad\u30f3\u30b0\u3000\u30a4\u30f3\u30b0\u30ea\u30c3\u30b7\u30e5\u3000\u30a4\u30f3\u3000\u30b8\u30e3\u30d1\u30cb\u30fc\u30ba\u3002\u30b8\u30e5\u30c3\u30c1\u3000\u30d6\u30c3\u30c1\u3002",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064928,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "Xxijinping: #JusticeForKayNubbs. Remod him bitch.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798062822,
+        "type": "superchat",
+        "amount_usd": 6.75,
+        "amount_raw": "\u00a35.00",
+        "message": "bob: Been thinking about who you reminded me of for 3 years. I now have the answer. It's the long-hair nerd guy from Independence Day (fail) (fart)",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797723368,
         "type": "superchat",
@@ -17733,6 +17776,70 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1798081115,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pussy. Khunt. Breasts. Love. Mellon. Leave. Khunt.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798081066,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Omega love you",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798080987,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pussy. Hope you have a good Christmas Jay. Khunt",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798076695,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "I\u2019m at my in-laws now. Shoot me in Minecraft.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798068048,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Merrya Christ mus.My hard dick is for Pooh. Uhhhh",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067121,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "This is a crock of shit. You switched them.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064681,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Spread your honey Khunt of cheer inside of vapist!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064540,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Trust me don\u2019t stay home go pick up a ho have :star_struck:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797986772,
         "type": "superchat",
@@ -29495,6 +29602,22 @@
       }
     ],
     "CheckmateStallioN": [
+      {
+        "ts": 1798080056,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "check out Muramasa Revenant Blade. Coming Feb 2 to switch 1 and 2 and it will be full cart release on S2 in North America only. I got the collectors",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798079147,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "Jay check your discord dm. I sent some pics of what I just got. Halloween might be over but it's still not Christmas yet so it counts! You can show it to every1 if you want. Merry Christmas dude!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797127318,
         "type": "superchat",
@@ -41754,6 +41877,46 @@
     ],
     "DarthOmegas": [
       {
+        "ts": 1798065989,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trolling is caring or is that Stockholm Syndrome",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065432,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist is in my Basement sorting my blue barrels",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064871,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798063753,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "tommorow is when he teamed up with Poncherello and took over the north from the Red Caps, it was a battle where they used necromancy to make claus",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798062777,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "listen Christmas is canceled not enough sacrfices to the red clad man in the north",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797458998,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -46355,6 +46518,22 @@
       }
     ],
     "DougSavona": [
+      {
+        "ts": 1798072662,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798072569,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Merry Christmas, you filthy, animals",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797545021,
         "type": "superchat",
@@ -52897,6 +53076,22 @@
       }
     ],
     "Jayhooft": [
+      {
+        "ts": 1798072500,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798070262,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1795907444,
         "type": "giftmembership",
@@ -65180,6 +65375,22 @@
     ],
     "towerdragon4487": [
       {
+        "ts": 1798075791,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798075576,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797544536,
         "type": "membership",
         "amount_usd": 1.99,
@@ -75938,6 +76149,14 @@
     ],
     "Manwithagoldengun": [
       {
+        "ts": 1798063352,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 17 months",
+        "message": "Merry Christmas and thank you :face_with_tears_of_joy:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1790452168,
         "type": "gift",
         "amount_usd": null,
@@ -77683,6 +77902,14 @@
       }
     ],
     "sauerballz": [
+      {
+        "ts": 1798065739,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1795040149,
         "type": "giftmembership",
@@ -94396,6 +94623,62 @@
     ],
     "Enraged-Gecko": [
       {
+        "ts": 1798072572,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "YouTube really needs to integrate a gift (individual) feature like Twitch.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067097,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "It\u2019s about a painter who could only move his left foot. Married his caretaker and later, it came out she abused him.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067017,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Daniel Day Lewis demands you stop ripping off My Left Feet!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066122,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Kay Nubbs needs to chargeback his donations to fund his prosthetic anus. #RaspberryGingerAle2026",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065759,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Jay is flopping around more than Michael J Fox during a prostate exam.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065494,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "By it, I mean Vapist",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065464,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Kay Nubbs can fuck it sideways. Fingers all up in that pink.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797988801,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -101038,6 +101321,14 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1798072277,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Merry Xmas, can't do members spent 2 much so yalol",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797987763,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -106623,6 +106914,22 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1798062483,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "witch:in case you aven't heard rip clint eastwood",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798062302,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "witch: jay do you feel lucky..go ahead make my day",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797726473,
         "type": "superchat",
@@ -122150,6 +122457,38 @@
     ],
     "ianhunter8405": [
       {
+        "ts": 1798079795,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I got Starfox and donkey kong bananza for myself for Christmas for switch 2. im looking for some other physical titles for the switch 2",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798079602,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I feel like gaming preservation is under attack",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798079359,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I hope vimms recovers dude :folded_hands:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798079132,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "vimms lair got hacked hi jacked",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797991650,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -123303,6 +123642,14 @@
       }
     ],
     "Juicyb00ch": [
+      {
+        "ts": 1798078155,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": ":sweat_droplets:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797545682,
         "type": "giftmembership",
@@ -131251,6 +131598,46 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1798075904,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "what Banshee means is thanks, but also phuck you",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073982,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "uuuhhhh my name's Jay, & I'm a filthy ho ho hore!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066612,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Coco is having Chinese pussie 4 Christmas. Kosher",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065012,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "like the stream so J's phat pussie can get stuffed",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064559,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "like the goddamn stream so Jay can get paid & laid",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797992020,
         "type": "superchat",
@@ -159510,6 +159897,22 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1798075761,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065325,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797987433,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -170894,6 +171297,14 @@
     ],
     "JacobstanfordOCD": [
       {
+        "ts": 1798079689,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "real ones know Iron hide was the real GOAT. Birds",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797987822,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -176745,6 +177156,14 @@
       }
     ],
     "Mailmansson": [
+      {
+        "ts": 1798067173,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I am santa claus. have delivered so many packages",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797130729,
         "type": "superchat",
@@ -185700,6 +186119,14 @@
     ],
     "seales8414": [
       {
+        "ts": 1798080976,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Merry christmas",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797546115,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -190481,6 +190908,14 @@
       }
     ],
     "TheJostler": [
+      {
+        "ts": 1798074898,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 32 months",
+        "message": "Bob: Go on a quest with me to find my ball.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1795051721,
         "type": "giftmembership",
@@ -198398,6 +198833,38 @@
     ],
     "Ones2Cents": [
       {
+        "ts": 1798081169,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "KayFlub is a pick me... Alpha Omega",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798081028,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I win",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798080920,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Alpha and Omega... Just like Old times",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798080851,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Yeah no I'm not letting KayFlubs be the last dono",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797720506,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -201527,6 +201994,46 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1798073198,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798070426,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay now has the betus",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798068044,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Juicybooch-san",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067020,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066366,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Listen, take an hour nap, have it turn into 3 hours and miss the first hour of the stream. Merry Christmas you filthy animal. You get feet picks from santa this year",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797991544,
         "type": "superchat",
@@ -225334,6 +225841,14 @@
     ],
     "TheRomanVictor": [
       {
+        "ts": 1798064821,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797633149,
         "type": "membership",
         "amount_usd": 1.99,
@@ -226185,6 +226700,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1798062854,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "RIP Clint Eastwood",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797632754,
         "type": "superchat",
@@ -233941,6 +234464,142 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1798077445,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Did you know Willow was mad by a midget",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798075023,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I just want to be with my family and cocaine",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798074509,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Why does RTU hate Ones so much after what he did?",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798074132,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "(gunshot) Hello, guess whats up (fart) mmm",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073959,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Ur only Gothic if you went to Eastern State Pen",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073747,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Appalachia has Bigfoot sightings close to D.C",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073412,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay my Gf hates that I watch you and is disgusted",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073296,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Can we talk about biology and genetics?",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073136,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073032,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay im hype for the Wurwolf movie, what you think?",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798072789,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "live far away from parents you and night_breaker",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798071346,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm scared you will cook Mrs Bones with pie crust",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067854,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Been waiting for 3 years when does the show start?",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067728,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Ban me, you didn't stream yesterday, I did",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065374,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I only watch for Vapist, I wonder what he's doing",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798062594,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "(Gunshot)(gunshot)That will take care of Grinch",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798062164,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797991836,
         "type": "superchat",
@@ -252794,6 +253453,22 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1798065170,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Sooy Ones but that's some white folks shit there.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064822,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "You trying to spread Christmas joy is like you local town whore preaching celibacy instead of spreading her damp hole and warm mouth covered in sores",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797721507,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -258015,6 +258690,14 @@
       }
     ],
     "TravisTakedown": [
+      {
+        "ts": 1798075810,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1793492298,
         "type": "superchat",
@@ -271570,6 +272253,14 @@
     ],
     "matte-o4988": [
       {
+        "ts": 1798067258,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 19 months",
+        "message": "Santa: Hello Jay. Come sit on Santa\u2019s lap and let me give you your coal and fill your holes for Christmas :christmas_tree: :wrapped_gift:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1791926615,
         "type": "membership",
         "amount_usd": 1.99,
@@ -272774,6 +273465,14 @@
     ],
     "Ratboi": [
       {
+        "ts": 1798076540,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "C3P0: Zelda, Malon, or Nabooru? KBM",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797723601,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -273119,6 +273818,22 @@
       }
     ],
     "DemolitionDaddy": [
+      {
+        "ts": 1798073337,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Choo! Choo! (Fart (fart) (fart)",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065769,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pirate: hole! Hole! Hole! Merry Christmas (fart)",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797548255,
         "type": "superchat",
@@ -274833,6 +275548,14 @@
       }
     ],
     "dan_evilrobot": [
+      {
+        "ts": 1798067945,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Merry Christmas, you fuckers on the internet. :face_with_tears_of_joy::face_with_tears_of_joy:",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797719521,
         "type": "superchat",
@@ -282112,6 +282835,14 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1798064505,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Santa isn't showing up in the morning anymore for you Jay. If you're lucky you might get a shirtless review tech USA.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797991541,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -284150,6 +284881,14 @@
     ],
     "RyuDaBurninator": [
       {
+        "ts": 1798064940,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I thought that was an ethnic suppository.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797988106,
         "type": "membership",
         "amount_usd": 1.99,
@@ -284809,6 +285548,62 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1798074508,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "If you like home alone check your DMs",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073126,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798073076,
+        "type": "giftmembership",
+        "amount_usd": 39.8,
+        "amount_raw": "20 gifted memberships",
+        "message": "Sent 20 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798070307,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Do we get a 2027 Vapist and Jay calendar",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798070110,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798069177,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Vapist and you could have dressed as the sticky bandits for the stream",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798068435,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "You give a better show than that lizard on the lot",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797551792,
         "type": "superchat",
@@ -288945,6 +289740,38 @@
       }
     ],
     "pixelboy83": [
+      {
+        "ts": 1798072181,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "I hope u have a Merry Christmas to jay and ur fam",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798071730,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "for Christmas im wrapping my penis up as a present",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798071317,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "ur causing the caught trama and give her ptsd",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798070552,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "jay its Christmas why are you so negative and mean",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797632986,
         "type": "superchat",
@@ -296922,6 +297749,14 @@
     ],
     "stormtrooper421": [
       {
+        "ts": 1798080808,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797463743,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -300397,6 +301232,38 @@
       }
     ],
     "jdmahle": [
+      {
+        "ts": 1798069488,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "you reviewed tech in the USA",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798068222,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067519,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "is that a rich made beat?",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064713,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "maybe if you streamed yesterday you wouldn't get trolled today.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797724322,
         "type": "giftmembership",
@@ -304064,6 +304931,14 @@
     ],
     "Gamermeetsworld": [
       {
+        "ts": 1798062715,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "100% Zelda movie will not win most Adaptation in December 2027 Video Game Awards",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797630820,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -305011,6 +305886,46 @@
       }
     ],
     "greenmind924": [
+      {
+        "ts": 1798068838,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064154,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064083,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798063972,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798063882,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797379374,
         "type": "gift",
@@ -316298,6 +317213,14 @@
     ],
     "serioussam64": [
       {
+        "ts": 1798068858,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Gold coin",
+        "message": "sent Gold coin",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1793828988,
         "type": "gift",
         "amount_usd": null,
@@ -322748,6 +323671,14 @@
     ],
     "Akerfeldt-j6u": [
       {
+        "ts": 1798073146,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1786228589,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -328766,6 +329697,62 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1798067924,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Zerotwo: Merry Christmas, you filthy animal!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067638,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Eminem: Blac Sheep smokin feet. Survivin in the street. Don\u2019t let him touch your meat. Unless ur Ones2Cents, then greet. Superjoude can send a tweet.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067345,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Do I sound like Santa or Jay\u2019s pussy/? Ho ho ho!",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066410,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Ones2Cents gives you verbal fellatio everyday.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066172,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Never look at Reddit porn, but randomly notified from Reddit app today abut pics of giant hairless pussies. Unfortunately, it was actual hairless cats",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798065665,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Narrator: Ladies and gentleman, Jay has officially been supremely cancelled due the Michael J Fox Parkinson\u2019s joke. Refunds will be issued shortly.",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798064566,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Alanwake: J then realized he\u2019s on the naughty list",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1797552345,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -329513,6 +330500,46 @@
       }
     ],
     "gina9i": [
+      {
+        "ts": 1798074503,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "a hug to you and your fam JKB",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798074392,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "the love you give, is the love that's reciprocated",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798067072,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066536,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "the love given cant be quantified, unless counted",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
+        "ts": 1798066407,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "when its opened its no longer a present, all love",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
       {
         "ts": 1797726034,
         "type": "superchat",
@@ -346622,6 +347649,14 @@
     ],
     "FLEGGZSTER": [
       {
+        "ts": 1798074114,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Ho ho hose",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      },
+      {
         "ts": 1776632747,
         "type": "membership",
         "amount_usd": 1.99,
@@ -350508,6 +351543,16 @@
         "amount_raw": "$2.00",
         "message": "No Event Horizon?",
         "stream_id": "yesterday_was_life_changing_jkb_streams_2024-02-18_224956"
+      }
+    ],
+    "beanjinx": [
+      {
+        "ts": 1798063386,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
       }
     ]
   }
