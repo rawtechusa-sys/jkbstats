@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1798005272,
+  "updated_ts": 1798081327,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -551,12 +551,13 @@
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
     "you_may_want_to_watch_this_jkb_streams_2025-09-13_223216",
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
-    "youtube_is_broken_jkb_streams_2025-10-30_205645"
+    "youtube_is_broken_jkb_streams_2025-10-30_205645",
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
   ],
   "commands": {
     "xijinping": 242,
     "biden": 91,
-    "witch": 572,
+    "witch": 573,
     "spooky": 73,
     "trickster": 103,
     "kratos": 26,
@@ -577,14 +578,14 @@
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 422,
-    "bob": 1416,
+    "bob": 1418,
     "jkb": 116,
     "glados": 191,
     "king": 1,
-    "pirate": 119,
+    "pirate": 120,
     "jay": 17,
     "weeknd": 10,
-    "zerotwo": 187,
+    "zerotwo": 190,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -595,9 +596,9 @@
     "jingle_bells": 16,
     "it": 4,
     "beauty": 81,
-    "alanwake": 108,
-    "narrator": 62,
-    "pooh": 187,
+    "alanwake": 109,
+    "narrator": 63,
+    "pooh": 189,
     "mark": 65,
     "bateman": 25,
     "brok": 7,
@@ -639,7 +640,7 @@
     "hasan": 1,
     "plug": 1,
     "tip": 2,
-    "santa": 14,
+    "santa": 15,
     "phil": 13,
     "fact": 5,
     "berries": 1,
@@ -655,7 +656,7 @@
     "butler": 1,
     "news": 3,
     "lesson": 1,
-    "c3p0": 26,
+    "c3p0": 27,
     "jr": 1,
     "foods": 1,
     "smashjt": 24,
@@ -686,7 +687,7 @@
     "sagiri": 3,
     "vomit": 20,
     "times": 1,
-    "eminem": 11,
+    "eminem": 12,
     "announcer": 8,
     "hal9000": 12,
     "linus": 11,
@@ -913,10 +914,11 @@
     "a": 1,
     "coconut": 1,
     "on": 1,
-    "vampire": 1
+    "vampire": 1,
+    "xxijinping": 1
   },
   "sounds": {
-    "fart": 1190,
+    "fart": 1195,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -934,7 +936,7 @@
     "door_knock": 21,
     "explosion": 16,
     "slap": 133,
-    "fail": 57,
+    "fail": 58,
     "tada": 15,
     "bleep": 91,
     "yoda": 93,
@@ -968,7 +970,7 @@
     "kekw_laugh": 2,
     "law_and_order": 1,
     "bong": 19,
-    "gunshot": 20,
+    "gunshot": 23,
     "whipcrack": 21,
     "oof": 14,
     "fbi_open_up": 10,
@@ -6529,9 +6531,223 @@
       "segments": null,
       "source_vod_id": "liu72EYSc_0",
       "source_platform": "youtube"
+    },
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121": {
+      "title": "MERRY CHRISTMAS EVERYONE! \ud83c\udf84\ud83c\udf85 | JKB Streams",
+      "start_ts": 1798062081,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "AMqqvOTmh3U",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798076540,
+      "username": "@Ratboi",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "C3P0: Zelda, Malon, or Nabooru? KBM",
+      "commands": [
+        "c3p0"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798075791,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "pooh::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn::popcorn:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798075576,
+      "username": "@towerdragon4487",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "pooh::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach::peach:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798074898,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Bob: Go on a quest with me to find my ball.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798074132,
+      "username": "@FoilGrimTimmy",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "(gunshot) Hello, guess whats up (fart) mmm",
+      "commands": [],
+      "sounds": [
+        "gunshot",
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798073337,
+      "username": "@DemolitionDaddy",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Choo! Choo! (Fart (fart) (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798068248,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "zerotwo: \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1 \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798068071,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "zerotwo: \u30a2\u30a4\u3000\u30a2\u30e0\u3000\u30b9\u30d4\u30fc\u30ad\u30f3\u30b0\u3000\u30a4\u30f3\u30b0\u30ea\u30c3\u30b7\u30e5\u3000\u30a4\u30f3\u3000\u30b8\u30e3\u30d1\u30cb\u30fc\u30ba\u3002\u30b8\u30e5\u30c3\u30c1\u3000\u30d6\u30c3\u30c1\u3002",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798067924,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Zerotwo: Merry Christmas, you filthy animal!",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798067638,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Eminem: Blac Sheep smokin feet. Survivin in the street. Don\u2019t let him touch your meat. Unless ur Ones2Cents, then greet. Superjoude can send a tweet.",
+      "commands": [
+        "eminem"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798067258,
+      "username": "@matte-o4988",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Santa: Hello Jay. Come sit on Santa\u2019s lap and let me give you your coal and fill your holes for Christmas :christmas_tree: :wrapped_gift:",
+      "commands": [
+        "santa"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798065769,
+      "username": "@DemolitionDaddy",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Pirate: hole! Hole! Hole! Merry Christmas (fart)",
+      "commands": [
+        "pirate"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798065665,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Narrator: Ladies and gentleman, Jay has officially been supremely cancelled due the Michael J Fox Parkinson\u2019s joke. Refunds will be issued shortly.",
+      "commands": [
+        "narrator"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798064928,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Xxijinping: #JusticeForKayNubbs. Remod him bitch.",
+      "commands": [
+        "xxijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798064566,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "Alanwake: J then realized he\u2019s on the naughty list",
+      "commands": [
+        "alanwake"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798062822,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "bob: Been thinking about who you reminded me of for 3 years. I now have the answer. It's the long-hair nerd guy from Independence Day (fail) (fart)",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "fail",
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798062594,
+      "username": "@FoilGrimTimmy",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "(Gunshot)(gunshot)That will take care of Grinch",
+      "commands": [],
+      "sounds": [
+        "gunshot"
+      ]
+    },
+    {
+      "ts": 1798062302,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+      "message": "witch: jay do you feel lucky..go ahead make my day",
+      "commands": [
+        "witch"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1797992020,
       "username": "@Night_Breaker",
