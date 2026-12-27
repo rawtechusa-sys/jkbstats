@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798081337,
+  "updated_ts": 1798333957,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -552,7 +552,8 @@
     "you_may_want_to_watch_this_jkb_streams_2025-09-13_223216",
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
     "youtube_is_broken_jkb_streams_2025-10-30_205645",
-    "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -6063,6 +6064,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "AMqqvOTmh3U",
+      "source_platform": "youtube"
+    },
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719": {
+      "title": "I FOUND A NEW HOBBY\u2026 ANY GUESSES? \ud83d\udc40 | JKB Streams",
+      "start_ts": 1798321639,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "nMnbeN6-r2k",
       "source_platform": "youtube"
     }
   },
@@ -11804,6 +11815,94 @@
       }
     ],
     "oni5498": [
+      {
+        "ts": 1798333700,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "xijinping: anal",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798332777,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u308a\u3085\u3046is how it is pronounced, \u30de\u30c0\u30d5\u30a1\u30c3\u30ab\u30fc(fail)",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798332116,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30e9\u30a4\u30af\u3000\u30b6\u30fc\u3000\u30d5\u30a1\u30c3\u30ad\u30f3\u30b0\u3000\u30b9\u30c8\u30ea\u30fc\u30e0\u3001\u3000\u30bd\u30fc\u3000\u30bc\u30eb\u30c0\u30fc\u3000\u30ab\u30f3\u3000\u30a4\u30fc\u30c8\uff01\u3000\u30de\u30e0\u30c1\u30e3",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331963,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30e9\u30a4\u30af\u3000\u30b6\u3000\u30d5\u30a1\u30c3\u30ad\u30f3\u30b0\u3000\u30b9\u30ed\u30c8\u30fc\u30e0\u3001\u3000\u30bd\u30fc\u3000\u30bc\u30eb\u30c0\u3000\u30ab\u30f3\u3000\u30a4\u30fc\u30c8\uff01\u30b8\u30a7\u30a4\u30ba\u30d7\u30bb\u30a3",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331765,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30d0\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30ca\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30ca\u30fc\u30a2\u30fc\u30a2\u30fc:banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::peach:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331566,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u3000\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u3000\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u3000\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1:ice_cream::hole:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331348,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u304a\u524d\u306e\u304a\u5c3b\u304c\u81ed\u3044\u3088(fart)\u3061\u3083\u3093\u3068\u6d17\u3044\u306a\u3055\u3044(fart)\u30a2\u30c3\u30b9\u3000\u30b9\u30c6\u30a3\u30f3\u30af\u30b9:pile_of_poo:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798330979,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "zerotwo: \u30a2\u30a4\u3000\u30cb\u30fc\u30c9\u3000\u30c8\u30a5\u3000\u30d5\u30a1\u30af\u30e6\u30fc\uff01\u30aa\u30fc\u30de\u30a4\uff01\u30de\u30e0\u30c1\u30e3\u30fc\uff01\u30ea\u30e9\u30c3\u30af\u30b9\u3000\u30a2\u30ca\u30b9\u3002:banana::banana::banana::pile_of_poo:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798330288,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "Your new obsession should be the logs from my ass.",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798329800,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "bob: I tried to relax my anux (fart) Success(fart)",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798329620,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "bob: I'm on the throne (fart) Help me pull log out",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798068248,
         "type": "superchat",
@@ -17776,6 +17875,30 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1798327044,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I had to choose between gas and a condom. Fuk me",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326760,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "All I want is a 20 some pussy and a good burger",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326077,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "My new hobby is going to be pinning your :soccer_ball: :thinking_face: :face_with_open_mouth: ah",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798081115,
         "type": "superchat",
@@ -29602,6 +29725,14 @@
       }
     ],
     "CheckmateStallioN": [
+      {
+        "ts": 1798330532,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "Merry Christmas! listen pour some chilli on me",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798080056,
         "type": "superchat",
@@ -46518,6 +46649,22 @@
       }
     ],
     "DougSavona": [
+      {
+        "ts": 1798323663,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "when I was a kid i used to play the Microsoft pimball game for hours",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798322538,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "I got an E bike for Christmas its so fun to ride",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798072662,
         "type": "giftmembership",
@@ -77903,6 +78050,14 @@
     ],
     "sauerballz": [
       {
+        "ts": 1798328201,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798065739,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -106915,6 +107070,30 @@
     ],
     "woody4077": [
       {
+        "ts": 1798331466,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "zerotwo: joochy boochy joochy boochy (goofy_yell)",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331100,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "reminder don't be poor in chat",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798322529,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "you use my pinball plunger (pants_unzip) (dong)",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798062483,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -115218,6 +115397,14 @@
       }
     ],
     "Generic_White_Male": [
+      {
+        "ts": 1798328968,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 33 months",
+        "message": "merry Christmas. (fart)",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1797115943,
         "type": "superchat",
@@ -130739,6 +130926,14 @@
     ],
     "jaieroc": [
       {
+        "ts": 1798330500,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "I was at your family dinner this weekend and despite my best efforts, I wasn't the most talked about Jason",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1797986124,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -131598,6 +131793,118 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1798333837,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "JKB has a big phat hairy pussie!",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798333644,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm having sex with SmashJT tonight. Come watch",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798333236,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "You can tell he's gay cuz he's doing the duck face",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798332795,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "If KayNubs doesn't finger black women, he's racist",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798332486,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trump: Last but not least. Ones gay cawk in vagina",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331315,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "zerotwo: \u30b8\u30a7\u30fc\u3055\u3093\uff01\u30b0\u30c3\u30c9\u30b8\u30e7\u30c3\u30d6\uff01\u30a2\u30a4\u30ef\u30f3\u30c8\u30e6\u30fc\u30c4\u30d5\u30a1\u30c3\u30af\u30df\u30fc\u30a4\u30f3\u30de\u30a4\u30d7\u30b7\u30fc\u3002\u3042\u308a\u304c\u3068\u3046",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331001,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "all I want 4 Christmas is Bob: Jay's. PussieeeEEe!",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798330636,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Chocolate vaj. It's what's 4 dinner (eating) ho ho",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798329207,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Ham Lake is where all the pigs go to get drowned",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798328739,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "he thrusts wit his dik. The dik moves back & forth",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798327992,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "hose always better than pinball, unless you'r Ones",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798327200,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "J, get over here so I can show u how my dik works",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326603,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Don't forget to unfriend Robo & her dusty coochie",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326295,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "She sounds hot. Is her ass available 4 Santa come?",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798075904,
         "type": "superchat",
@@ -159897,6 +160204,14 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1798323348,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "jay check out volume 11",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798075761,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -166384,6 +166699,14 @@
       }
     ],
     "trollmctrollington3693": [
+      {
+        "ts": 1798330349,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "I am off to work hopefully you are doing great",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1793318760,
         "type": "superchat",
@@ -177156,6 +177479,62 @@
       }
     ],
     "Mailmansson": [
+      {
+        "ts": 1798328624,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798328473,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798327609,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "every ps5 right now can be modded fyi chat",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798327295,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "hoes > pinball",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798327133,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326922,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "trying out ps5 decomps like zelda and metroid",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326774,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "sent Christmas with the hoes. dont buy me a game",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798067173,
         "type": "superchat",
@@ -201995,6 +202374,14 @@
     ],
     "RawrDakota": [
       {
+        "ts": 1798324586,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798073198,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -222445,6 +222832,14 @@
     ],
     "timmarcoux": [
       {
+        "ts": 1798328057,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1797718322,
         "type": "superchat",
         "amount_usd": 5.02,
@@ -226700,6 +227095,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1798322586,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Merry Christmas from the UK \ud83c\uddec\ud83c\udde7 (fart) damn sprouts",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798062854,
         "type": "superchat",
@@ -234464,6 +234867,46 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1798333208,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay my Gf hates when I watch you and Rich. Rap?",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798332974,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay I love JuicyB00ch, you and Rich. Best ever",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798330803,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "How come 80's were so cool as a kid",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798329867,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "tried being nice, but you don't care(fart)(fart)",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798329644,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay watching Wurwolf with my friends next week",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798077445,
         "type": "superchat",
@@ -277919,6 +278362,22 @@
     ],
     "KayNubbs": [
       {
+        "ts": 1798333135,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798322712,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Merry Christmas Hangover, Jaysus. I spent mine alone beating GTA6. Put 208 hours into grinding for best ending. Went through box of tissues and no cry",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1797985945,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -282835,6 +283294,38 @@
     ],
     "DeportedSicilianGamer": [
       {
+        "ts": 1798332237,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "is there a Canadian version of Little Caesars?",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798331431,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "are you signing the items for sale?",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798323629,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Jay imagine someone sent you a real pinball but the artwork on the machine is a photorealistic Review Tech USA posing with flippers on both of his shirtless body respectively. Would you cherish it?",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798323000,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Does the sale include complementary keyloggers?",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798064505,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -284880,6 +285371,38 @@
       }
     ],
     "RyuDaBurninator": [
+      {
+        "ts": 1798332581,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798326071,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Have you tried Ball X Pit Jay? Its like Vampire Survivors and Breakout.",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798324965,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Demon's tilt is a spiritual successor to Devil's Crush from the Turbografx 16.",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798323758,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: Better yet, the flippers on the gifted pinball machine should be ReviewTechUSA and DSP dueling tips.",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1798064940,
         "type": "superchat",
@@ -297749,6 +298272,14 @@
     ],
     "stormtrooper421": [
       {
+        "ts": 1798322583,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798080808,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -305887,6 +306418,14 @@
     ],
     "greenmind924": [
       {
+        "ts": 1798332571,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1798068838,
         "type": "gift",
         "amount_usd": null,
@@ -306850,6 +307389,30 @@
       }
     ],
     "Gamerfreak-MLP-Lover20248": [
+      {
+        "ts": 1798331073,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Which pink sprinkled hole do you prefer :bird: :black_bird: :parrot: :peacock:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798328586,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: youtubes superchat filter can screw off, aaaa",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798327635,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "J keeps coming hohoho. :fork_and_knife_with_plate: :curry_rice: :fork_and_knife_with_plate: :curry_rice: :fork_and_knife_with_plate: :curry_rice: :fork_and_knife_with_plate: :curry_rice: :fork_and_knife_with_plate: :curry_rice: :fork_and_knife_with_plate: :curry_rice: :poultry_leg:",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1797719242,
         "type": "superchat",
@@ -321305,6 +321868,14 @@
     ],
     "harryholmes4576": [
       {
+        "ts": 1798322437,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "merry Christmas to much drinking for me a trying out cod 2 for the first time as well",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1797119575,
         "type": "superchat",
         "amount_usd": 13.5,
@@ -322008,6 +322579,14 @@
       }
     ],
     "artgrant1142": [
+      {
+        "ts": 1798327006,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 31 months",
+        "message": "I got Resident Evil Requiem, Onimusha, & Star Fox",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1792186850,
         "type": "membership",
@@ -324504,6 +325083,14 @@
       }
     ],
     "TimothyCulhane": [
+      {
+        "ts": 1798327995,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I got Sonic CrossWorlds for $20 PS Store Today",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1795136708,
         "type": "superchat",
@@ -330839,6 +331426,22 @@
     ],
     "kitosmith8049": [
       {
+        "ts": 1798331015,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trump : Like the fuh king stream so Zelda can eat",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
+        "ts": 1798329611,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 2 months",
+        "message": "Trump: Pinball, My pin-balls are tremendous",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1797467259,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -331388,6 +331991,14 @@
       }
     ],
     "VintendoVaultz": [
+      {
+        "ts": 1798329985,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Vapist lobsterfund Barely buys a lemonslice \ud83e\udd37\ud83c\udffb\u200d\u2642",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
       {
         "ts": 1796956838,
         "type": "superchat",
@@ -346569,6 +347180,14 @@
     ],
     "Selene_Graves": [
       {
+        "ts": 1798323982,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 11 months",
+        "message": "Listen, put a pinball in my choc starfish then i'll pop it out like a pingpong ball show and u can catch it in your mouth while ReviewtechUSA watches",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      },
+      {
         "ts": 1797722138,
         "type": "superchat",
         "amount_usd": 2.7,
@@ -351553,6 +352172,16 @@
         "amount_raw": "Vice City heart",
         "message": "sent Vice City heart",
         "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+      }
+    ],
+    "joshua7061": [
+      {
+        "ts": 1798324282,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Legend!",
+        "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
       }
     ]
   }
