@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798081374,
+  "updated_ts": 1798333976,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -259,6 +259,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+    },
+    {
+      "ts": 1798333834,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
     }
   ]
 }
