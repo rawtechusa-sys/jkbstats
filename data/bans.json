@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798081357,
+  "updated_ts": 1798333966,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -552,7 +552,8 @@
     "capcom_apologizes_off_the_rails_jkb_streams_2026-12-18_215126",
     "steam_is_running_on_ps5_jkb_streams_2026-12-19_215958",
     "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
-    "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -6064,6 +6065,16 @@
       "segments": null,
       "source_vod_id": "AMqqvOTmh3U",
       "source_platform": "youtube"
+    },
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719": {
+      "title": "I FOUND A NEW HOBBY\u2026 ANY GUESSES? \ud83d\udc40 | JKB Streams",
+      "start_ts": 1798321639,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "nMnbeN6-r2k",
+      "source_platform": "youtube"
     }
   },
   "users": {
@@ -7532,6 +7543,227 @@
           "moderator": null,
           "reason": null,
           "stream_id": "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+        }
+      ]
+    },
+    "Martyrs_way": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798327808,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UC73-UJApYoHyZM_QF-wjaig"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798327808,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        }
+      ]
+    },
+    "GayBillChaffin": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798332843,
+          "expires_ts": null,
+          "bans": 2,
+          "timeouts": 0,
+          "user_id": "UCysv3SV0iUaoiWILppc2nDQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798332843,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332823,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        }
+      ]
+    },
+    "willlovette302": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798332924,
+          "expires_ts": null,
+          "bans": 7,
+          "timeouts": 0,
+          "user_id": "UCF9EgVXQaTlrseyMnEat9gQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798332924,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332863,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332863,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332863,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332863,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332853,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332853,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        }
+      ]
+    },
+    "Deacon-Kuhn-Real": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798332894,
+          "expires_ts": null,
+          "bans": 3,
+          "timeouts": 0,
+          "user_id": "UCL9a5rmxN_5yPNWm2rJXFGw"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798332894,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332894,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        },
+        {
+          "ts": 1798332894,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+        }
+      ]
+    },
+    "Juicyb00ch": {
+      "platforms": {
+        "youtube": {
+          "status": "active",
+          "since": 1798333168.670181,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCNKtf84AeAEZcPB-0B8hFZQ"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798333168,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+          "inferred": true
+        },
+        {
+          "ts": 1798333135,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
         }
       ]
     }
