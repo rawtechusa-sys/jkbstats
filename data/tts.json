@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1798081327,
+  "updated_ts": 1798333952,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -552,10 +552,11 @@
     "you_may_want_to_watch_this_jkb_streams_2025-09-13_223216",
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
     "youtube_is_broken_jkb_streams_2025-10-30_205645",
-    "merry_christmas_everyone_jkb_streams_2026-12-23_214121"
+    "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
   ],
   "commands": {
-    "xijinping": 242,
+    "xijinping": 243,
     "biden": 91,
     "witch": 573,
     "spooky": 73,
@@ -567,7 +568,7 @@
     "warmy": 623,
     "emoguy": 20,
     "baymax": 132,
-    "trump": 585,
+    "trump": 587,
     "girlfriend": 89,
     "story": 1,
     "forrest": 209,
@@ -578,14 +579,14 @@
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 422,
-    "bob": 1418,
+    "bob": 1423,
     "jkb": 116,
     "glados": 191,
     "king": 1,
     "pirate": 120,
     "jay": 17,
     "weeknd": 10,
-    "zerotwo": 190,
+    "zerotwo": 199,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -598,7 +599,7 @@
     "beauty": 81,
     "alanwake": 109,
     "narrator": 63,
-    "pooh": 189,
+    "pooh": 190,
     "mark": 65,
     "bateman": 25,
     "brok": 7,
@@ -918,11 +919,11 @@
     "xxijinping": 1
   },
   "sounds": {
-    "fart": 1195,
+    "fart": 1204,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
-    "pants_unzip": 119,
+    "pants_unzip": 120,
     "wait_wait": 4,
     "wilhelm_scream": 15,
     "sm64_hurt": 27,
@@ -930,13 +931,13 @@
     "peeing": 84,
     "evil_laugh": 28,
     "i_see_you": 36,
-    "goofy_yell": 36,
+    "goofy_yell": 37,
     "heartbeat": 6,
     "fn_shield_drink": 9,
     "door_knock": 21,
     "explosion": 16,
     "slap": 133,
-    "fail": 58,
+    "fail": 59,
     "tada": 15,
     "bleep": 91,
     "yoda": 93,
@@ -954,7 +955,7 @@
     "badumtiss": 5,
     "stab": 16,
     "mario_fall": 10,
-    "eating": 11,
+    "eating": 12,
     "ohmygawd": 27,
     "baby_cry2": 1,
     "kiss": 34,
@@ -6541,9 +6542,282 @@
       "segments": null,
       "source_vod_id": "AMqqvOTmh3U",
       "source_platform": "youtube"
+    },
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719": {
+      "title": "I FOUND A NEW HOBBY\u2026 ANY GUESSES? \ud83d\udc40 | JKB Streams",
+      "start_ts": 1798321639,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "nMnbeN6-r2k",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798333700,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "xijinping: anal",
+      "commands": [
+        "xijinping"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798332777,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u308a\u3085\u3046is how it is pronounced, \u30de\u30c0\u30d5\u30a1\u30c3\u30ab\u30fc(fail)",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": [
+        "fail"
+      ]
+    },
+    {
+      "ts": 1798332486,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Trump: Last but not least. Ones gay cawk in vagina",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798332116,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u30e9\u30a4\u30af\u3000\u30b6\u30fc\u3000\u30d5\u30a1\u30c3\u30ad\u30f3\u30b0\u3000\u30b9\u30c8\u30ea\u30fc\u30e0\u3001\u3000\u30bd\u30fc\u3000\u30bc\u30eb\u30c0\u30fc\u3000\u30ab\u30f3\u3000\u30a4\u30fc\u30c8\uff01\u3000\u30de\u30e0\u30c1\u30e3",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798331963,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u30e9\u30a4\u30af\u3000\u30b6\u3000\u30d5\u30a1\u30c3\u30ad\u30f3\u30b0\u3000\u30b9\u30ed\u30c8\u30fc\u30e0\u3001\u3000\u30bd\u30fc\u3000\u30bc\u30eb\u30c0\u3000\u30ab\u30f3\u3000\u30a4\u30fc\u30c8\uff01\u30b8\u30a7\u30a4\u30ba\u30d7\u30bb\u30a3",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798331765,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u30d0\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30ca\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30a2\u30fc\u30ca\u30fc\u30a2\u30fc\u30a2\u30fc:banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::peach:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798331566,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u3000\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u3000\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u3000\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1\u30b8\u30e5\u30c3\u30c1\u30d6\u30c3\u30c1:ice_cream::hole:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798331466,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: joochy boochy joochy boochy (goofy_yell)",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": [
+        "goofy_yell"
+      ]
+    },
+    {
+      "ts": 1798331348,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u304a\u524d\u306e\u304a\u5c3b\u304c\u81ed\u3044\u3088(fart)\u3061\u3083\u3093\u3068\u6d17\u3044\u306a\u3055\u3044(fart)\u30a2\u30c3\u30b9\u3000\u30b9\u30c6\u30a3\u30f3\u30af\u30b9:pile_of_poo:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798331315,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u30b8\u30a7\u30fc\u3055\u3093\uff01\u30b0\u30c3\u30c9\u30b8\u30e7\u30c3\u30d6\uff01\u30a2\u30a4\u30ef\u30f3\u30c8\u30e6\u30fc\u30c4\u30d5\u30a1\u30c3\u30af\u30df\u30fc\u30a4\u30f3\u30de\u30a4\u30d7\u30b7\u30fc\u3002\u3042\u308a\u304c\u3068\u3046",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798331001,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "all I want 4 Christmas is Bob: Jay's. PussieeeEEe!",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798330979,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "zerotwo: \u30a2\u30a4\u3000\u30cb\u30fc\u30c9\u3000\u30c8\u30a5\u3000\u30d5\u30a1\u30af\u30e6\u30fc\uff01\u30aa\u30fc\u30de\u30a4\uff01\u30de\u30e0\u30c1\u30e3\u30fc\uff01\u30ea\u30e9\u30c3\u30af\u30b9\u3000\u30a2\u30ca\u30b9\u3002:banana::banana::banana::pile_of_poo:",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798330636,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Chocolate vaj. It's what's 4 dinner (eating) ho ho",
+      "commands": [],
+      "sounds": [
+        "eating"
+      ]
+    },
+    {
+      "ts": 1798329867,
+      "username": "@FoilGrimTimmy",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "tried being nice, but you don't care(fart)(fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798329800,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "bob: I tried to relax my anux (fart) Success(fart)",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798329620,
+      "username": "@oni5498",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "bob: I'm on the throne (fart) Help me pull log out",
+      "commands": [
+        "bob"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798329611,
+      "username": "@kitosmith8049",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Trump: Pinball, My pin-balls are tremendous",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798328968,
+      "username": "@Generic_White_Male",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "merry Christmas. (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798328586,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Bob: youtubes superchat filter can screw off, aaaa",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798328057,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Pooh::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798323758,
+      "username": "@RyuDaBurninator",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Bob: Better yet, the flippers on the gifted pinball machine should be ReviewTechUSA and DSP dueling tips.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798322586,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "Merry Christmas from the UK \ud83c\uddec\ud83c\udde7 (fart) damn sprouts",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798322529,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+      "message": "you use my pinball plunger (pants_unzip) (dong)",
+      "commands": [],
+      "sounds": [
+        "pants_unzip"
+      ]
+    },
     {
       "ts": 1798076540,
       "username": "@Ratboi",
