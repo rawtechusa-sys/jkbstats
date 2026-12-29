@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1798333952,
+  "updated_ts": 1798509714,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -553,33 +553,34 @@
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
     "youtube_is_broken_jkb_streams_2025-10-30_205645",
     "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
-    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
   ],
   "commands": {
     "xijinping": 243,
     "biden": 91,
     "witch": 573,
-    "spooky": 73,
+    "spooky": 75,
     "trickster": 103,
     "kratos": 26,
-    "asmr": 184,
+    "asmr": 188,
     "obama": 70,
     "confirmed": 2,
-    "warmy": 623,
+    "warmy": 628,
     "emoguy": 20,
     "baymax": 132,
     "trump": 587,
-    "girlfriend": 89,
+    "girlfriend": 91,
     "story": 1,
     "forrest": 209,
     "point": 1,
     "kid": 1,
     "batman": 8,
-    "glorious": 104,
+    "glorious": 106,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 422,
-    "bob": 1423,
+    "dsp": 424,
+    "bob": 1424,
     "jkb": 116,
     "glados": 191,
     "king": 1,
@@ -596,10 +597,10 @@
     "idea": 7,
     "jingle_bells": 16,
     "it": 4,
-    "beauty": 81,
+    "beauty": 84,
     "alanwake": 109,
     "narrator": 63,
-    "pooh": 190,
+    "pooh": 193,
     "mark": 65,
     "bateman": 25,
     "brok": 7,
@@ -613,11 +614,11 @@
     "yacht": 1,
     "security": 1,
     "stewiegriffin": 5,
-    "chewbacca": 9,
+    "chewbacca": 10,
     "doom": 60,
     "qtv": 29,
     "dream": 54,
-    "alto": 14,
+    "alto": 17,
     "rtu": 1,
     "stop": 1,
     "galdos": 1,
@@ -626,7 +627,7 @@
     "ghostface": 16,
     "chills": 14,
     "deepthi": 5,
-    "spongebob": 22,
+    "spongebob": 23,
     "hikari": 22,
     "kanye": 2,
     "obiwan": 10,
@@ -641,7 +642,7 @@
     "hasan": 1,
     "plug": 1,
     "tip": 2,
-    "santa": 15,
+    "santa": 16,
     "phil": 13,
     "fact": 5,
     "berries": 1,
@@ -6552,9 +6553,319 @@
       "segments": null,
       "source_vod_id": "nMnbeN6-r2k",
       "source_platform": "youtube"
+    },
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413": {
+      "title": "AI IS COMING FOR RETRO GAMING?! \ud83e\udd16 | JKB Streams",
+      "start_ts": 1798494253,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "uFkqQCDCvxc",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798507814,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Girlfriend: Yo daddy j chill Im a get u bricked up",
+      "commands": [
+        "girlfriend"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798507089,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Warmy: Bananas. Glorious: Bananas. Spooky: Bananas",
+      "commands": [
+        "warmy",
+        "glorious",
+        "spooky"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506983,
+      "username": "@kitosmith8049",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "asmr: play mistee for me",
+      "commands": [
+        "asmr"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506957,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "bob: Oh yes Richie is ready to suck and fuck",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506808,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "asmr: Whisper me your social security number",
+      "commands": [
+        "asmr"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506726,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "asmr: Im going 2 whisper sweet red flags 2 u now j",
+      "commands": [
+        "asmr"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506579,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Girlfriend: Suck a Banana for satan. Ready Jay?",
+      "commands": [
+        "girlfriend"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506528,
+      "username": "@Ryft7",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Alto: I dropped my wallet down by the river",
+      "commands": [
+        "alto"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506501,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "asmr: Banana Banana Banana Banana Banana",
+      "commands": [
+        "asmr"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506471,
+      "username": "@RawrDakota",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "alto: we have all lost our minds",
+      "commands": [
+        "alto"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506402,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "spongebob: Banana Banana Banana Red Flags",
+      "commands": [
+        "spongebob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506390,
+      "username": "@Marti2003",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Chewbacca: banana I want",
+      "commands": [
+        "chewbacca"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506298,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": ":triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: Warmy: Banana pies",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506292,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "alto: banana",
+      "commands": [
+        "alto"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506247,
+      "username": "@Ryft7",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Warmy: Richard massuchi sweet Mary Jane\u2019s addition",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506163,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "glorious: banana",
+      "commands": [
+        "glorious"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506082,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "spooky: Banana",
+      "commands": [
+        "spooky"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798506030,
+      "username": "@RawrDakota",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "warmy: banana",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798505820,
+      "username": "@Marti2003",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "warmy: la la la la la la la la la la la la asssss",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798504759,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "pooh: Like the fucking stream as I eat bananas",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798504498,
+      "username": "@SpooksterVibes",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "dsp: Listen Santa donations have been light can you bring me money next Christmas to help keep my career going? santa: How about you bend over and give me a proper contribution in my ass.",
+      "commands": [
+        "dsp",
+        "santa"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798502353,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Pooh::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798502149,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Pooh::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798500275,
+      "username": "@gina9i",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Beauty: The Shet he sayin is nasty",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798500154,
+      "username": "@gina9i",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Beauty: Reasons i say what the Phuck is goins on",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798499896,
+      "username": "@gina9i",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "Beauty: I mean i say what the Phuck is goins on :grinning_squinting_face:",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798495580,
+      "username": "@niallwilliamson3540",
+      "platform": "youtube",
+      "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+      "message": "DSP: I got anal beads for Christmas. Me and Kat lllllllllooooooooooooovvvvvvvvvvvvvvveeeeeeeeeeeeeeeeeeeeee iiiiiiiiiiiiiiiiiiiiiiiittttttttttttttt.",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1798333700,
       "username": "@oni5498",
