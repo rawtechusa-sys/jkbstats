@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798333957,
+  "updated_ts": 1798509719,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -553,7 +553,8 @@
     "you_wont_believe_this_jkb_streams_2025-08-28_195237",
     "youtube_is_broken_jkb_streams_2025-10-30_205645",
     "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
-    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+    "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -6075,6 +6076,16 @@
       "segments": null,
       "source_vod_id": "nMnbeN6-r2k",
       "source_platform": "youtube"
+    },
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413": {
+      "title": "AI IS COMING FOR RETRO GAMING?! \ud83e\udd16 | JKB Streams",
+      "start_ts": 1798494253,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "uFkqQCDCvxc",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -9181,6 +9192,14 @@
       }
     ],
     "GlamerousFrog": [
+      {
+        "ts": 1798497309,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Got my sister a retro handheld with 25k games",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1797726063,
         "type": "superchat",
@@ -17875,6 +17894,22 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1798506127,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "check your dm",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798495725,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Dump her and fuck jay is my advice :Pooh It's hard",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798327044,
         "type": "superchat",
@@ -42008,6 +42043,14 @@
     ],
     "DarthOmegas": [
       {
+        "ts": 1798495263,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 29 months",
+        "message": "proves we dont push the tech we have to the limits, and just buy the flashy new shit we dont need just to consume for papa Corpo",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798065989,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -65522,6 +65565,22 @@
     ],
     "towerdragon4487": [
       {
+        "ts": 1798498308,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "so I meant Arctic expeditions with JKB. Let's go.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798498186,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Arctic expeditions with job jets go",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798075791,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -79643,6 +79702,166 @@
       }
     ],
     "SpooksterVibes": [
+      {
+        "ts": 1798507447,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Listen play games naked to keep us entertained",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798507330,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Listen send 100 dollars to everyone in chat",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506957,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "bob: Oh yes Richie is ready to suck and fuck",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506808,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "asmr: Whisper me your social security number",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506579,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Girlfriend: Suck a Banana for satan. Ready Jay?",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506501,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "asmr: Banana Banana Banana Banana Banana",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506402,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "spongebob: Banana Banana Banana Red Flags",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506082,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "spooky: Banana",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798505891,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": ":triangular_flag::triangular_flag::triangular_flag::triangular_flag::triangular_flag::triangular_flag::triangular_flag::triangular_flag::triangular_flag::triangular_flag:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798505831,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Hand jobs all around for friends of Jay",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798505664,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Listen ban me then sell my soul to satan",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798505260,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Now the real question is when can I haunt you in person again",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504913,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The avengers of the slow school bus organization",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504759,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "pooh: Like the fucking stream as I eat bananas",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504649,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": ":cat2::cat2::cat2::cat2::cat2::cat2::cat2::cat2::cat2::cat2:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504498,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "dsp: Listen Santa donations have been light can you bring me money next Christmas to help keep my career going? santa: How about you bend over and give me a proper contribution in my ass.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504233,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "O Satana gloriose, tibi optamus Christi Natalem laetum et annum novum felicem; nunc ergo futuamus et fellamus, ut annum novum ineamus. Amen.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504058,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I need that money dont be poor make contributions",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798503939,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Santa needs memberships to gift the children for next Christmas",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798503650,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Listen I have been on a mental roller coaster due to the holidays and a crisis with a friend but I'm still here. Now lets put baby new year in the microwave to finish off the chaos of this year.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1797631895,
         "type": "superchat",
@@ -94778,6 +94997,14 @@
     ],
     "Enraged-Gecko": [
       {
+        "ts": 1798503210,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "This isn\u2019t the KayNubbs variety hour. If you don\u2019t like the vibe, please leave. We\u2019re tired of your drunken bullshit.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798072572,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -101476,6 +101703,22 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1798502260,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 31 months",
+        "message": "Listen, I genuinely enjoy the show, try to make the support when I can. Youve gottn me thru some rough times. Disc has helped break me out of my shell",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798502149,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798072277,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -107069,6 +107312,38 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1798509124,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "objects in va-gina may smaller then they appear",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506292,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "alto: banana",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506163,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "glorious: banana",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798501312,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "i'm awake now fire me and restart the stream",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798331466,
         "type": "superchat",
@@ -122562,6 +122837,14 @@
     ],
     "XoHooftyOx": [
       {
+        "ts": 1798495887,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "Wow buddy spends $13.99 to send a message he could have saved that for a pc upgrade",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1793481348,
         "type": "membership",
         "amount_usd": 1.99,
@@ -130926,6 +131209,14 @@
     ],
     "jaieroc": [
       {
+        "ts": 1798495662,
+        "type": "superchat",
+        "amount_usd": 10.04,
+        "amount_raw": "CA$13.99",
+        "message": "Hey, I\u2019m hoping this is a safe space. I\u2019m trying to upgrade my PC and your sister won\u2019t let me \u201cwE dOnT hAvE tHe MoNeY\u201d. Like wtf is even that?! Any words of advice?",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798330500,
         "type": "superchat",
         "amount_usd": 3.59,
@@ -131793,6 +132084,22 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1798509515,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Stay tuned for objects in vagina Part 3, tomorrow",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798509291,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I challenge u 2 a dik wrestling contest. Ejaculate",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798333837,
         "type": "superchat",
@@ -160204,6 +160511,14 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1798494892,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 26 months",
+        "message": "here for the hair manipulation and to preyed on and I am all out of gum.. :red_heart:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798323348,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -179082,6 +179397,30 @@
     ],
     "rtusburritoeattingbrother": [
       {
+        "ts": 1798507869,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "MK Klassic Kollection that has cross play",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798499507,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Retroid Pocket Duo is cheaper and is dual screen",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798499290,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "Odin 2 Portal Base is like $250 plays PS2 + PC Gam",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1797724695,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -181003,6 +181342,30 @@
       }
     ],
     "Ryft7": [
+      {
+        "ts": 1798506528,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Alto: I dropped my wallet down by the river",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506247,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Warmy: Richard massuchi sweet Mary Jane\u2019s addition",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798505923,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Warmy:robo tuberculosis New York white nose powder",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1797720906,
         "type": "superchat",
@@ -202374,6 +202737,38 @@
     ],
     "RawrDakota": [
       {
+        "ts": 1798506471,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "alto: we have all lost our minds",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506030,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "warmy: banana",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798504348,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": ":banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798496307,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798324586,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -222832,6 +223227,22 @@
     ],
     "timmarcoux": [
       {
+        "ts": 1798502353,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana::banana:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798502149,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse::horse:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798328057,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -226926,6 +227337,22 @@
     ],
     "jeffery-tucker": [
       {
+        "ts": 1798496982,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Check the polite chat for a photo of my records.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798496356,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "WERWULF KICKS SO MUCH ASS! I think it traumatized the dude sitting next to me.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1797547954,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -227095,6 +227522,14 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1798495580,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "DSP: I got anal beads for Christmas. Me and Kat lllllllllooooooooooooovvvvvvvvvvvvvvveeeeeeeeeeeeeeeeeeeeee iiiiiiiiiiiiiiiiiiiiiiiittttttttttttttt.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798322586,
         "type": "superchat",
@@ -234167,6 +234602,30 @@
       }
     ],
     "Webbz517": [
+      {
+        "ts": 1798501745,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798501735,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798500566,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 29 months",
+        "message": "Should test Ai port vs emulation on retro systems",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1796944035,
         "type": "superchat",
@@ -253896,6 +254355,14 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1798497972,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Do you ever go to Santa's yard sale in January where he sales all the leftover toys and wooden crosses the elves make in the off season? Oh Canada.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798065170,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -269080,6 +269547,22 @@
     ],
     "Marti2003": [
       {
+        "ts": 1798506390,
+        "type": "superchat",
+        "amount_usd": 2.3,
+        "amount_raw": "\u20ac2.00",
+        "message": "Chewbacca: banana I want",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798505820,
+        "type": "superchat",
+        "amount_usd": 2.3,
+        "amount_raw": "\u20ac2.00",
+        "message": "warmy: la la la la la la la la la la la la asssss",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1793992151,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -275992,6 +276475,14 @@
     ],
     "dan_evilrobot": [
       {
+        "ts": 1798497926,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "There is a funny clip, 2 drunk guys who are bugging the moose in the moose, obviously attacked them that was funny.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798067945,
         "type": "superchat",
         "amount_usd": 3.59,
@@ -278361,6 +278852,14 @@
       }
     ],
     "KayNubbs": [
+      {
+        "ts": 1798504004,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Tip for reading that whole number correctly",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798333135,
         "type": "giftmembership",
@@ -285372,6 +285871,14 @@
     ],
     "RyuDaBurninator": [
       {
+        "ts": 1798502723,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I miss the days when jay put on an animal onesie and did the helicopter.",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798332581,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -286071,6 +286578,30 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1798495056,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "speaking of AI check your DMs :rolling_on_the_floor_laughing::rolling_on_the_floor_laughing::rolling_on_the_floor_laughing:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798494495,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798494311,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Let\u2019s go!!!",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798074508,
         "type": "superchat",
@@ -290263,6 +290794,30 @@
       }
     ],
     "pixelboy83": [
+      {
+        "ts": 1798499789,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "did u strip our mods? cant say certain things on supper chat now or did jay go woke and blocked curse words lol",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798499702,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "your phone sounds sexy that I wanna do her",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798499136,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "jay tickle and twist my nipples & slap my bum",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798072181,
         "type": "superchat",
@@ -298271,6 +298826,14 @@
       }
     ],
     "stormtrooper421": [
+      {
+        "ts": 1798508591,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798322583,
         "type": "giftmembership",
@@ -306418,6 +306981,14 @@
     ],
     "greenmind924": [
       {
+        "ts": 1798494354,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798332571,
         "type": "gift",
         "amount_usd": null,
@@ -306851,6 +307422,14 @@
       }
     ],
     "JQR0666": [
+      {
+        "ts": 1798503251,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Was vapist on stream?, barely any Gifted Sub",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1797989885,
         "type": "membership",
@@ -307389,6 +307968,38 @@
       }
     ],
     "Gamerfreak-MLP-Lover20248": [
+      {
+        "ts": 1798507814,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Girlfriend: Yo daddy j chill Im a get u bricked up",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798507089,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Warmy: Bananas. Glorious: Bananas. Spooky: Bananas",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506726,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "asmr: Im going 2 whisper sweet red flags 2 u now j",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798506298,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": ":triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: :triangular_flag: Warmy: Banana pies",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798331073,
         "type": "superchat",
@@ -323824,6 +324435,14 @@
     ],
     "apks94": [
       {
+        "ts": 1798496762,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 12 months",
+        "message": "one year! woo!",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1793993611,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -331088,6 +331707,38 @@
     ],
     "gina9i": [
       {
+        "ts": 1798500275,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Beauty: The Shet he sayin is nasty",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798500154,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Beauty: Reasons i say what the Phuck is goins on",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798499896,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Beauty: I mean i say what the Phuck is goins on :grinning_squinting_face:",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798497977,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "its funny the tryin to ban A I after its too late",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
         "ts": 1798074503,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -331425,6 +332076,22 @@
       }
     ],
     "kitosmith8049": [
+      {
+        "ts": 1798506983,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "asmr: play mistee for me",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
+      {
+        "ts": 1798497999,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1798331015,
         "type": "superchat",
@@ -332243,6 +332910,14 @@
       }
     ],
     "Mr.Awesome0513": [
+      {
+        "ts": 1798507710,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "MK11 is cross platform. More people can play",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      },
       {
         "ts": 1795051524,
         "type": "membership",
@@ -352182,6 +352857,16 @@
         "amount_raw": "Member",
         "message": "Welcome to Legend!",
         "stream_id": "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719"
+      }
+    ],
+    "TheBabyJesuss": [
+      {
+        "ts": 1798504319,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
       }
     ]
   }
