@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798509739,
+  "updated_ts": 1798594077,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -271,6 +271,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+    },
+    {
+      "ts": 1798593965,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
     }
   ]
 }
