@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1798509714,
+  "updated_ts": 1798594050,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -554,7 +554,8 @@
     "youtube_is_broken_jkb_streams_2025-10-30_205645",
     "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
-    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
   ],
   "commands": {
     "xijinping": 243,
@@ -566,7 +567,7 @@
     "asmr": 188,
     "obama": 70,
     "confirmed": 2,
-    "warmy": 628,
+    "warmy": 629,
     "emoguy": 20,
     "baymax": 132,
     "trump": 587,
@@ -580,11 +581,11 @@
     "ghosthost": 2,
     "miketyson": 5,
     "dsp": 424,
-    "bob": 1424,
+    "bob": 1425,
     "jkb": 116,
     "glados": 191,
     "king": 1,
-    "pirate": 120,
+    "pirate": 121,
     "jay": 17,
     "weeknd": 10,
     "zerotwo": 199,
@@ -597,8 +598,8 @@
     "idea": 7,
     "jingle_bells": 16,
     "it": 4,
-    "beauty": 84,
-    "alanwake": 109,
+    "beauty": 85,
+    "alanwake": 110,
     "narrator": 63,
     "pooh": 193,
     "mark": 65,
@@ -675,7 +676,7 @@
     "announcement": 2,
     "wimsy": 4,
     "shapiro": 4,
-    "vega": 19,
+    "vega": 20,
     "advice": 2,
     "adonis": 1,
     "terrifyingbob": 1,
@@ -689,7 +690,7 @@
     "sagiri": 3,
     "vomit": 20,
     "times": 1,
-    "eminem": 12,
+    "eminem": 13,
     "announcer": 8,
     "hal9000": 12,
     "linus": 11,
@@ -920,7 +921,7 @@
     "xxijinping": 1
   },
   "sounds": {
-    "fart": 1204,
+    "fart": 1205,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -6563,9 +6564,98 @@
       "segments": null,
       "source_vod_id": "uFkqQCDCvxc",
       "source_platform": "youtube"
+    },
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322": {
+      "title": "SONY PLAYSTATION WANTS YOUR DATA TO TRAIN AI?! | JKB Streams",
+      "start_ts": 1798582402,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "o6QlizX6bNY",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798593817,
+      "username": "@gina9i",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "Beauty: Put your Pen hist Up last guy",
+      "commands": [
+        "beauty"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798592580,
+      "username": "@DemolitionDaddy",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "Pirate: Choo Choo (fart)",
+      "commands": [
+        "pirate"
+      ],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798589319,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "Eminem: Don\u2019t be recalling me, you bitch ass punk!",
+      "commands": [
+        "eminem"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798588710,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "Alanwake: Then Jay realized, his career was over before it started. He\u2019d have 2 take comfort n da memories of NightBreaker\u2019s superchats & paper plates",
+      "commands": [
+        "alanwake"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798587482,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "Bob: Massive cawks & small cawks. Small 1 is beter",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798587465,
+      "username": "@Marti2003",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "warmy: wish you a good 2027 and peace man",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798585224,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+      "message": "Vega: SuperStation\u2019s cool 4 nostalgia, but honestly I get more mileage outta modded PS1 Mini bought a few years ago since it can uprez games 4 big TVs",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1798507814,
       "username": "@Gamerfreak-MLP-Lover20248",
