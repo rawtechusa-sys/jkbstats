@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798509729,
+  "updated_ts": 1798594066,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -554,7 +554,8 @@
     "nintendos_zelda_movie_trailer_has_arrived_what_do_we_think_jkb_streams_2026-12-22_215423",
     "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
-    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -6086,21 +6087,41 @@
       "segments": null,
       "source_vod_id": "uFkqQCDCvxc",
       "source_platform": "youtube"
+    },
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322": {
+      "title": "SONY PLAYSTATION WANTS YOUR DATA TO TRAIN AI?! | JKB Streams",
+      "start_ts": 1798582402,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "o6QlizX6bNY",
+      "source_platform": "youtube"
     }
   },
   "users": {
     "Mr.Awesome0513": {
       "platforms": {
         "youtube": {
-          "status": "active",
-          "since": 1794608956.202038,
+          "status": "banned",
+          "since": 1798587144,
           "expires_ts": null,
-          "bans": 3,
+          "bans": 4,
           "timeouts": 0,
           "user_id": "UCEhPgmH_vzGJ3FGCYpf5qFA"
         }
       },
       "events": [
+        {
+          "ts": 1798587144,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+        },
         {
           "ts": 1794608956,
           "platform": "youtube",
@@ -6423,14 +6444,35 @@
       "platforms": {
         "youtube": {
           "status": "active",
-          "since": 1797987922.625812,
+          "since": 1798592322.757268,
           "expires_ts": null,
-          "bans": 6,
+          "bans": 7,
           "timeouts": 0,
           "user_id": "UCIMf0YmeZHcsaMoL4stBQ6w"
         }
       },
       "events": [
+        {
+          "ts": 1798592322,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+          "inferred": true
+        },
+        {
+          "ts": 1798592220,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+        },
         {
           "ts": 1797987922,
           "platform": "youtube",
