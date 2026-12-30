@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798509719,
+  "updated_ts": 1798594055,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -554,7 +554,8 @@
     "youtube_is_broken_jkb_streams_2025-10-30_205645",
     "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
-    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+    "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -6085,6 +6086,16 @@
       "archive_start_ts": null,
       "segments": null,
       "source_vod_id": "uFkqQCDCvxc",
+      "source_platform": "youtube"
+    },
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322": {
+      "title": "SONY PLAYSTATION WANTS YOUR DATA TO TRAIN AI?! | JKB Streams",
+      "start_ts": 1798582402,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "o6QlizX6bNY",
       "source_platform": "youtube"
     }
   },
@@ -42042,6 +42053,22 @@
       }
     ],
     "DarthOmegas": [
+      {
+        "ts": 1798586960,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "play starfield with dlss5 injector beautiful",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798584898,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "listen Gta VI needs to hurry seen a katamari mod",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798495263,
         "type": "membership",
@@ -101703,6 +101730,14 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1798583587,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "As fkn annoying as it is. It's not like our phones and other smart devices haven't been doing this for years. Shit I know my phone has been doing it",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798502260,
         "type": "membership",
         "amount_usd": 1.99,
@@ -107312,6 +107347,30 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1798590113,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "hey remember when ones said he'd gift 100 subs",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798588514,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "listen theres chargebacks all around for my",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798583029,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "package update cureentl;y at toronto airport awaiting customs clearance and of course sony said nothing because they knew it would cause a roit",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798509124,
         "type": "superchat",
@@ -124113,6 +124172,14 @@
     ],
     "Juicyb00ch": [
       {
+        "ts": 1798589279,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798078155,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -132084,6 +132151,54 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1798587856,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Can u plow each other N space? If not, 0 out of 10",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798587482,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: Massive cawks & small cawks. Small 1 is beter",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798587060,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I wood take the toilet plunger in the ass with you",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798584208,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The eye of Sauron used 2 watch Gandalf master bait",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798583875,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Yor car spies on u & sends drive data to insurance",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798583790,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "George Orwell was rite the hole time. 1984 is here",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798509515,
         "type": "superchat",
@@ -160511,6 +160626,14 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1798585130,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798494892,
         "type": "membership",
         "amount_usd": 1.99,
@@ -175397,6 +175520,14 @@
     ],
     "devinlyda": [
       {
+        "ts": 1798593096,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1797728384,
         "type": "superchat",
         "amount_usd": 4.99,
@@ -181342,6 +181473,14 @@
       }
     ],
     "Ryft7": [
+      {
+        "ts": 1798588462,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Warmy:robo tuberculosis New York white nose powder",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798506528,
         "type": "superchat",
@@ -199575,6 +199714,30 @@
     ],
     "Ones2Cents": [
       {
+        "ts": 1798589581,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798588463,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "If someone seriously wants to play I will buy a Copy for them as well",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798584142,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I make Ai Models and forced opt in pisses me off",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798081169,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -202736,6 +202899,38 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1798592213,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Buffalo Bill is a baby who apperenetly cant handle the crap being thrown back at him. Zero respect for that kind of pansy behavior.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798590939,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Did you get veal today?",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798590475,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Shroom looks like the type of person that would shit in a sock cause he's too lazy to walk to the bathroom.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798586107,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798506471,
         "type": "superchat",
@@ -227523,6 +227718,14 @@
     ],
     "niallwilliamson3540": [
       {
+        "ts": 1798583748,
+        "type": "superchat",
+        "amount_usd": 6.74,
+        "amount_raw": "\u00a34.99",
+        "message": "Jay I\u2019m playing Donkey Kong Bananza. Never realised that DK looks like the lot lizard himself Rich. Eat da poopoo.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798495580,
         "type": "superchat",
         "amount_usd": 6.74,
@@ -235326,6 +235529,38 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1798592930,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Eggers new movie is Patagonia about Bigfoot",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798592469,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay I write my donated memberships off on taxes",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798591884,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "You're looking more like Bigfoot every day",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798583942,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Goodnite mom Goodnite Dad Goodnight Sony Asian man",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798333208,
         "type": "superchat",
@@ -254355,6 +254590,46 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1798592532,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798590770,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "The guy in the yellow looks like he struck out when he offered his raw candy to the kids at the park he pulled out his pocket. No wrapper. Just raw.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798589400,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Black Sheep has a giveaway going on. Free bitches.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798587279,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "The game has a fuckable med kit you can pee on.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798586953,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Black Sheep scratches his balls during his streams",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798497972,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -269547,6 +269822,14 @@
     ],
     "Marti2003": [
       {
+        "ts": 1798587465,
+        "type": "superchat",
+        "amount_usd": 2.3,
+        "amount_raw": "\u20ac2.00",
+        "message": "warmy: wish you a good 2027 and peace man",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798506390,
         "type": "superchat",
         "amount_usd": 2.3,
@@ -272128,6 +272411,14 @@
       }
     ],
     "QHuffer": [
+      {
+        "ts": 1798592401,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1797631520,
         "type": "membership",
@@ -274744,6 +275035,14 @@
       }
     ],
     "DemolitionDaddy": [
+      {
+        "ts": 1798592580,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pirate: Choo Choo (fart)",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798073337,
         "type": "superchat",
@@ -278852,6 +279151,14 @@
       }
     ],
     "KayNubbs": [
+      {
+        "ts": 1798584324,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "ai be able to tell which YT channels rich flags",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798504004,
         "type": "superchat",
@@ -285871,6 +286178,14 @@
     ],
     "RyuDaBurninator": [
       {
+        "ts": 1798592552,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798502723,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -286578,6 +286893,30 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1798592844,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798592683,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798591942,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I hope there is a New Years Eve cheesecake",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798495056,
         "type": "superchat",
@@ -298827,6 +299166,14 @@
     ],
     "stormtrooper421": [
       {
+        "ts": 1798592502,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798508591,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -306024,6 +306371,14 @@
       }
     ],
     "Gamermeetsworld": [
+      {
+        "ts": 1798592658,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Last Tuesday of 2026",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798062715,
         "type": "superchat",
@@ -330903,6 +331258,62 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1798592492,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798589319,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Eminem: Don\u2019t be recalling me, you bitch ass punk!",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798588710,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Alanwake: Then Jay realized, his career was over before it started. He\u2019d have 2 take comfort n da memories of NightBreaker\u2019s superchats & paper plates",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798585224,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Vega: SuperStation\u2019s cool 4 nostalgia, but honestly I get more mileage outta modded PS1 Mini bought a few years ago since it can uprez games 4 big TVs",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798584262,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Forced opt in is also bad way to try and get laid.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798583541,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "PSN users should collectively bad mouth Sony constantly on mic for the next few months, which should hopefully train AI to talk shit about Sony too.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798583203,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Sony wants your audio & Jay\u2019s pussy, for science!!",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
         "ts": 1798067924,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -331706,6 +332117,30 @@
       }
     ],
     "gina9i": [
+      {
+        "ts": 1798593817,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Beauty: Put your Pen hist Up last guy",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798592552,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
+      {
+        "ts": 1798592438,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "the world could not express... huh.. i forgot :grinning_squinting_face:",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798500275,
         "type": "superchat",
@@ -352850,6 +353285,14 @@
       }
     ],
     "joshua7061": [
+      {
+        "ts": 1798584551,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 18 months",
+        "message": "Feel like ive been out of the loop the last 3 months. Sorry. Please re cap everything, day by day, minuite by minuite. Please begin right now do now.",
+        "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+      },
       {
         "ts": 1798324282,
         "type": "membership",
