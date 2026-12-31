@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798594077,
+  "updated_ts": 1798679133,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -277,6 +277,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+    },
+    {
+      "ts": 1798678946,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "off_the_rails_slop_jkb_streams_2026-12-30_212954"
     }
   ]
 }
