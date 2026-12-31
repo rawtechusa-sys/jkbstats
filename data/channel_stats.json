@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798594064,
+  "updated_ts": 1798679117,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -555,7 +555,8 @@
     "merry_christmas_everyone_jkb_streams_2026-12-23_214121",
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
     "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
-    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322"
+    "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
+    "off_the_rails_slop_jkb_streams_2026-12-30_212954"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10528,6 +10529,24 @@
       "avg_viewers": 100.43,
       "avg_chat_mpm": 10.97,
       "avg_active_chatters": 21.01,
+      "percent_paused": null
+    },
+    "off_the_rails_slop_jkb_streams_2026-12-30_212954": {
+      "stream_id": "off_the_rails_slop_jkb_streams_2026-12-30_212954",
+      "title": "OFF THE RAILS SLOP! | JKB Streams",
+      "start_ts": 1798666194,
+      "end_ts": 1798678946,
+      "duration_sec": 12752,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 180.9,
+      "donation_count": 59,
+      "donations_per_min": 0.8512,
+      "peak_viewers": 104,
+      "avg_viewers": 82.16,
+      "avg_chat_mpm": 8.03,
+      "avg_active_chatters": 16.47,
       "percent_paused": null
     }
   }
