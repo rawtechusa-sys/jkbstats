@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798679133,
+  "updated_ts": 1798780700,
   "snapshots": [
     {
       "ts": 1789872452,
@@ -283,6 +283,12 @@
       "count": 62200,
       "source": "snapshot",
       "stream_id": "off_the_rails_slop_jkb_streams_2026-12-30_212954"
+    },
+    {
+      "ts": 1798780539,
+      "count": 62200,
+      "source": "snapshot",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
     }
   ]
 }
