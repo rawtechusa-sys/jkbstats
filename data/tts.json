@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_ts": 1798679099,
+  "updated_ts": 1798780673,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -556,22 +556,23 @@
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
     "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
     "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
-    "off_the_rails_slop_jkb_streams_2026-12-30_212954"
+    "off_the_rails_slop_jkb_streams_2026-12-30_212954",
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
   ],
   "commands": {
     "xijinping": 243,
     "biden": 92,
-    "witch": 573,
+    "witch": 574,
     "spooky": 75,
     "trickster": 103,
     "kratos": 26,
     "asmr": 188,
     "obama": 70,
     "confirmed": 2,
-    "warmy": 629,
+    "warmy": 630,
     "emoguy": 20,
     "baymax": 132,
-    "trump": 588,
+    "trump": 595,
     "girlfriend": 91,
     "story": 1,
     "forrest": 209,
@@ -581,15 +582,15 @@
     "glorious": 106,
     "ghosthost": 2,
     "miketyson": 5,
-    "dsp": 425,
-    "bob": 1427,
+    "dsp": 426,
+    "bob": 1434,
     "jkb": 116,
     "glados": 191,
     "king": 1,
     "pirate": 121,
     "jay": 17,
     "weeknd": 10,
-    "zerotwo": 204,
+    "zerotwo": 205,
     "grandpa": 42,
     "dreamcast": 118,
     "membership": 1,
@@ -597,12 +598,12 @@
     "knuckles": 44,
     "isabelle": 3,
     "idea": 7,
-    "jingle_bells": 16,
+    "jingle_bells": 17,
     "it": 4,
     "beauty": 86,
     "alanwake": 110,
     "narrator": 63,
-    "pooh": 196,
+    "pooh": 197,
     "mark": 65,
     "bateman": 25,
     "brok": 7,
@@ -677,7 +678,7 @@
     "announcement": 2,
     "wimsy": 4,
     "shapiro": 4,
-    "vega": 20,
+    "vega": 22,
     "advice": 2,
     "adonis": 1,
     "terrifyingbob": 1,
@@ -686,12 +687,12 @@
     "parody": 1,
     "redwings": 1,
     "narator": 1,
-    "optimus_prime": 7,
+    "optimus_prime": 8,
     "request": 1,
     "sagiri": 3,
     "vomit": 20,
     "times": 1,
-    "eminem": 13,
+    "eminem": 14,
     "announcer": 8,
     "hal9000": 12,
     "linus": 11,
@@ -922,7 +923,7 @@
     "xxijinping": 1
   },
   "sounds": {
-    "fart": 1207,
+    "fart": 1209,
     "burp": 67,
     "laughter": 2,
     "boowomp": 41,
@@ -961,7 +962,7 @@
     "eating": 12,
     "ohmygawd": 27,
     "baby_cry2": 1,
-    "kiss": 34,
+    "kiss": 35,
     "baby_cry1": 3,
     "smw_coin": 4,
     "yahoo": 14,
@@ -976,12 +977,12 @@
     "bong": 19,
     "gunshot": 23,
     "whipcrack": 21,
-    "oof": 14,
+    "oof": 15,
     "fbi_open_up": 10,
     "gun": 26,
     "twitch_bits": 2,
     "gaster": 17,
-    "slow_clap": 107,
+    "slow_clap": 108,
     "door_open": 5,
     "gasp_female": 10,
     "door_close": 6,
@@ -6585,9 +6586,319 @@
       "segments": null,
       "source_vod_id": "R0-ej9O9UGk",
       "source_platform": "youtube"
+    },
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812": {
+      "title": "12 HOURS OF CHAOS, GAMING & EVERYTHING ELSE! | JKB Streams",
+      "start_ts": 1798743492,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "LcUEvelUAm8",
+      "source_platform": "youtube"
     }
   },
   "messages": [
+    {
+      "ts": 1798780275,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: Nothing like two men phucking on New Years",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798780180,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Bob: My Micro cawk is bursting! EEeeeeeeeeeeeEeee!",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798779991,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: Luv the Booch. Fireworks N the Booch pussie",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798779551,
+      "username": "@ZeroPointWaveTX",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: 3... 2... 1... missiles launched, bye noobs",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798779505,
+      "username": "@DemolitionDaddy",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Pirate:I can\u2019t hold it! I\u2019m gonna chum! (Fart) R",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798779368,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "DSP: I\u2019m gonna have a gigantic explosion of satisfaction",
+      "commands": [
+        "dsp"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798777869,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: All a hoax Fake AI slop. He never 8 poutine",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798777812,
+      "username": "@timmarcoux",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Pooh: :banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana:",
+      "commands": [
+        "pooh"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798773832,
+      "username": "@Mysterr_E",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "It's a stream with Fat Mike from NOFX and Al Jourgensen of Ministry. Happy New Year to you both. How about U2 give us a kiss at midnight? (kiss) (oof)",
+      "commands": [],
+      "sounds": [
+        "kiss",
+        "oof"
+      ]
+    },
+    {
+      "ts": 1798773591,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Maybe he's sleepin while the turds fall out (fart)",
+      "commands": [],
+      "sounds": [
+        "fart"
+      ]
+    },
+    {
+      "ts": 1798770739,
+      "username": "@astrozombies751",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: If you actually stream for 72 hours straight, I will shove my 8 inch caulk down Vpaists throat",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798769869,
+      "username": "@TimboSlice6590",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "bob: Ummmm ehhh where did the load go?",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798769513,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Bob: J mite B dumb but he's stil smarter than Rich",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798767664,
+      "username": "@theshinynickell",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Jingle_bells: vapist is off the rails",
+      "commands": [
+        "jingle_bells"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798767441,
+      "username": "@Marti2003",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Optimus_prime: Happy new year guys!! Autobots go!!",
+      "commands": [
+        "optimus_prime"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798766449,
+      "username": "@RawrDakota",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "warmy: fuck fuck fuck",
+      "commands": [
+        "warmy"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798766220,
+      "username": "@astrozombies751",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: alright, time to whip out my cock (pants unzip) (slow_clap)",
+      "commands": [
+        "trump"
+      ],
+      "sounds": [
+        "slow_clap"
+      ]
+    },
+    {
+      "ts": 1798764752,
+      "username": "@violationentertainment",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Zerotwo: \u97d3,\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u3092\u30c3\u3093\u3093\u30c3\u3093\u30fc\u30c3\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u30c3\u3093",
+      "commands": [
+        "zerotwo"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798760463,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Trump: No poutine allowed in USA cuz it\u2019s gay AF.",
+      "commands": [
+        "trump"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798760015,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Bob: So you caught raccoons at the dump as a kid?",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798758813,
+      "username": "@woody4077",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "witch: listen dragging your bodies is too much work also its not my fault that canada post was on strike now buy me Christmas present also enjoy the lumibricks set i told you it was perfect for you",
+      "commands": [
+        "witch"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798755556,
+      "username": "@Gamerfreak-MLP-Lover20248",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Bob: Vapist nos his stuff:banana: :triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::mouse2:",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798755405,
+      "username": "@Night_Breaker",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "bob: Mr. Masucci phuks tight pussies & gay rectums",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798750752,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Vega: Listen, start sub goal for boat, reach the goal and get the boat, then livestream from the boat to show us where you dump the bodies. Let\u2019s go!",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798750390,
+      "username": "@TheJostler",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Bob: At 12am tonight I want to feel your nut in my hole. Thank you. Sorry you're feeling anxious my friend. Look into theanine! I lost 80lbs.",
+      "commands": [
+        "bob"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798750251,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Eminem: Like the stream, so Zelda can eat! If you don\u2019t, J won\u2019t beat his meat. Shit, now Vapist smells like feet! I made my point, so I won\u2019t repeat!",
+      "commands": [
+        "eminem"
+      ],
+      "sounds": []
+    },
+    {
+      "ts": 1798746275,
+      "username": "@UncleMike84",
+      "platform": "youtube",
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "message": "Vega: Need the shirt Vapist is wearing immediately",
+      "commands": [
+        "vega"
+      ],
+      "sounds": []
+    },
     {
       "ts": 1798678313,
       "username": "@Night_Breaker",
