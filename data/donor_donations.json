@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798679105,
+  "updated_ts": 1798780677,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -556,7 +556,8 @@
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
     "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
     "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
-    "off_the_rails_slop_jkb_streams_2026-12-30_212954"
+    "off_the_rails_slop_jkb_streams_2026-12-30_212954",
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -6108,6 +6109,16 @@
       "segments": null,
       "source_vod_id": "R0-ej9O9UGk",
       "source_platform": "youtube"
+    },
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812": {
+      "title": "12 HOURS OF CHAOS, GAMING & EVERYTHING ELSE! | JKB Streams",
+      "start_ts": 1798743492,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "LcUEvelUAm8",
+      "source_platform": "youtube"
     }
   },
   "donors": {
@@ -9214,6 +9225,14 @@
       }
     ],
     "GlamerousFrog": [
+      {
+        "ts": 1798753773,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Vapist is known to jailbreak a ps5 during sex",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798674045,
         "type": "superchat",
@@ -17972,6 +17991,54 @@
       }
     ],
     "DrummerCream": [
+      {
+        "ts": 1798757182,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798755118,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Drink my creamsicle",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798753451,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "I pass on retard.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798752799,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "West coast is super El Ni\u00f1o atm.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798749041,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Vapist leaves and you\u2019re suddenly up 35 gifts :wrapped_gift:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798747795,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "See you in 4 hours vapy",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798666724,
         "type": "superchat",
@@ -29846,6 +29913,22 @@
       }
     ],
     "CheckmateStallioN": [
+      {
+        "ts": 1798756498,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "What game is everyone playing to kick off 2027? I'm trying to finish Bananza and DKC Returns",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798754736,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "listen I'm heading out to a buddy's party soon and I just wanted to wish everyone a Happy New Year full of robust ropes.Countdown for NY burst started",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798330532,
         "type": "superchat",
@@ -46795,6 +46878,30 @@
     ],
     "DougSavona": [
       {
+        "ts": 1798779759,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "happy new year fuckers",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798755525,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "your drunk",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744262,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "your fired happy new years everyone",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798666675,
         "type": "superchat",
         "amount_usd": 1.44,
@@ -60837,6 +60944,14 @@
     ],
     "brahman_noodles": [
       {
+        "ts": 1798750036,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Happy New Year, everyone! Wishing the best for all",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1797472785,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -61200,6 +61315,14 @@
       }
     ],
     "Mysterr_E": [
+      {
+        "ts": 1798773832,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 18 months",
+        "message": "It's a stream with Fat Mike from NOFX and Al Jourgensen of Ministry. Happy New Year to you both. How about U2 give us a kiss at midnight? (kiss) (oof)",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1797720294,
         "type": "superchat",
@@ -65682,6 +65805,30 @@
       }
     ],
     "towerdragon4487": [
+      {
+        "ts": 1798757443,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Remember when you hit your head on the ceiling upstairs in your apartment? Good times.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798751103,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pee, potty, poo poo, poop. Potty, potty.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798746484,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Don't forget right before midnight to lift up your left leg. That way you start the new year on the right foot. happy new year everyone.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798670011,
         "type": "superchat",
@@ -79836,6 +79983,30 @@
       }
     ],
     "SpooksterVibes": [
+      {
+        "ts": 1798757531,
+        "type": "superchat",
+        "amount_usd": 20.0,
+        "amount_raw": "$20.00",
+        "message": "Listen I am heading out to see friends for the holiday so this is my last superchat for the year. Got a paid day off tomorrow so I am going to ring in the new year well. You and Vapist should kiss at midnight. Ghosts & birds.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798748824,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745257,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "Listen I am busy at work so I will be in and out of the stream but just wanted to say hi and wish everyone a happy new year. Now touch tipples and give the new year a good suck and fuck lets go.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798507447,
         "type": "superchat",
@@ -101837,6 +102008,54 @@
     ],
     "BansheeTK": [
       {
+        "ts": 1798769554,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "This stream is turning into a real sausage fest",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798765368,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798765358,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798757695,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798755034,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "No, not 100 u drunks, just 10. U kidding me hahaha",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745152,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Hore Doors for the new year",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798667603,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -107462,6 +107681,14 @@
       }
     ],
     "woody4077": [
+      {
+        "ts": 1798758813,
+        "type": "superchat",
+        "amount_usd": 10.0,
+        "amount_raw": "$10.00",
+        "message": "witch: listen dragging your bodies is too much work also its not my fault that canada post was on strike now buy me Christmas present also enjoy the lumibricks set i told you it was perfect for you",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798590113,
         "type": "superchat",
@@ -115847,6 +116074,14 @@
     ],
     "Generic_White_Male": [
       {
+        "ts": 1798759217,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Happy New Years uckers",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798328968,
         "type": "membership",
         "amount_usd": 1.99,
@@ -118432,6 +118667,14 @@
       }
     ],
     "arisenarmory": [
+      {
+        "ts": 1798763359,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1796509223,
         "type": "giftmembership",
@@ -123101,6 +123344,22 @@
     ],
     "ianhunter8405": [
       {
+        "ts": 1798759090,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798758610,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "its my birthday today",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798079795,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -124286,6 +124545,30 @@
       }
     ],
     "Juicyb00ch": [
+      {
+        "ts": 1798773756,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": ":sweat_droplets:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798768009,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798743952,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798589279,
         "type": "giftmembership",
@@ -131391,6 +131674,14 @@
     ],
     "jaieroc": [
       {
+        "ts": 1798765822,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798495662,
         "type": "superchat",
         "amount_usd": 10.04,
@@ -132266,6 +132557,254 @@
       }
     ],
     "Night_Breaker": [
+      {
+        "ts": 1798780275,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trump: Nothing like two men phucking on New Years",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798780180,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: My Micro cawk is bursting! EEeeeeeeeeeeeEeee!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779991,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trump: Luv the Booch. Fireworks N the Booch pussie",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779810,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Happy New Year & Vapist. Go giddy up on Jay's cawk",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779078,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "We 10 minutes N guys. Whip it out! Start stroking",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798778917,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Legend!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798777869,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trump: All a hoax Fake AI slop. He never 8 poutine",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798777090,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist has pussie & a uterus? Wow! That's so woke!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798776334,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Tel yor mom I'll see her N Bed 4 New Years tonight",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798773978,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Also, when J farted, a big turd flew on the bed",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798773591,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Maybe he's sleepin while the turds fall out (fart)",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798772807,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "if you're here, pull down Vapists pants & blow him",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798770081,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Do you think Jay might have a stone in his rectum?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798769513,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: J mite B dumb but he's stil smarter than Rich",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798768878,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "J do an ancestry DNA test & livestream the results",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798768513,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Zelda wood rather rub her pussie on your furniture",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798768245,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Look closely. 1 of Jostlers balls is in the mix",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798767312,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "You guys look like bored cattle chewing the cud",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798765601,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I wanna see J taking it up the pooper from Vapist",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798765335,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "that's what happens when J & Vapist phuck too hard",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798764199,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Ask A I if Vapist looks like he's getting blown?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798763901,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "He has 1 dik per nub. So thats 4 diks N his krotch",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798762588,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I've seen Dirty Harry, and I've seen hairy pussie",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798760595,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Poutine? Sounds like somethin that has pussie N it",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798756933,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "R u going 2 drunk puke on Vapist wile phucking him",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798755405,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "bob: Mr. Masucci phuks tight pussies & gay rectums",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798754462,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm looking forward to It Swallows. Gay Pennywise",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798752713,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I'm in California. we're getting pounded now",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745564,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "2026 in 1word? Easy. Masturbation. OOOoooooooo! Oo",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745212,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Tonight Vapist shoots his come like fireworks on J",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745057,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "It's hore devours. A K A, hore devours large cawk",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798678313,
         "type": "superchat",
@@ -160869,6 +161408,46 @@
     ],
     "mist_letumgothmommy": [
       {
+        "ts": 1798779661,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798767247,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Husbands suggest for jay vapist and ones explain the birds and the bees.. also, lot lizard vapist, we need to see it",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798762406,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Oops, I tripped and I donated another five oops, I made another super chat to give you money. Oh, dear, maybe others will follow in lead",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798762274,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798748653,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798677350,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -171985,6 +172564,14 @@
     ],
     "FourEyedMike": [
       {
+        "ts": 1798761176,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1786137718,
         "type": "membership",
         "amount_usd": 1.99,
@@ -172138,6 +172725,22 @@
       }
     ],
     "DynamiteDust": [
+      {
+        "ts": 1798761059,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798760950,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1764981528,
         "type": "giftmembership",
@@ -172308,6 +172911,22 @@
       }
     ],
     "JacobstanfordOCD": [
+      {
+        "ts": 1798760192,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798760143,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "J look here look listen. hope your are doing well",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798079689,
         "type": "superchat",
@@ -179779,6 +180398,38 @@
     ],
     "rtusburritoeattingbrother": [
       {
+        "ts": 1798779665,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Going into 2027 sucking and fucking",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798770297,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798753632,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "he's going to watch DSP 2026 Highlights i think",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744341,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Happy New Years. Fuck me inside now!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798507869,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -181724,6 +182375,14 @@
       }
     ],
     "Ryft7": [
+      {
+        "ts": 1798753089,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Hi vapist happy new year from the community",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798588462,
         "type": "superchat",
@@ -192041,6 +192700,38 @@
     ],
     "TheJostler": [
       {
+        "ts": 1798755435,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Buzz... Balls? :sad_but_relieved_face:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750974,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Pin... BALL?!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750390,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Bob: At 12am tonight I want to feel your nut in my hole. Thank you. Sorry you're feeling anxious my friend. Look into theanine! I lost 80lbs.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750314,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798074898,
         "type": "membership",
         "amount_usd": 1.99,
@@ -199965,6 +200656,30 @@
     ],
     "Ones2Cents": [
       {
+        "ts": 1798780095,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "He's been drinking..Perfect time to make your move",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779617,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "First 2027 Dono",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798762575,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I am back after indulging in the Drama of Ethan Klien. He went Scortched Earth tonight and my little brain went Weeeeeee..Ethan fucked a Psycho",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798675456,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -203158,6 +203873,126 @@
       }
     ],
     "RawrDakota": [
+      {
+        "ts": 1798767532,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "check DMs",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798767194,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "We need Vapist in the RTU muumuu",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798766449,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "warmy: fuck fuck fuck",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798766121,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Say screw Rich and do a DKOldies stream yourself",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798764995,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798764227,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Have you seen the programs they added on Artcraft?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798761243,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798760963,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Have you never had biscuts and sausage gravy Jay?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798748955,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798748603,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798747083,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "My Hero is good, but it drags on too long. The middle seasons are a bit meh. The Dark Deku arc was pretty good though.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798746746,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "What was your moments of the year for the stream and or personally?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745299,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Have Jay drop his balls on vapist at midnight",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745041,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Listen, I took 2 hours of PTO to be here when this started. I'm fired",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744418,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "HEADBANG!!!!!!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798673931,
         "type": "superchat",
@@ -218409,6 +219244,30 @@
     ],
     "theshinynickell": [
       {
+        "ts": 1798767664,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Jingle_bells: vapist is off the rails",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750375,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750210,
+        "type": "superchat",
+        "amount_usd": 9.99,
+        "amount_raw": "$9.99",
+        "message": "I wanted to say a huge thank you for the Switch 2 this year. It\u2019s been a tough year. That switch has allowed us to play games with the family has been such a blessing to distract from other things.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798667624,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -222319,6 +223178,14 @@
     ],
     "SmokingSocks220": [
       {
+        "ts": 1798749897,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 30 months",
+        "message": "U should take edibles an go into psychosis in 2027",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1797375081,
         "type": "membership",
         "amount_usd": 1.99,
@@ -223736,6 +224603,22 @@
       }
     ],
     "timmarcoux": [
+      {
+        "ts": 1798779368,
+        "type": "superchat",
+        "amount_usd": 5.02,
+        "amount_raw": "CA$6.99",
+        "message": "DSP: I\u2019m gonna have a gigantic explosion of satisfaction",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798777812,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "CA$2.79",
+        "message": "Pooh: :banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana::horse::banana:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798669532,
         "type": "superchat",
@@ -228040,6 +228923,22 @@
       }
     ],
     "niallwilliamson3540": [
+      {
+        "ts": 1798762011,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "It\u2019s New Year\u2019s Day in the UK now",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744838,
+        "type": "superchat",
+        "amount_usd": 2.69,
+        "amount_raw": "\u00a31.99",
+        "message": "Hope you have a happy new year Jay and friend \ud83c\uddec\ud83c\udde7",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798583748,
         "type": "superchat",
@@ -235129,6 +236028,22 @@
     ],
     "Webbz517": [
       {
+        "ts": 1798749932,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744727,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798501745,
         "type": "gift",
         "amount_usd": null,
@@ -235852,6 +236767,86 @@
       }
     ],
     "FoilGrimTimmy": [
+      {
+        "ts": 1798762506,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Listen top Night_Breaker comments of the year",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798757724,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Johnny 5 played for Manson and Rob Zombie",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798757508,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay, you know Johnny 5 the guitarist? He is sick",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798751730,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay, do you miss the 2000's era of movies? I do",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798749812,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Jay u might believe me, as a scientist Ai helps us sequence proteins that help us predict mutations and advance medicine. Just fok around 2 only human",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798749246,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay I see bouncing back, you stream like every day",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798748418,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I heard Camelot can't even do a support train",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798747879,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay can u turn on your Banana filter one last time",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798746413,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "If u an RTU diss-track..anonymous will pay you $$",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745488,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "I printed your face wear it like mask while I jerk",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798675302,
         "type": "superchat",
@@ -254953,6 +255948,62 @@
     ],
     "jasonjenkins5067": [
       {
+        "ts": 1798766616,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay would Vapist dump if U have to ride on yo opps",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798766433,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Vapist. My ninja.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798766086,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "The Discord is good as long as you're welcomed & not marginalized. Jay throws the N word around like it's a midget prostitute on discord. oh Canada.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798751840,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Jay would Vapist dump on em if U ride on yo opps",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798747497,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Question Vapiit. Is it true 7% of Canadian women have hoof & mouth disease from licking wild raindeer feet? Santa has to tie up the raindeer at night",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798746097,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "What's the conversion rate on $5 worth of hand job",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745204,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "This superchat is dedicated to the real H N I C",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798592532,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -264329,6 +265380,22 @@
     ],
     "astrozombies751": [
       {
+        "ts": 1798770739,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Trump: If you actually stream for 72 hours straight, I will shove my 8 inch caulk down Vpaists throat",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798766220,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Trump: alright, time to whip out my cock (pants unzip) (slow_clap)",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1797377672,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -269775,6 +270842,22 @@
     ],
     "mcnasty72": [
       {
+        "ts": 1798752137,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798751618,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "what color underwater you wearing for new years?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1796251204,
         "type": "giftmembership",
         "amount_usd": 9.95,
@@ -270184,6 +271267,14 @@
       }
     ],
     "Marti2003": [
+      {
+        "ts": 1798767441,
+        "type": "superchat",
+        "amount_usd": 2.3,
+        "amount_raw": "\u20ac2.00",
+        "message": "Optimus_prime: Happy new year guys!! Autobots go!!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798587465,
         "type": "superchat",
@@ -273261,6 +274352,22 @@
     ],
     "violationentertainment": [
       {
+        "ts": 1798764752,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Zerotwo: \u97d3,\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30fc\u30c3\u30fc\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u30c3\u30c3\u30c3\u30c3\u30c3\u30c3\u30fc\u3092\u30c3\u3093\u3093\u30c3\u3093\u30fc\u30c3\u3093\u3093\u3093\u3093\u3093\u3093\u3093\u30c3\u3093",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798747768,
+        "type": "superchat",
+        "amount_usd": 3.53,
+        "amount_raw": "A$5.00",
+        "message": "Witch:Jaaaay. Why do hotdogs come in a pack of twelve when I can only fit ten up my yars. , . , . , . , . eyyyyyyyyyyyyyy???",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1797989361,
         "type": "superchat",
         "amount_usd": 3.53,
@@ -275399,6 +276506,14 @@
     ],
     "DemolitionDaddy": [
       {
+        "ts": 1798779505,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Pirate:I can\u2019t hold it! I\u2019m gonna chum! (Fart) R",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798592580,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -276140,6 +277255,38 @@
       }
     ],
     "ZeroPointWaveTX": [
+      {
+        "ts": 1798779671,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779551,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Trump: 3... 2... 1... missiles launched, bye noobs",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798778904,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798754247,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "You should stream Fable. oooohh ahhh",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1794009822,
         "type": "giftmembership",
@@ -277136,6 +278283,30 @@
       }
     ],
     "dan_evilrobot": [
+      {
+        "ts": 1798769255,
+        "type": "superchat",
+        "amount_usd": 7.18,
+        "amount_raw": "CA$10.00",
+        "message": "K. I got more Blu-rays lately. I'm still pissed off that neither I missed out or Sony is just being cheap ass on Resident Evil Steelbook and the 4K UHD + Blu-ray release.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798751834,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "Anyway, how's it going? Everybody? What Pizza did you get?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798745665,
+        "type": "superchat",
+        "amount_usd": 3.59,
+        "amount_raw": "CA$5.00",
+        "message": "How it going, guys. I've seen so many movies in 2027 and I'm figuring out my top 20 movies of all time. Do you guys have a favorite movie this year?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798497926,
         "type": "superchat",
@@ -279514,6 +280685,22 @@
       }
     ],
     "KayNubbs": [
+      {
+        "ts": 1798756267,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Jostler lost weight and I found it. And I gave up alcohol and Jay found it.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798752188,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798672087,
         "type": "superchat",
@@ -286565,6 +287752,22 @@
     ],
     "RyuDaBurninator": [
       {
+        "ts": 1798749199,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "He's gonna cry in the car while eating the pizza.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798748371,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798671570,
         "type": "superchat",
         "amount_usd": 2.0,
@@ -287288,6 +288491,30 @@
       }
     ],
     "DamienGuyton": [
+      {
+        "ts": 1798776909,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "My wife brought a new JKB fan into the world today.. a month early, but she is doing super well",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798772324,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Sorry just joined now. Did Vapist bring a cheesecake?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798772020,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Poutine",
+        "message": "sent Poutine",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798592844,
         "type": "giftmembership",
@@ -303069,6 +304296,22 @@
     ],
     "jdmahle": [
       {
+        "ts": 1798772775,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798772700,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 22 months",
+        "message": "boo",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798674308,
         "type": "membership",
         "amount_usd": 1.99,
@@ -305737,6 +306980,22 @@
     ],
     "TimboSlice6590": [
       {
+        "ts": 1798769869,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "bob: Ummmm ehhh where did the load go?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798755595,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "I remember you saying something about you and Rich doing a stream at the end of the year. Whatever happened to that?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1793489607,
         "type": "giftmembership",
         "amount_usd": 99.5,
@@ -307763,6 +309022,102 @@
     ],
     "greenmind924": [
       {
+        "ts": 1798759605,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798759413,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798756977,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798752349,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798752268,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798751644,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750657,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750324,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798749247,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744797,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798744696,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798743750,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Garlic",
+        "message": "sent Garlic",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798494354,
         "type": "gift",
         "amount_usd": null,
@@ -308758,6 +310113,14 @@
       }
     ],
     "Gamerfreak-MLP-Lover20248": [
+      {
+        "ts": 1798755556,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "Bob: Vapist nos his stuff:banana: :triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::triangular_flag::banana::mouse2:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798507814,
         "type": "superchat",
@@ -318593,6 +319956,54 @@
     ],
     "evanpietrone": [
       {
+        "ts": 1798766332,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "JKB streamer university. Making vapist a streamer",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798766092,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Well. Jaffe set the bar pretty low so.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798765488,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Jokes on us, it was 100 to end the stream early",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798763480,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798763129,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Mark my words, keemstar will enter this drama",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798752786,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 34 months",
+        "message": "Happy new year or as the Italians say BUON ANNO!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1797636198,
         "type": "superchat",
         "amount_usd": 1.99,
@@ -323268,6 +324679,30 @@
       }
     ],
     "harryholmes4576": [
+      {
+        "ts": 1798769558,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "jkb like I am part Canadian as well as my grandfather was boring in moncton canada in ww2 last year of it so we are brother in a way true story on bullshit for the haters hahaha",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798769312,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "jkb i am really well got a promotion yesterday going into chef training next year in April and I cant wait with my company life is good :raising_hands:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798769083,
+        "type": "superchat",
+        "amount_usd": 13.5,
+        "amount_raw": "\u00a310.00",
+        "message": "happy new year from the uk its 2.03 am here in for a snow storms tomorrow for the hole of the country",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798322437,
         "type": "superchat",
@@ -331693,6 +333128,62 @@
     ],
     "UncleMike84": [
       {
+        "ts": 1798760463,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Trump: No poutine allowed in USA cuz it\u2019s gay AF.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798760015,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Bob: So you caught raccoons at the dump as a kid?",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798755896,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Cool. I\u2019ll use AI to make sequel called Two Piece.",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798754601,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Men drinking grape flavored alcohol. Good times!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750752,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Vega: Listen, start sub goal for boat, reach the goal and get the boat, then livestream from the boat to show us where you dump the bodies. Let\u2019s go!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798750251,
+        "type": "superchat",
+        "amount_usd": 4.99,
+        "amount_raw": "$4.99",
+        "message": "Eminem: Like the stream, so Zelda can eat! If you don\u2019t, J won\u2019t beat his meat. Shit, now Vapist smells like feet! I made my point, so I won\u2019t repeat!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798746275,
+        "type": "superchat",
+        "amount_usd": 1.99,
+        "amount_raw": "$1.99",
+        "message": "Vega: Need the shirt Vapist is wearing immediately",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798592492,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -332337,6 +333828,14 @@
     ],
     "seamonkey8435": [
       {
+        "ts": 1798779936,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member",
+        "message": "Welcome to Basic Legend!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1796505225,
         "type": "membership",
         "amount_usd": 1.99,
@@ -332552,6 +334051,14 @@
       }
     ],
     "gina9i": [
+      {
+        "ts": 1798746940,
+        "type": "superchat",
+        "amount_usd": 2.0,
+        "amount_raw": "$2.00",
+        "message": "love your hat matt damon in a pink hat and hi jay",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1798671052,
         "type": "superchat",
@@ -333511,6 +335018,14 @@
     ],
     "AdamSicks": [
       {
+        "ts": 1798761172,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1791674273,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -334027,6 +335542,14 @@
     ],
     "Crizppy": [
       {
+        "ts": 1798779688,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 11 months",
+        "message": "2027 is officially the gayest version of JKB yet:heart_hands:",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1793488965,
         "type": "giftmembership",
         "amount_usd": 1.99,
@@ -334372,6 +335895,14 @@
       }
     ],
     "RaymondReignsPullupWitDaStik": [
+      {
+        "ts": 1798780035,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "100",
+        "message": "sent 100",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1793499472,
         "type": "membership",
@@ -346075,6 +347606,14 @@
     ],
     "DaveCalzone": [
       {
+        "ts": 1798753884,
+        "type": "giftmembership",
+        "amount_usd": 19.9,
+        "amount_raw": "10 gifted memberships",
+        "message": "Sent 10 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1796942253,
         "type": "membership",
         "amount_usd": 1.99,
@@ -349887,6 +351426,14 @@
     ],
     "SaltyBagfries": [
       {
+        "ts": 1798760811,
+        "type": "superchat",
+        "amount_usd": 5.0,
+        "amount_raw": "$5.00",
+        "message": "Pour your gravy on me and eat me. MMMMM yes add that cheese",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1797545638,
         "type": "superchat",
         "amount_usd": 5.0,
@@ -350269,6 +351816,22 @@
     ],
     "daroldtuckfieldjr": [
       {
+        "ts": 1798750989,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798749896,
+        "type": "membership",
+        "amount_usd": 1.99,
+        "amount_raw": "Member for 3 months",
+        "message": "Its wild here but its a good kind of wild",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1794619529,
         "type": "membership",
         "amount_usd": 1.99,
@@ -350648,6 +352211,14 @@
       }
     ],
     "CAMELOT331": [
+      {
+        "ts": 1798748693,
+        "type": "giftmembership",
+        "amount_usd": 9.95,
+        "amount_raw": "5 gifted memberships",
+        "message": "Sent 5 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
       {
         "ts": 1729811642,
         "type": "superchat",
@@ -353769,6 +355340,14 @@
     ],
     "joshua7061": [
       {
+        "ts": 1798760372,
+        "type": "superchat",
+        "amount_usd": 6.75,
+        "amount_raw": "\u00a35.00",
+        "message": "Come on J K B. Get drunk. I come, I sum, I bum bum bum. Why is vapist talking about curds? And tasting meats? Oh my god someone put a pin in my a nus",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
         "ts": 1798584551,
         "type": "membership",
         "amount_usd": 1.99,
@@ -353793,6 +355372,76 @@
         "amount_raw": "Vice City heart",
         "message": "sent Vice City heart",
         "stream_id": "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413"
+      }
+    ],
+    "Serujio_C": [
+      {
+        "ts": 1798750365,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      }
+    ],
+    "marciaharder5818": [
+      {
+        "ts": 1798780217,
+        "type": "giftmembership",
+        "amount_usd": 1.99,
+        "amount_raw": "1 gifted memberships",
+        "message": "Sent 1 JKB gift memberships",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798780045,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Vice City heart",
+        "message": "sent Vice City heart",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798780005,
+        "type": "gift",
+        "amount_usd": null,
+        "amount_raw": "Star",
+        "message": "sent Star",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779885,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "rats!",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779798,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "where's the rats",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      },
+      {
+        "ts": 1798779662,
+        "type": "superchat",
+        "amount_usd": 1.44,
+        "amount_raw": "CA$2.00",
+        "message": "happy new year. my first super chat",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+      }
+    ],
+    "tonybaloney99": [
+      {
+        "ts": 1798779697,
+        "type": "superchat",
+        "amount_usd": 2.7,
+        "amount_raw": "\u00a32.00",
+        "message": "This is all you're worth, Daddy",
+        "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
       }
     ]
   }
