@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798679119,
+  "updated_ts": 1798780688,
   "counted_streams": [
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054",
     "yesterday_was_life_changing_jkb_streams_2024-02-18_224956",
@@ -556,7 +556,8 @@
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
     "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
     "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
-    "off_the_rails_slop_jkb_streams_2026-12-30_212954"
+    "off_the_rails_slop_jkb_streams_2026-12-30_212954",
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
   ],
   "streams": {
     "i_was_fired_and_its_my_birthday_gala_stream_jkb_streams_2024-02-17_230054": {
@@ -6108,14 +6109,24 @@
       "segments": null,
       "source_vod_id": "R0-ej9O9UGk",
       "source_platform": "youtube"
+    },
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812": {
+      "title": "12 HOURS OF CHAOS, GAMING & EVERYTHING ELSE! | JKB Streams",
+      "start_ts": 1798743492,
+      "youtube_archive_id": null,
+      "archive_org_id": null,
+      "archive_start_ts": null,
+      "segments": null,
+      "source_vod_id": "LcUEvelUAm8",
+      "source_platform": "youtube"
     }
   },
   "users": {
     "Mr.Awesome0513": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1798587144,
+          "status": "active",
+          "since": 1798762953.960089,
           "expires_ts": null,
           "bans": 4,
           "timeouts": 0,
@@ -6123,6 +6134,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1798762953,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+          "inferred": true
+        },
         {
           "ts": 1798587144,
           "platform": "youtube",
@@ -6455,14 +6477,35 @@
       "platforms": {
         "youtube": {
           "status": "active",
-          "since": 1798592322.757268,
+          "since": 1798744546.730262,
           "expires_ts": null,
-          "bans": 7,
+          "bans": 8,
           "timeouts": 0,
           "user_id": "UCIMf0YmeZHcsaMoL4stBQ6w"
         }
       },
       "events": [
+        {
+          "ts": 1798744546,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+          "inferred": true
+        },
+        {
+          "ts": 1798743911,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+        },
         {
           "ts": 1798592322,
           "platform": "youtube",
@@ -7541,8 +7584,8 @@
     "KingOfLesbia": {
       "platforms": {
         "youtube": {
-          "status": "banned",
-          "since": 1797553698,
+          "status": "active",
+          "since": 1798747457.65383,
           "expires_ts": null,
           "bans": 1,
           "timeouts": 0,
@@ -7550,6 +7593,17 @@
         }
       },
       "events": [
+        {
+          "ts": 1798747457,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+          "inferred": true
+        },
         {
           "ts": 1797553698,
           "platform": "youtube",
@@ -7863,6 +7917,75 @@
           "moderator": null,
           "reason": null,
           "stream_id": "off_the_rails_slop_jkb_streams_2026-12-30_212954"
+        }
+      ]
+    },
+    "GamingSurvivor_G_S": {
+      "platforms": {
+        "youtube": {
+          "status": "active",
+          "since": 1798763208.513282,
+          "expires_ts": null,
+          "bans": 2,
+          "timeouts": 0,
+          "user_id": "UCv3uGypzldOc8kn4bj4gS_A"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798763208,
+          "platform": "youtube",
+          "type": "unban",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+          "inferred": true
+        },
+        {
+          "ts": 1798763044,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+        },
+        {
+          "ts": 1798761091,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
+        }
+      ]
+    },
+    "Ones2Cents": {
+      "platforms": {
+        "youtube": {
+          "status": "banned",
+          "since": 1798780419,
+          "expires_ts": null,
+          "bans": 1,
+          "timeouts": 0,
+          "user_id": "UCObJ3GMvMrYQQR7pkkNC2Bg"
+        }
+      },
+      "events": [
+        {
+          "ts": 1798780419,
+          "platform": "youtube",
+          "type": "removed",
+          "duration": null,
+          "expires_ts": null,
+          "moderator": null,
+          "reason": null,
+          "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
         }
       ]
     }
