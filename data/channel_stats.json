@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_ts": 1798679117,
+  "updated_ts": 1798780686,
   "counted_streams": [
     "007_first_light_night_jkb_streams_2026-05-27_204622",
     "12_hour_halloween_stream_jkb_streams_2024-10-31_161933",
@@ -556,7 +556,8 @@
     "i_found_a_new_hobby_any_guesses_jkb_streams_2026-12-26_214719",
     "ai_is_coming_for_retro_gaming_jkb_streams_2026-12-28_214413",
     "sony_playstation_wants_your_data_to_train_ai_jkb_streams_2026-12-29_221322",
-    "off_the_rails_slop_jkb_streams_2026-12-30_212954"
+    "off_the_rails_slop_jkb_streams_2026-12-30_212954",
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812"
   ],
   "streams": {
     "007_first_light_night_jkb_streams_2026-05-27_204622": {
@@ -10547,6 +10548,24 @@
       "avg_viewers": 82.16,
       "avg_chat_mpm": 8.03,
       "avg_active_chatters": 16.47,
+      "percent_paused": null
+    },
+    "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812": {
+      "stream_id": "12_hours_of_chaos_gaming_everything_else_jkb_streams_2026-12-31_185812",
+      "title": "12 HOURS OF CHAOS, GAMING & EVERYTHING ELSE! | JKB Streams",
+      "start_ts": 1798743492,
+      "end_ts": 1798780539,
+      "duration_sec": 37047,
+      "youtube_archive_id": null,
+      "source_platform": "youtube",
+      "chat_recorded": true,
+      "total_donations_usd": 686.86,
+      "donation_count": 204,
+      "donations_per_min": 1.1124,
+      "peak_viewers": 151,
+      "avg_viewers": 109.24,
+      "avg_chat_mpm": 7.97,
+      "avg_active_chatters": 16.58,
       "percent_paused": null
     }
   }
